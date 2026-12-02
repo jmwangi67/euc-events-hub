@@ -669,7 +669,9 @@ export function EventCalendar(props: EventCalendarProps) {
             const trigger = info.el;
             trigger.dataset.calendarEventId = info.event.id;
             trigger.dataset.canonicalEventId =
-              info.event.extendedProps.canonicalEventId ?? info.event.id;
+              info.event.extendedProps.canonicalExamId ??
+              info.event.extendedProps.canonicalEventId ??
+              info.event.id;
             trigger.tabIndex = 0;
             trigger.setAttribute("role", "button");
             trigger.onkeydown = (key) => {
@@ -753,6 +755,17 @@ export function EventCalendar(props: EventCalendarProps) {
       {publicExam && (
         <PublicExamDetails
           {...publicExam}
+          curriculum={(records.data?.curriculum ?? []).filter((c) =>
+            publicExam.exam.claims.some(
+              (claim) => claim.courseId === c.courseId,
+            ),
+          )}
+          audience={
+            planning?.audience ??
+            (filters.audience?.mode === "recommended"
+              ? filters.audience
+              : undefined)
+          }
           onClose={() => setPublicExam(null)}
         />
       )}

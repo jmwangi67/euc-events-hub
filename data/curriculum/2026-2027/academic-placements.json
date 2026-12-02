@@ -1,0 +1,4036 @@
+[
+  {
+    "id": "2026-27:aersp:university-park:chem-110:aersp-plan-1:1-fall",
+    "required_course_id": "2026-27:aersp:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Aerospace Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "aersp-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:aersp:university-park:math-220:aersp-plan-1:2-fall",
+    "required_course_id": "2026-27:aersp:university-park:math-220",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Aerospace Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 220",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "aersp-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:aersp:university-park:math-230:aersp-plan-1:2-spring",
+    "required_course_id": "2026-27:aersp:university-park:math-230",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Aerospace Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 230",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "aersp-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:aersp:university-park:phys-211:aersp-plan-1:1-fall",
+    "required_course_id": "2026-27:aersp:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Aerospace Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "aersp-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:aersp:university-park:phys-212:aersp-plan-1:1-spring",
+    "required_course_id": "2026-27:aersp:university-park:phys-212",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Aerospace Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "aersp-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:aersp:university-park:phys-214:aersp-plan-1:3-spring",
+    "required_course_id": "2026-27:aersp:university-park:phys-214",
+    "academic_year": 3,
+    "semester": "spring",
+    "suggested_semester": 6,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Aerospace Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 214",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "aersp-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:chem-110:ae-plan-1:1-fall",
+    "required_course_id": "2026-27:ae:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Construction Option (2nd Year ETM)",
+    "plan": "Construction Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:chem-110:ae-plan-2:1-fall",
+    "required_course_id": "2026-27:ae:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Construction Option (3rd Year ETM)",
+    "plan": "Construction Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:chem-110:ae-plan-3:1-fall",
+    "required_course_id": "2026-27:ae:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Lighting/Electrical Option (2nd Year ETM)",
+    "plan": "Lighting/Electrical Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:chem-110:ae-plan-4:1-fall",
+    "required_course_id": "2026-27:ae:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Lighting/Electrical Option (3rd Year ETM)",
+    "plan": "Lighting/Electrical Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:chem-110:ae-plan-5:1-fall",
+    "required_course_id": "2026-27:ae:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Mechanical Option (2nd Year ETM)",
+    "plan": "Mechanical Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-5"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:chem-110:ae-plan-6:1-fall",
+    "required_course_id": "2026-27:ae:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Mechanical Option (3rd Year ETM)",
+    "plan": "Mechanical Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-6"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:chem-110:ae-plan-7:1-fall",
+    "required_course_id": "2026-27:ae:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Structural Option (2nd Year ETM)",
+    "plan": "Structural Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-7"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:chem-110:ae-plan-8:1-fall",
+    "required_course_id": "2026-27:ae:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Structural Option (3rd Year ETM)",
+    "plan": "Structural Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-8"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:chem-111:ae-plan-1:1-fall",
+    "required_course_id": "2026-27:ae:university-park:chem-111",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Construction Option (2nd Year ETM)",
+    "plan": "Construction Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:chem-111:ae-plan-2:1-fall",
+    "required_course_id": "2026-27:ae:university-park:chem-111",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Construction Option (3rd Year ETM)",
+    "plan": "Construction Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:chem-111:ae-plan-3:1-fall",
+    "required_course_id": "2026-27:ae:university-park:chem-111",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Lighting/Electrical Option (2nd Year ETM)",
+    "plan": "Lighting/Electrical Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:chem-111:ae-plan-4:1-fall",
+    "required_course_id": "2026-27:ae:university-park:chem-111",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Lighting/Electrical Option (3rd Year ETM)",
+    "plan": "Lighting/Electrical Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:chem-111:ae-plan-5:1-fall",
+    "required_course_id": "2026-27:ae:university-park:chem-111",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Mechanical Option (2nd Year ETM)",
+    "plan": "Mechanical Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-5"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:chem-111:ae-plan-6:1-fall",
+    "required_course_id": "2026-27:ae:university-park:chem-111",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Mechanical Option (3rd Year ETM)",
+    "plan": "Mechanical Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-6"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:chem-111:ae-plan-7:1-fall",
+    "required_course_id": "2026-27:ae:university-park:chem-111",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Structural Option (2nd Year ETM)",
+    "plan": "Structural Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-7"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:chem-111:ae-plan-8:1-fall",
+    "required_course_id": "2026-27:ae:university-park:chem-111",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Structural Option (3rd Year ETM)",
+    "plan": "Structural Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-8"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:math-220:ae-plan-1:3-fall",
+    "required_course_id": "2026-27:ae:university-park:math-220",
+    "academic_year": 3,
+    "semester": "fall",
+    "suggested_semester": 5,
+    "campus": "University Park",
+    "option_or_track": "Construction Option (2nd Year ETM)",
+    "plan": "Construction Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "MATH 220",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:math-220:ae-plan-2:2-spring",
+    "required_course_id": "2026-27:ae:university-park:math-220",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": "Construction Option (3rd Year ETM)",
+    "plan": "Construction Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "MATH 220",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:math-220:ae-plan-3:3-fall",
+    "required_course_id": "2026-27:ae:university-park:math-220",
+    "academic_year": 3,
+    "semester": "fall",
+    "suggested_semester": 5,
+    "campus": "University Park",
+    "option_or_track": "Lighting/Electrical Option (2nd Year ETM)",
+    "plan": "Lighting/Electrical Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "MATH 220",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:math-220:ae-plan-4:2-spring",
+    "required_course_id": "2026-27:ae:university-park:math-220",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": "Lighting/Electrical Option (3rd Year ETM)",
+    "plan": "Lighting/Electrical Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "MATH 220",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:math-220:ae-plan-5:3-fall",
+    "required_course_id": "2026-27:ae:university-park:math-220",
+    "academic_year": 3,
+    "semester": "fall",
+    "suggested_semester": 5,
+    "campus": "University Park",
+    "option_or_track": "Mechanical Option (2nd Year ETM)",
+    "plan": "Mechanical Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "MATH 220",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-5"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:math-220:ae-plan-6:2-spring",
+    "required_course_id": "2026-27:ae:university-park:math-220",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": "Mechanical Option (3rd Year ETM)",
+    "plan": "Mechanical Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "MATH 220",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-6"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:math-220:ae-plan-7:3-fall",
+    "required_course_id": "2026-27:ae:university-park:math-220",
+    "academic_year": 3,
+    "semester": "fall",
+    "suggested_semester": 5,
+    "campus": "University Park",
+    "option_or_track": "Structural Option (2nd Year ETM)",
+    "plan": "Structural Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "MATH 220",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-7"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:math-220:ae-plan-8:2-spring",
+    "required_course_id": "2026-27:ae:university-park:math-220",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": "Structural Option (3rd Year ETM)",
+    "plan": "Structural Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "MATH 220",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-8"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-211:ae-plan-1:1-spring",
+    "required_course_id": "2026-27:ae:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Construction Option (2nd Year ETM)",
+    "plan": "Construction Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-211:ae-plan-2:1-spring",
+    "required_course_id": "2026-27:ae:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Construction Option (3rd Year ETM)",
+    "plan": "Construction Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-211:ae-plan-3:1-spring",
+    "required_course_id": "2026-27:ae:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Lighting/Electrical Option (2nd Year ETM)",
+    "plan": "Lighting/Electrical Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-211:ae-plan-4:1-spring",
+    "required_course_id": "2026-27:ae:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Lighting/Electrical Option (3rd Year ETM)",
+    "plan": "Lighting/Electrical Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-211:ae-plan-5:1-spring",
+    "required_course_id": "2026-27:ae:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Mechanical Option (2nd Year ETM)",
+    "plan": "Mechanical Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-5"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-211:ae-plan-6:1-spring",
+    "required_course_id": "2026-27:ae:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Mechanical Option (3rd Year ETM)",
+    "plan": "Mechanical Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-6"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-211:ae-plan-7:1-spring",
+    "required_course_id": "2026-27:ae:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Structural Option (2nd Year ETM)",
+    "plan": "Structural Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-7"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-211:ae-plan-8:1-spring",
+    "required_course_id": "2026-27:ae:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Structural Option (3rd Year ETM)",
+    "plan": "Structural Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-8"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-212:ae-plan-1:2-spring",
+    "required_course_id": "2026-27:ae:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": "Construction Option (2nd Year ETM)",
+    "plan": "Construction Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-212:ae-plan-2:2-fall",
+    "required_course_id": "2026-27:ae:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "Construction Option (3rd Year ETM)",
+    "plan": "Construction Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-212:ae-plan-3:2-spring",
+    "required_course_id": "2026-27:ae:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": "Lighting/Electrical Option (2nd Year ETM)",
+    "plan": "Lighting/Electrical Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-212:ae-plan-4:2-fall",
+    "required_course_id": "2026-27:ae:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "Lighting/Electrical Option (3rd Year ETM)",
+    "plan": "Lighting/Electrical Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-212:ae-plan-5:2-spring",
+    "required_course_id": "2026-27:ae:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": "Mechanical Option (2nd Year ETM)",
+    "plan": "Mechanical Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-5"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-212:ae-plan-6:2-fall",
+    "required_course_id": "2026-27:ae:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "Mechanical Option (3rd Year ETM)",
+    "plan": "Mechanical Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-6"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-212:ae-plan-7:2-spring",
+    "required_course_id": "2026-27:ae:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": "Structural Option (2nd Year ETM)",
+    "plan": "Structural Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-7"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-212:ae-plan-8:2-fall",
+    "required_course_id": "2026-27:ae:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "Structural Option (3rd Year ETM)",
+    "plan": "Structural Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-8"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-213:ae-plan-1:2-fall",
+    "required_course_id": "2026-27:ae:university-park:phys-213",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "Construction Option (2nd Year ETM)",
+    "plan": "Construction Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 213",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-213:ae-plan-2:2-spring",
+    "required_course_id": "2026-27:ae:university-park:phys-213",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": "Construction Option (3rd Year ETM)",
+    "plan": "Construction Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 213",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-213:ae-plan-3:2-fall",
+    "required_course_id": "2026-27:ae:university-park:phys-213",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "Lighting/Electrical Option (2nd Year ETM)",
+    "plan": "Lighting/Electrical Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 213",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-213:ae-plan-4:2-spring",
+    "required_course_id": "2026-27:ae:university-park:phys-213",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": "Lighting/Electrical Option (3rd Year ETM)",
+    "plan": "Lighting/Electrical Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 213",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-213:ae-plan-5:2-fall",
+    "required_course_id": "2026-27:ae:university-park:phys-213",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "Mechanical Option (2nd Year ETM)",
+    "plan": "Mechanical Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 213",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-5"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-213:ae-plan-6:2-spring",
+    "required_course_id": "2026-27:ae:university-park:phys-213",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": "Mechanical Option (3rd Year ETM)",
+    "plan": "Mechanical Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 213",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-6"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-213:ae-plan-7:2-fall",
+    "required_course_id": "2026-27:ae:university-park:phys-213",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "Structural Option (2nd Year ETM)",
+    "plan": "Structural Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 213",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-7"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-213:ae-plan-8:2-spring",
+    "required_course_id": "2026-27:ae:university-park:phys-213",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": "Structural Option (3rd Year ETM)",
+    "plan": "Structural Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "listed_course_id": "PHYS 213",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ae-plan-8"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:aie:university-park:math-140:aie-plan-1:1-fall",
+    "required_course_id": "2026-27:aie:university-park:math-140",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Artificial Intelligence Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 140",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "aie-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:aie:university-park:math-141:aie-plan-1:1-spring",
+    "required_course_id": "2026-27:aie:university-park:math-141",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Artificial Intelligence Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 141",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "aie-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:aie:university-park:math-225:aie-plan-1:2-fall",
+    "required_course_id": "2026-27:aie:university-park:math-225",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Artificial Intelligence Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 225",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "aie-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:aie:university-park:phys-211:aie-plan-1:1-spring",
+    "required_course_id": "2026-27:aie:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Artificial Intelligence Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "aie-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:aie:university-park:phys-212:aie-plan-1:2-fall",
+    "required_course_id": "2026-27:aie:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Artificial Intelligence Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "aie-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:be:university-park:chem-110:be-plan-1:1-fall",
+    "required_course_id": "2026-27:be:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Agricultural Engineering Option",
+    "plan": "Agricultural Engineering Option: Biological Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "be-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:be:university-park:chem-110:be-plan-2:1-fall",
+    "required_course_id": "2026-27:be:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Food & Biological Process Engineering Option",
+    "plan": "Food & Biological Process Engineering Option: Biological Engineering, B.S. Ending at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "be-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:be:university-park:chem-110:be-plan-3:1-fall",
+    "required_course_id": "2026-27:be:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Natural Resource Engineering Option",
+    "plan": "Natural Resource Engineering Option: Biological Engineering, B.S. Ending at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "be-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:be:university-park:chem-111:be-plan-1:1-spring",
+    "required_course_id": "2026-27:be:university-park:chem-111",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Agricultural Engineering Option",
+    "plan": "Agricultural Engineering Option: Biological Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "be-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:be:university-park:chem-111:be-plan-2:1-spring",
+    "required_course_id": "2026-27:be:university-park:chem-111",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Food & Biological Process Engineering Option",
+    "plan": "Food & Biological Process Engineering Option: Biological Engineering, B.S. Ending at University Park Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "be-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:be:university-park:chem-111:be-plan-3:1-spring",
+    "required_course_id": "2026-27:be:university-park:chem-111",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Natural Resource Engineering Option",
+    "plan": "Natural Resource Engineering Option: Biological Engineering, B.S. Ending at University Park Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "be-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:be:university-park:math-231:be-plan-1:2-spring",
+    "required_course_id": "2026-27:be:university-park:math-231",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": "Agricultural Engineering Option",
+    "plan": "Agricultural Engineering Option: Biological Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 231",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "be-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:be:university-park:math-231:be-plan-2:2-spring",
+    "required_course_id": "2026-27:be:university-park:math-231",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": "Food & Biological Process Engineering Option",
+    "plan": "Food & Biological Process Engineering Option: Biological Engineering, B.S. Ending at University Park Campus",
+    "listed_course_id": "MATH 231",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "be-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:be:university-park:math-231:be-plan-3:2-spring",
+    "required_course_id": "2026-27:be:university-park:math-231",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": "Natural Resource Engineering Option",
+    "plan": "Natural Resource Engineering Option: Biological Engineering, B.S. Ending at University Park Campus",
+    "listed_course_id": "MATH 231",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "be-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:be:university-park:phys-211:be-plan-1:1-spring",
+    "required_course_id": "2026-27:be:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Agricultural Engineering Option",
+    "plan": "Agricultural Engineering Option: Biological Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "be-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:be:university-park:phys-211:be-plan-2:1-spring",
+    "required_course_id": "2026-27:be:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Food & Biological Process Engineering Option",
+    "plan": "Food & Biological Process Engineering Option: Biological Engineering, B.S. Ending at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "be-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:be:university-park:phys-211:be-plan-3:1-spring",
+    "required_course_id": "2026-27:be:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Natural Resource Engineering Option",
+    "plan": "Natural Resource Engineering Option: Biological Engineering, B.S. Ending at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "be-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:be:university-park:phys-212:be-plan-1:2-fall",
+    "required_course_id": "2026-27:be:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "Agricultural Engineering Option",
+    "plan": "Agricultural Engineering Option: Biological Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "be-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:be:university-park:phys-212:be-plan-2:2-fall",
+    "required_course_id": "2026-27:be:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "Food & Biological Process Engineering Option",
+    "plan": "Food & Biological Process Engineering Option: Biological Engineering, B.S. Ending at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "be-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:be:university-park:phys-212:be-plan-3:2-fall",
+    "required_course_id": "2026-27:be:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "Natural Resource Engineering Option",
+    "plan": "Natural Resource Engineering Option: Biological Engineering, B.S. Ending at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "be-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-110:bme-plan-1:1-fall",
+    "required_course_id": "2026-27:bme:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Biomechanics Option",
+    "plan": "Biomechanics Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-110:bme-plan-2:1-fall",
+    "required_course_id": "2026-27:bme:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Biopharmaceutical Option",
+    "plan": "Biopharmaceutical Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-110:bme-plan-3:1-fall",
+    "required_course_id": "2026-27:bme:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Medical Device Design Option",
+    "plan": "Medical Device Design Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-110:bme-plan-4:1-fall",
+    "required_course_id": "2026-27:bme:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Medical Imaging Option",
+    "plan": "Medical Imaging Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-111:bme-plan-1:1-fall",
+    "required_course_id": "2026-27:bme:university-park:chem-111",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Biomechanics Option",
+    "plan": "Biomechanics Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-111:bme-plan-2:1-fall",
+    "required_course_id": "2026-27:bme:university-park:chem-111",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Biopharmaceutical Option",
+    "plan": "Biopharmaceutical Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-111:bme-plan-3:1-fall",
+    "required_course_id": "2026-27:bme:university-park:chem-111",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Medical Device Design Option",
+    "plan": "Medical Device Design Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-111:bme-plan-4:1-fall",
+    "required_course_id": "2026-27:bme:university-park:chem-111",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Medical Imaging Option",
+    "plan": "Medical Imaging Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-112:bme-plan-1:1-spring",
+    "required_course_id": "2026-27:bme:university-park:chem-112",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Biomechanics Option",
+    "plan": "Biomechanics Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 112",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-112:bme-plan-2:1-spring",
+    "required_course_id": "2026-27:bme:university-park:chem-112",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Biopharmaceutical Option",
+    "plan": "Biopharmaceutical Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 112",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-112:bme-plan-3:1-spring",
+    "required_course_id": "2026-27:bme:university-park:chem-112",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Medical Device Design Option",
+    "plan": "Medical Device Design Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 112",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-112:bme-plan-4:1-spring",
+    "required_course_id": "2026-27:bme:university-park:chem-112",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Medical Imaging Option",
+    "plan": "Medical Imaging Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 112",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-113:bme-plan-1:1-spring",
+    "required_course_id": "2026-27:bme:university-park:chem-113",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Biomechanics Option",
+    "plan": "Biomechanics Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 113",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-113:bme-plan-2:1-spring",
+    "required_course_id": "2026-27:bme:university-park:chem-113",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Biopharmaceutical Option",
+    "plan": "Biopharmaceutical Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 113",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-113:bme-plan-3:1-spring",
+    "required_course_id": "2026-27:bme:university-park:chem-113",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Medical Device Design Option",
+    "plan": "Medical Device Design Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 113",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-113:bme-plan-4:1-spring",
+    "required_course_id": "2026-27:bme:university-park:chem-113",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Medical Imaging Option",
+    "plan": "Medical Imaging Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 113",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:phys-211:bme-plan-1:1-spring",
+    "required_course_id": "2026-27:bme:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Biomechanics Option",
+    "plan": "Biomechanics Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:phys-211:bme-plan-2:1-spring",
+    "required_course_id": "2026-27:bme:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Biopharmaceutical Option",
+    "plan": "Biopharmaceutical Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:phys-211:bme-plan-3:1-spring",
+    "required_course_id": "2026-27:bme:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Medical Device Design Option",
+    "plan": "Medical Device Design Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:phys-211:bme-plan-4:1-spring",
+    "required_course_id": "2026-27:bme:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Medical Imaging Option",
+    "plan": "Medical Imaging Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:phys-212:bme-plan-1:2-fall",
+    "required_course_id": "2026-27:bme:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "Biomechanics Option",
+    "plan": "Biomechanics Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:phys-212:bme-plan-2:2-fall",
+    "required_course_id": "2026-27:bme:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "Biopharmaceutical Option",
+    "plan": "Biopharmaceutical Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:phys-212:bme-plan-3:2-fall",
+    "required_course_id": "2026-27:bme:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "Medical Device Design Option",
+    "plan": "Medical Device Design Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:bme:university-park:phys-212:bme-plan-4:2-fall",
+    "required_course_id": "2026-27:bme:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "Medical Imaging Option",
+    "plan": "Medical Imaging Option: Biomedical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "bme-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:che:university-park:chem-110:che-plan-1:1-fall",
+    "required_course_id": "2026-27:che:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Chemical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "che-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:che:university-park:chem-111:che-plan-1:1-fall",
+    "required_course_id": "2026-27:che:university-park:chem-111",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Chemical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "che-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:che:university-park:chem-112:che-plan-1:1-spring",
+    "required_course_id": "2026-27:che:university-park:chem-112",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Chemical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 112",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "che-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:che:university-park:chem-113:che-plan-1:1-spring",
+    "required_course_id": "2026-27:che:university-park:chem-113",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Chemical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 113",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "che-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:che:university-park:chem-210:che-plan-1:2-fall",
+    "required_course_id": "2026-27:che:university-park:chem-210",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Chemical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 210",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "che-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:che:university-park:chem-212:che-plan-1:2-spring",
+    "required_course_id": "2026-27:che:university-park:chem-212",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Chemical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "che-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:che:university-park:chem-213:che-plan-1:3-fall",
+    "required_course_id": "2026-27:che:university-park:chem-213",
+    "academic_year": 3,
+    "semester": "fall",
+    "suggested_semester": 5,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Chemical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 213",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "che-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:che:university-park:math-231:che-plan-1:2-spring",
+    "required_course_id": "2026-27:che:university-park:math-231",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Chemical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 231",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "che-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:che:university-park:math-251:che-plan-1:2-fall",
+    "required_course_id": "2026-27:che:university-park:math-251",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Chemical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 251",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "che-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:che:university-park:phys-211:che-plan-1:1-spring",
+    "required_course_id": "2026-27:che:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Chemical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "che-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:che:university-park:phys-212:che-plan-1:2-fall",
+    "required_course_id": "2026-27:che:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Chemical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "che-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ce:university-park:chem-110:ce-plan-1:1-fall",
+    "required_course_id": "2026-27:ce:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Civil Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ce-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ce:university-park:chem-111:ce-plan-1:1-spring",
+    "required_course_id": "2026-27:ce:university-park:chem-111",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Civil Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ce-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ce:university-park:math-220:ce-plan-1:2-spring",
+    "required_course_id": "2026-27:ce:university-park:math-220",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Civil Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 220",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ce-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ce:university-park:phys-211:ce-plan-1:1-spring",
+    "required_course_id": "2026-27:ce:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Civil Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ce-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ce:university-park:phys-212:ce-plan-1:2-fall",
+    "required_course_id": "2026-27:ce:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Civil Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ce-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:cmpen:university-park:chem-110:cmpen-plan-1:1-fall",
+    "required_course_id": "2026-27:cmpen:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Computer Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "cmpen-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:cmpen:university-park:math-231:cmpen-plan-1:2-spring",
+    "required_course_id": "2026-27:cmpen:university-park:math-231",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Computer Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 231",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "cmpen-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:cmpen:university-park:phys-211:cmpen-plan-1:1-fall",
+    "required_course_id": "2026-27:cmpen:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Computer Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "cmpen-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:cmpen:university-park:phys-212:cmpen-plan-1:1-spring",
+    "required_course_id": "2026-27:cmpen:university-park:phys-212",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Computer Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "cmpen-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:cmpen:university-park:phys-214:cmpen-plan-1:2-spring",
+    "required_course_id": "2026-27:cmpen:university-park:phys-214",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Computer Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 214",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "cmpen-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:cmpsc:beaver:phys-211:cmpsc-plan-2:1-spring",
+    "required_course_id": "2026-27:cmpsc:beaver:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "Beaver",
+    "option_or_track": null,
+    "plan": "Computer Science, B.S. at Beaver Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "cmpsc-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:cmpsc:beaver:phys-212:cmpsc-plan-2:2-fall",
+    "required_course_id": "2026-27:cmpsc:beaver:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "Beaver",
+    "option_or_track": null,
+    "plan": "Computer Science, B.S. at Beaver Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "cmpsc-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:cmpsc:brandywine:phys-211:cmpsc-plan-3:1-spring",
+    "required_course_id": "2026-27:cmpsc:brandywine:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "Brandywine",
+    "option_or_track": null,
+    "plan": "Computer Science, B.S. at Brandywine Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "cmpsc-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:cmpsc:brandywine:phys-212:cmpsc-plan-3:2-fall",
+    "required_course_id": "2026-27:cmpsc:brandywine:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "Brandywine",
+    "option_or_track": null,
+    "plan": "Computer Science, B.S. at Brandywine Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "cmpsc-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:cmpsc:hazleton:phys-211:cmpsc-plan-4:1-spring",
+    "required_course_id": "2026-27:cmpsc:hazleton:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "Hazleton",
+    "option_or_track": null,
+    "plan": "Computer Science, B.S. at Hazleton Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "cmpsc-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:cmpsc:hazleton:phys-212:cmpsc-plan-4:2-fall",
+    "required_course_id": "2026-27:cmpsc:hazleton:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "Hazleton",
+    "option_or_track": null,
+    "plan": "Computer Science, B.S. at Hazleton Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "cmpsc-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:cmpsc:university-park:phys-211:cmpsc-plan-1:1-spring",
+    "required_course_id": "2026-27:cmpsc:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Computer Science, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "cmpsc-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:cmpsc:university-park:phys-212:cmpsc-plan-1:2-fall",
+    "required_course_id": "2026-27:cmpsc:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Computer Science, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "cmpsc-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:dtsce:university-park:math-140:dtsce-plan-1:1-fall",
+    "required_course_id": "2026-27:dtsce:university-park:math-140",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Computational Data Sciences Option",
+    "plan": "Computational Data Sciences Option: Data Sciences, B.S. at University Park Campus",
+    "listed_course_id": "MATH 140",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "dtsce-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:dtsce:university-park:math-141:dtsce-plan-1:1-spring",
+    "required_course_id": "2026-27:dtsce:university-park:math-141",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Computational Data Sciences Option",
+    "plan": "Computational Data Sciences Option: Data Sciences, B.S. at University Park Campus",
+    "listed_course_id": "MATH 141",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "dtsce-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:dtsce:university-park:math-220:dtsce-plan-1:2-fall",
+    "required_course_id": "2026-27:dtsce:university-park:math-220",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "Computational Data Sciences Option",
+    "plan": "Computational Data Sciences Option: Data Sciences, B.S. at University Park Campus",
+    "listed_course_id": "MATH 220",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "dtsce-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:dtsce:university-park:math-230:dtsce-plan-1:2-fall",
+    "required_course_id": "2026-27:dtsce:university-park:math-230",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "Computational Data Sciences Option",
+    "plan": "Computational Data Sciences Option: Data Sciences, B.S. at University Park Campus",
+    "listed_course_id": "MATH 230",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "dtsce-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:dtsce:university-park:math-414:dtsce-plan-1:2-spring",
+    "required_course_id": "2026-27:dtsce:university-park:math-414",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": "Computational Data Sciences Option",
+    "plan": "Computational Data Sciences Option: Data Sciences, B.S. at University Park Campus",
+    "listed_course_id": "STAT 414",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "dtsce-plan-1",
+      "course-math-414"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:dtsce:university-park:math-415:dtsce-plan-1:3-fall",
+    "required_course_id": "2026-27:dtsce:university-park:math-415",
+    "academic_year": 3,
+    "semester": "fall",
+    "suggested_semester": 5,
+    "campus": "University Park",
+    "option_or_track": "Computational Data Sciences Option",
+    "plan": "Computational Data Sciences Option: Data Sciences, B.S. at University Park Campus",
+    "listed_course_id": "STAT 415",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "dtsce-plan-1",
+      "course-math-415"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:eeten:wilkes-barre:chem-110:eeten-plan-1:2-spring",
+    "required_course_id": "2026-27:eeten:wilkes-barre:chem-110",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "Wilkes-Barre",
+    "option_or_track": "General Option",
+    "plan": "General Option: Electrical Engineering Technology, B.S. at Wilkes-Barre Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "eeten-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:eeten:wilkes-barre:chem-111:eeten-plan-1:2-spring",
+    "required_course_id": "2026-27:eeten:wilkes-barre:chem-111",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "Wilkes-Barre",
+    "option_or_track": "General Option",
+    "plan": "General Option: Electrical Engineering Technology, B.S. at Wilkes-Barre Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "eeten-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:eeten:wilkes-barre:math-140:eeten-plan-1:1-spring",
+    "required_course_id": "2026-27:eeten:wilkes-barre:math-140",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "Wilkes-Barre",
+    "option_or_track": "General Option",
+    "plan": "General Option: Electrical Engineering Technology, B.S. at Wilkes-Barre Campus",
+    "listed_course_id": "MATH 140",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "eeten-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:eeten:wilkes-barre:math-141:eeten-plan-1:2-fall",
+    "required_course_id": "2026-27:eeten:wilkes-barre:math-141",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "Wilkes-Barre",
+    "option_or_track": "General Option",
+    "plan": "General Option: Electrical Engineering Technology, B.S. at Wilkes-Barre Campus",
+    "listed_course_id": "MATH 141",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "eeten-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ee:university-park:chem-110:ee-plan-1:1-fall",
+    "required_course_id": "2026-27:ee:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Electrical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ee-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ee:university-park:math-220:ee-plan-1:2-fall",
+    "required_course_id": "2026-27:ee:university-park:math-220",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Electrical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 220",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ee-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ee:university-park:phys-211:ee-plan-1:1-fall",
+    "required_course_id": "2026-27:ee:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Electrical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ee-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ee:university-park:phys-212:ee-plan-1:1-spring",
+    "required_course_id": "2026-27:ee:university-park:phys-212",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Electrical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ee-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ee:university-park:phys-214:ee-plan-1:2-spring",
+    "required_course_id": "2026-27:ee:university-park:phys-214",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Electrical Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 214",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ee-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:esc:university-park:chem-110:esc-plan-1:1-fall",
+    "required_course_id": "2026-27:esc:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Engineering Science, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "esc-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:esc:university-park:chem-111:esc-plan-1:1-spring",
+    "required_course_id": "2026-27:esc:university-park:chem-111",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Engineering Science, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "esc-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:esc:university-park:math-220:esc-plan-1:2-fall",
+    "required_course_id": "2026-27:esc:university-park:math-220",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Engineering Science, B.S. at University Park Campus",
+    "listed_course_id": "MATH 220",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "esc-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:esc:university-park:math-230:esc-plan-1:2-spring",
+    "required_course_id": "2026-27:esc:university-park:math-230",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Engineering Science, B.S. at University Park Campus",
+    "listed_course_id": "MATH 230",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "esc-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:esc:university-park:math-251:esc-plan-1:2-fall",
+    "required_course_id": "2026-27:esc:university-park:math-251",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Engineering Science, B.S. at University Park Campus",
+    "listed_course_id": "MATH 251",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "esc-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:esc:university-park:phys-211:esc-plan-1:1-spring",
+    "required_course_id": "2026-27:esc:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Engineering Science, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "esc-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:esc:university-park:phys-212:esc-plan-1:2-fall",
+    "required_course_id": "2026-27:esc:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Engineering Science, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "esc-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:esc:university-park:phys-214:esc-plan-1:2-spring",
+    "required_course_id": "2026-27:esc:university-park:phys-214",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Engineering Science, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 214",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "esc-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:abington:chem-110:ge-plan-4:1-fall",
+    "required_course_id": "2026-27:ge:abington:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "Abington",
+    "option_or_track": "Multi-Disciplinary Engineering Design Option",
+    "plan": "Multi-Disciplinary Engineering Design Option: Engineering, B.S. at Abington Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:abington:chem-111:ge-plan-4:1-fall",
+    "required_course_id": "2026-27:ge:abington:chem-111",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "Abington",
+    "option_or_track": "Multi-Disciplinary Engineering Design Option",
+    "plan": "Multi-Disciplinary Engineering Design Option: Engineering, B.S. at Abington Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:abington:math-140:ge-plan-4:1-fall",
+    "required_course_id": "2026-27:ge:abington:math-140",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "Abington",
+    "option_or_track": "Multi-Disciplinary Engineering Design Option",
+    "plan": "Multi-Disciplinary Engineering Design Option: Engineering, B.S. at Abington Campus",
+    "listed_course_id": "MATH 140",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:abington:math-141:ge-plan-4:1-spring",
+    "required_course_id": "2026-27:ge:abington:math-141",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "Abington",
+    "option_or_track": "Multi-Disciplinary Engineering Design Option",
+    "plan": "Multi-Disciplinary Engineering Design Option: Engineering, B.S. at Abington Campus",
+    "listed_course_id": "MATH 141",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:abington:math-231:ge-plan-4:2-fall",
+    "required_course_id": "2026-27:ge:abington:math-231",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "Abington",
+    "option_or_track": "Multi-Disciplinary Engineering Design Option",
+    "plan": "Multi-Disciplinary Engineering Design Option: Engineering, B.S. at Abington Campus",
+    "listed_course_id": "MATH 231",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:abington:math-251:ge-plan-4:2-spring",
+    "required_course_id": "2026-27:ge:abington:math-251",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "Abington",
+    "option_or_track": "Multi-Disciplinary Engineering Design Option",
+    "plan": "Multi-Disciplinary Engineering Design Option: Engineering, B.S. at Abington Campus",
+    "listed_course_id": "MATH 251",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:abington:phys-211:ge-plan-4:1-spring",
+    "required_course_id": "2026-27:ge:abington:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "Abington",
+    "option_or_track": "Multi-Disciplinary Engineering Design Option",
+    "plan": "Multi-Disciplinary Engineering Design Option: Engineering, B.S. at Abington Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:abington:phys-212:ge-plan-4:2-fall",
+    "required_course_id": "2026-27:ge:abington:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "Abington",
+    "option_or_track": "Multi-Disciplinary Engineering Design Option",
+    "plan": "Multi-Disciplinary Engineering Design Option: Engineering, B.S. at Abington Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:abington:phys-214:ge-plan-4:2-spring",
+    "required_course_id": "2026-27:ge:abington:phys-214",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "Abington",
+    "option_or_track": "Multi-Disciplinary Engineering Design Option",
+    "plan": "Multi-Disciplinary Engineering Design Option: Engineering, B.S. at Abington Campus",
+    "listed_course_id": "PHYS 214",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-4"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:brandywine:chem-110:ge-plan-5:1-fall",
+    "required_course_id": "2026-27:ge:brandywine:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "Brandywine",
+    "option_or_track": "Multi-Disciplinary Engineering Design Option",
+    "plan": "Multi-Disciplinary Engineering Design Option: Engineering, B.S. at Brandywine Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-5"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:brandywine:chem-111:ge-plan-5:1-fall",
+    "required_course_id": "2026-27:ge:brandywine:chem-111",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "Brandywine",
+    "option_or_track": "Multi-Disciplinary Engineering Design Option",
+    "plan": "Multi-Disciplinary Engineering Design Option: Engineering, B.S. at Brandywine Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-5"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:brandywine:math-140:ge-plan-5:1-fall",
+    "required_course_id": "2026-27:ge:brandywine:math-140",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "Brandywine",
+    "option_or_track": "Multi-Disciplinary Engineering Design Option",
+    "plan": "Multi-Disciplinary Engineering Design Option: Engineering, B.S. at Brandywine Campus",
+    "listed_course_id": "MATH 140",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-5"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:brandywine:math-141:ge-plan-5:1-spring",
+    "required_course_id": "2026-27:ge:brandywine:math-141",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "Brandywine",
+    "option_or_track": "Multi-Disciplinary Engineering Design Option",
+    "plan": "Multi-Disciplinary Engineering Design Option: Engineering, B.S. at Brandywine Campus",
+    "listed_course_id": "MATH 141",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-5"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:brandywine:math-231:ge-plan-5:2-fall",
+    "required_course_id": "2026-27:ge:brandywine:math-231",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "Brandywine",
+    "option_or_track": "Multi-Disciplinary Engineering Design Option",
+    "plan": "Multi-Disciplinary Engineering Design Option: Engineering, B.S. at Brandywine Campus",
+    "listed_course_id": "MATH 231",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-5"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:brandywine:math-251:ge-plan-5:2-spring",
+    "required_course_id": "2026-27:ge:brandywine:math-251",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "Brandywine",
+    "option_or_track": "Multi-Disciplinary Engineering Design Option",
+    "plan": "Multi-Disciplinary Engineering Design Option: Engineering, B.S. at Brandywine Campus",
+    "listed_course_id": "MATH 251",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-5"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:brandywine:phys-211:ge-plan-5:1-spring",
+    "required_course_id": "2026-27:ge:brandywine:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "Brandywine",
+    "option_or_track": "Multi-Disciplinary Engineering Design Option",
+    "plan": "Multi-Disciplinary Engineering Design Option: Engineering, B.S. at Brandywine Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-5"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:brandywine:phys-212:ge-plan-5:2-fall",
+    "required_course_id": "2026-27:ge:brandywine:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "Brandywine",
+    "option_or_track": "Multi-Disciplinary Engineering Design Option",
+    "plan": "Multi-Disciplinary Engineering Design Option: Engineering, B.S. at Brandywine Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-5"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:brandywine:phys-214:ge-plan-5:2-spring",
+    "required_course_id": "2026-27:ge:brandywine:phys-214",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "Brandywine",
+    "option_or_track": "Multi-Disciplinary Engineering Design Option",
+    "plan": "Multi-Disciplinary Engineering Design Option: Engineering, B.S. at Brandywine Campus",
+    "listed_course_id": "PHYS 214",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-5"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:dubois:chem-110:ge-plan-2:1-fall",
+    "required_course_id": "2026-27:ge:dubois:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "DuBois",
+    "option_or_track": "Applied Materials Option",
+    "plan": "Applied Materials Option: Engineering, B.S. at DuBois Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:dubois:chem-111:ge-plan-2:1-fall",
+    "required_course_id": "2026-27:ge:dubois:chem-111",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "DuBois",
+    "option_or_track": "Applied Materials Option",
+    "plan": "Applied Materials Option: Engineering, B.S. at DuBois Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:dubois:math-140:ge-plan-2:1-fall",
+    "required_course_id": "2026-27:ge:dubois:math-140",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "DuBois",
+    "option_or_track": "Applied Materials Option",
+    "plan": "Applied Materials Option: Engineering, B.S. at DuBois Campus",
+    "listed_course_id": "MATH 140",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:dubois:math-141:ge-plan-2:1-spring",
+    "required_course_id": "2026-27:ge:dubois:math-141",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "DuBois",
+    "option_or_track": "Applied Materials Option",
+    "plan": "Applied Materials Option: Engineering, B.S. at DuBois Campus",
+    "listed_course_id": "MATH 141",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:dubois:math-231:ge-plan-2:2-fall",
+    "required_course_id": "2026-27:ge:dubois:math-231",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "DuBois",
+    "option_or_track": "Applied Materials Option",
+    "plan": "Applied Materials Option: Engineering, B.S. at DuBois Campus",
+    "listed_course_id": "MATH 231",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:dubois:math-251:ge-plan-2:2-spring",
+    "required_course_id": "2026-27:ge:dubois:math-251",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "DuBois",
+    "option_or_track": "Applied Materials Option",
+    "plan": "Applied Materials Option: Engineering, B.S. at DuBois Campus",
+    "listed_course_id": "MATH 251",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:dubois:phys-211:ge-plan-2:1-spring",
+    "required_course_id": "2026-27:ge:dubois:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "DuBois",
+    "option_or_track": "Applied Materials Option",
+    "plan": "Applied Materials Option: Engineering, B.S. at DuBois Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:dubois:phys-212:ge-plan-2:2-fall",
+    "required_course_id": "2026-27:ge:dubois:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "DuBois",
+    "option_or_track": "Applied Materials Option",
+    "plan": "Applied Materials Option: Engineering, B.S. at DuBois Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:dubois:phys-214:ge-plan-2:2-spring",
+    "required_course_id": "2026-27:ge:dubois:phys-214",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "DuBois",
+    "option_or_track": "Applied Materials Option",
+    "plan": "Applied Materials Option: Engineering, B.S. at DuBois Campus",
+    "listed_course_id": "PHYS 214",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:hazleton:chem-110:ge-plan-1:1-fall",
+    "required_course_id": "2026-27:ge:hazleton:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "Hazleton",
+    "option_or_track": "Alternative Energy and Power Generation Option",
+    "plan": "Alternative Energy and Power Generation Option: Engineering, B.S. at Hazleton Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:hazleton:chem-111:ge-plan-1:1-fall",
+    "required_course_id": "2026-27:ge:hazleton:chem-111",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "Hazleton",
+    "option_or_track": "Alternative Energy and Power Generation Option",
+    "plan": "Alternative Energy and Power Generation Option: Engineering, B.S. at Hazleton Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:hazleton:math-140:ge-plan-1:1-fall",
+    "required_course_id": "2026-27:ge:hazleton:math-140",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "Hazleton",
+    "option_or_track": "Alternative Energy and Power Generation Option",
+    "plan": "Alternative Energy and Power Generation Option: Engineering, B.S. at Hazleton Campus",
+    "listed_course_id": "MATH 140",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:hazleton:math-141:ge-plan-1:1-spring",
+    "required_course_id": "2026-27:ge:hazleton:math-141",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "Hazleton",
+    "option_or_track": "Alternative Energy and Power Generation Option",
+    "plan": "Alternative Energy and Power Generation Option: Engineering, B.S. at Hazleton Campus",
+    "listed_course_id": "MATH 141",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:hazleton:math-231:ge-plan-1:2-spring",
+    "required_course_id": "2026-27:ge:hazleton:math-231",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "Hazleton",
+    "option_or_track": "Alternative Energy and Power Generation Option",
+    "plan": "Alternative Energy and Power Generation Option: Engineering, B.S. at Hazleton Campus",
+    "listed_course_id": "MATH 231",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:hazleton:math-251:ge-plan-1:2-fall",
+    "required_course_id": "2026-27:ge:hazleton:math-251",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "Hazleton",
+    "option_or_track": "Alternative Energy and Power Generation Option",
+    "plan": "Alternative Energy and Power Generation Option: Engineering, B.S. at Hazleton Campus",
+    "listed_course_id": "MATH 251",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:hazleton:phys-211:ge-plan-1:1-spring",
+    "required_course_id": "2026-27:ge:hazleton:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "Hazleton",
+    "option_or_track": "Alternative Energy and Power Generation Option",
+    "plan": "Alternative Energy and Power Generation Option: Engineering, B.S. at Hazleton Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:hazleton:phys-212:ge-plan-1:2-fall",
+    "required_course_id": "2026-27:ge:hazleton:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "Hazleton",
+    "option_or_track": "Alternative Energy and Power Generation Option",
+    "plan": "Alternative Energy and Power Generation Option: Engineering, B.S. at Hazleton Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:hazleton:phys-214:ge-plan-1:3-spring",
+    "required_course_id": "2026-27:ge:hazleton:phys-214",
+    "academic_year": 3,
+    "semester": "spring",
+    "suggested_semester": 6,
+    "campus": "Hazleton",
+    "option_or_track": "Alternative Energy and Power Generation Option",
+    "plan": "Alternative Energy and Power Generation Option: Engineering, B.S. at Hazleton Campus",
+    "listed_course_id": "PHYS 214",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:lehigh-valley:chem-110:ge-plan-3:1-fall",
+    "required_course_id": "2026-27:ge:lehigh-valley:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "Lehigh Valley",
+    "option_or_track": "Engineering Design and Innovation Option",
+    "plan": "Engineering Design and Innovation Option: Engineering, B.S. at Lehigh Valley Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:lehigh-valley:chem-111:ge-plan-3:1-fall",
+    "required_course_id": "2026-27:ge:lehigh-valley:chem-111",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "Lehigh Valley",
+    "option_or_track": "Engineering Design and Innovation Option",
+    "plan": "Engineering Design and Innovation Option: Engineering, B.S. at Lehigh Valley Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:lehigh-valley:math-140:ge-plan-3:1-fall",
+    "required_course_id": "2026-27:ge:lehigh-valley:math-140",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "Lehigh Valley",
+    "option_or_track": "Engineering Design and Innovation Option",
+    "plan": "Engineering Design and Innovation Option: Engineering, B.S. at Lehigh Valley Campus",
+    "listed_course_id": "MATH 140",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:lehigh-valley:math-141:ge-plan-3:1-spring",
+    "required_course_id": "2026-27:ge:lehigh-valley:math-141",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "Lehigh Valley",
+    "option_or_track": "Engineering Design and Innovation Option",
+    "plan": "Engineering Design and Innovation Option: Engineering, B.S. at Lehigh Valley Campus",
+    "listed_course_id": "MATH 141",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:lehigh-valley:math-231:ge-plan-3:2-spring",
+    "required_course_id": "2026-27:ge:lehigh-valley:math-231",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "Lehigh Valley",
+    "option_or_track": "Engineering Design and Innovation Option",
+    "plan": "Engineering Design and Innovation Option: Engineering, B.S. at Lehigh Valley Campus",
+    "listed_course_id": "MATH 231",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:lehigh-valley:math-251:ge-plan-3:2-fall",
+    "required_course_id": "2026-27:ge:lehigh-valley:math-251",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "Lehigh Valley",
+    "option_or_track": "Engineering Design and Innovation Option",
+    "plan": "Engineering Design and Innovation Option: Engineering, B.S. at Lehigh Valley Campus",
+    "listed_course_id": "MATH 251",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:lehigh-valley:phys-211:ge-plan-3:1-fall",
+    "required_course_id": "2026-27:ge:lehigh-valley:phys-211",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "Lehigh Valley",
+    "option_or_track": "Engineering Design and Innovation Option",
+    "plan": "Engineering Design and Innovation Option: Engineering, B.S. at Lehigh Valley Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:lehigh-valley:phys-212:ge-plan-3:1-spring",
+    "required_course_id": "2026-27:ge:lehigh-valley:phys-212",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "Lehigh Valley",
+    "option_or_track": "Engineering Design and Innovation Option",
+    "plan": "Engineering Design and Innovation Option: Engineering, B.S. at Lehigh Valley Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ge:lehigh-valley:phys-214:ge-plan-3:2-spring",
+    "required_course_id": "2026-27:ge:lehigh-valley:phys-214",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "Lehigh Valley",
+    "option_or_track": "Engineering Design and Innovation Option",
+    "plan": "Engineering Design and Innovation Option: Engineering, B.S. at Lehigh Valley Campus",
+    "listed_course_id": "PHYS 214",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ge-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ie:university-park:chem-110:ie-plan-1:1-fall",
+    "required_course_id": "2026-27:ie:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "General Option",
+    "plan": "General Option: Industrial Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ie-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ie:university-park:chem-110:ie-plan-2:1-fall",
+    "required_course_id": "2026-27:ie:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Service Systems Engineering Option",
+    "plan": "Service Systems Engineering Option: Industrial Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ie-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ie:university-park:chem-111:ie-plan-1:1-spring",
+    "required_course_id": "2026-27:ie:university-park:chem-111",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "General Option",
+    "plan": "General Option: Industrial Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ie-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ie:university-park:chem-111:ie-plan-2:1-spring",
+    "required_course_id": "2026-27:ie:university-park:chem-111",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Service Systems Engineering Option",
+    "plan": "Service Systems Engineering Option: Industrial Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ie-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ie:university-park:math-140:ie-plan-1:1-fall",
+    "required_course_id": "2026-27:ie:university-park:math-140",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "General Option",
+    "plan": "General Option: Industrial Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 140",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ie-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ie:university-park:math-140:ie-plan-2:1-fall",
+    "required_course_id": "2026-27:ie:university-park:math-140",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": "Service Systems Engineering Option",
+    "plan": "Service Systems Engineering Option: Industrial Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 140",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ie-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ie:university-park:math-141:ie-plan-1:1-spring",
+    "required_course_id": "2026-27:ie:university-park:math-141",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "General Option",
+    "plan": "General Option: Industrial Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 141",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ie-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ie:university-park:math-141:ie-plan-2:1-spring",
+    "required_course_id": "2026-27:ie:university-park:math-141",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Service Systems Engineering Option",
+    "plan": "Service Systems Engineering Option: Industrial Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 141",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ie-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ie:university-park:math-220:ie-plan-1:2-fall",
+    "required_course_id": "2026-27:ie:university-park:math-220",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "General Option",
+    "plan": "General Option: Industrial Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 220",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ie-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ie:university-park:math-220:ie-plan-2:2-fall",
+    "required_course_id": "2026-27:ie:university-park:math-220",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "Service Systems Engineering Option",
+    "plan": "Service Systems Engineering Option: Industrial Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 220",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ie-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ie:university-park:math-231:ie-plan-1:2-fall",
+    "required_course_id": "2026-27:ie:university-park:math-231",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "General Option",
+    "plan": "General Option: Industrial Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 231",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ie-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ie:university-park:math-231:ie-plan-2:2-fall",
+    "required_course_id": "2026-27:ie:university-park:math-231",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "Service Systems Engineering Option",
+    "plan": "Service Systems Engineering Option: Industrial Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 231",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ie-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ie:university-park:math-250:ie-plan-1:2-spring",
+    "required_course_id": "2026-27:ie:university-park:math-250",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": "General Option",
+    "plan": "General Option: Industrial Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 250",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ie-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ie:university-park:math-250:ie-plan-2:2-spring",
+    "required_course_id": "2026-27:ie:university-park:math-250",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": "Service Systems Engineering Option",
+    "plan": "Service Systems Engineering Option: Industrial Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 250",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ie-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ie:university-park:phys-211:ie-plan-1:1-spring",
+    "required_course_id": "2026-27:ie:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "General Option",
+    "plan": "General Option: Industrial Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ie-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ie:university-park:phys-211:ie-plan-2:1-spring",
+    "required_course_id": "2026-27:ie:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": "Service Systems Engineering Option",
+    "plan": "Service Systems Engineering Option: Industrial Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ie-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ie:university-park:phys-212:ie-plan-1:2-fall",
+    "required_course_id": "2026-27:ie:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "General Option",
+    "plan": "General Option: Industrial Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ie-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:ie:university-park:phys-212:ie-plan-2:2-fall",
+    "required_course_id": "2026-27:ie:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": "Service Systems Engineering Option",
+    "plan": "Service Systems Engineering Option: Industrial Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "ie-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:scranton:chem-110:me-plan-3:1-fall",
+    "required_course_id": "2026-27:me:scranton:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "Scranton",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at Scranton Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:scranton:math-140:me-plan-3:1-fall",
+    "required_course_id": "2026-27:me:scranton:math-140",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "Scranton",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at Scranton Campus",
+    "listed_course_id": "MATH 140",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:scranton:math-141:me-plan-3:1-spring",
+    "required_course_id": "2026-27:me:scranton:math-141",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "Scranton",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at Scranton Campus",
+    "listed_course_id": "MATH 141",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:scranton:math-220:me-plan-3:2-spring",
+    "required_course_id": "2026-27:me:scranton:math-220",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "Scranton",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at Scranton Campus",
+    "listed_course_id": "MATH 220",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:scranton:math-231:me-plan-3:2-spring",
+    "required_course_id": "2026-27:me:scranton:math-231",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "Scranton",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at Scranton Campus",
+    "listed_course_id": "MATH 231",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:scranton:math-251:me-plan-3:2-fall",
+    "required_course_id": "2026-27:me:scranton:math-251",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "Scranton",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at Scranton Campus",
+    "listed_course_id": "MATH 251",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:scranton:phys-211:me-plan-3:1-spring",
+    "required_course_id": "2026-27:me:scranton:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "Scranton",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at Scranton Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:scranton:phys-212:me-plan-3:2-fall",
+    "required_course_id": "2026-27:me:scranton:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "Scranton",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at Scranton Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:university-park:chem-110:me-plan-1:1-fall",
+    "required_course_id": "2026-27:me:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at University Park Campus (Last Names Starting with A-K)",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:university-park:chem-110:me-plan-2:1-fall",
+    "required_course_id": "2026-27:me:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at University Park Campus (Last Names Starting with L-Z)",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:university-park:math-140:me-plan-1:1-fall",
+    "required_course_id": "2026-27:me:university-park:math-140",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at University Park Campus (Last Names Starting with A-K)",
+    "listed_course_id": "MATH 140",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:university-park:math-140:me-plan-2:1-fall",
+    "required_course_id": "2026-27:me:university-park:math-140",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at University Park Campus (Last Names Starting with L-Z)",
+    "listed_course_id": "MATH 140",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:university-park:math-141:me-plan-1:1-spring",
+    "required_course_id": "2026-27:me:university-park:math-141",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at University Park Campus (Last Names Starting with A-K)",
+    "listed_course_id": "MATH 141",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:university-park:math-141:me-plan-2:1-spring",
+    "required_course_id": "2026-27:me:university-park:math-141",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at University Park Campus (Last Names Starting with L-Z)",
+    "listed_course_id": "MATH 141",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:university-park:math-220:me-plan-1:1-spring",
+    "required_course_id": "2026-27:me:university-park:math-220",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at University Park Campus (Last Names Starting with A-K)",
+    "listed_course_id": "MATH 220",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:university-park:math-220:me-plan-2:1-spring",
+    "required_course_id": "2026-27:me:university-park:math-220",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at University Park Campus (Last Names Starting with L-Z)",
+    "listed_course_id": "MATH 220",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:university-park:math-231:me-plan-1:2-spring",
+    "required_course_id": "2026-27:me:university-park:math-231",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at University Park Campus (Last Names Starting with A-K)",
+    "listed_course_id": "MATH 231",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:university-park:math-231:me-plan-2:2-spring",
+    "required_course_id": "2026-27:me:university-park:math-231",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at University Park Campus (Last Names Starting with L-Z)",
+    "listed_course_id": "MATH 231",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:university-park:math-251:me-plan-1:2-fall",
+    "required_course_id": "2026-27:me:university-park:math-251",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at University Park Campus (Last Names Starting with A-K)",
+    "listed_course_id": "MATH 251",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:university-park:math-251:me-plan-2:2-fall",
+    "required_course_id": "2026-27:me:university-park:math-251",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at University Park Campus (Last Names Starting with L-Z)",
+    "listed_course_id": "MATH 251",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:university-park:phys-211:me-plan-1:1-spring",
+    "required_course_id": "2026-27:me:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at University Park Campus (Last Names Starting with A-K)",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:university-park:phys-211:me-plan-2:1-spring",
+    "required_course_id": "2026-27:me:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at University Park Campus (Last Names Starting with L-Z)",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:university-park:phys-212:me-plan-1:2-fall",
+    "required_course_id": "2026-27:me:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at University Park Campus (Last Names Starting with A-K)",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:me:university-park:phys-212:me-plan-2:2-fall",
+    "required_course_id": "2026-27:me:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Mechanical Engineering, B.S. at University Park Campus (Last Names Starting with L-Z)",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "me-plan-2"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:nuce:university-park:chem-110:nuce-plan-1:1-fall",
+    "required_course_id": "2026-27:nuce:university-park:chem-110",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Nuclear Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 110",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "nuce-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:nuce:university-park:chem-111:nuce-plan-1:1-fall",
+    "required_course_id": "2026-27:nuce:university-park:chem-111",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Nuclear Engineering, B.S. at University Park Campus",
+    "listed_course_id": "CHEM 111",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "nuce-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:nuce:university-park:math-230:nuce-plan-1:2-spring",
+    "required_course_id": "2026-27:nuce:university-park:math-230",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Nuclear Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 230",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "nuce-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:nuce:university-park:math-251:nuce-plan-1:2-fall",
+    "required_course_id": "2026-27:nuce:university-park:math-251",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Nuclear Engineering, B.S. at University Park Campus",
+    "listed_course_id": "MATH 251",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "nuce-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:nuce:university-park:phys-211:nuce-plan-1:1-spring",
+    "required_course_id": "2026-27:nuce:university-park:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Nuclear Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "nuce-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:nuce:university-park:phys-212:nuce-plan-1:2-fall",
+    "required_course_id": "2026-27:nuce:university-park:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Nuclear Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "nuce-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:nuce:university-park:phys-214:nuce-plan-1:2-spring",
+    "required_course_id": "2026-27:nuce:university-park:phys-214",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "University Park",
+    "option_or_track": null,
+    "plan": "Nuclear Engineering, B.S. at University Park Campus",
+    "listed_course_id": "PHYS 214",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "nuce-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:sure:wilkes-barre:math-140:sure-plan-1:1-fall",
+    "required_course_id": "2026-27:sure:wilkes-barre:math-140",
+    "academic_year": 1,
+    "semester": "fall",
+    "suggested_semester": 1,
+    "campus": "Wilkes-Barre",
+    "option_or_track": null,
+    "plan": "Surveying Engineering, B.S. at Wilkes-Barre Campus",
+    "listed_course_id": "MATH 140",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "sure-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:sure:wilkes-barre:math-141:sure-plan-1:1-spring",
+    "required_course_id": "2026-27:sure:wilkes-barre:math-141",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "Wilkes-Barre",
+    "option_or_track": null,
+    "plan": "Surveying Engineering, B.S. at Wilkes-Barre Campus",
+    "listed_course_id": "MATH 141",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "sure-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:sure:wilkes-barre:math-220:sure-plan-1:2-spring",
+    "required_course_id": "2026-27:sure:wilkes-barre:math-220",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "Wilkes-Barre",
+    "option_or_track": null,
+    "plan": "Surveying Engineering, B.S. at Wilkes-Barre Campus",
+    "listed_course_id": "MATH 220",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "sure-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:sure:wilkes-barre:math-230:sure-plan-1:2-fall",
+    "required_course_id": "2026-27:sure:wilkes-barre:math-230",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "Wilkes-Barre",
+    "option_or_track": null,
+    "plan": "Surveying Engineering, B.S. at Wilkes-Barre Campus",
+    "listed_course_id": "MATH 230",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "sure-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:sure:wilkes-barre:math-251:sure-plan-1:2-spring",
+    "required_course_id": "2026-27:sure:wilkes-barre:math-251",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "Wilkes-Barre",
+    "option_or_track": null,
+    "plan": "Surveying Engineering, B.S. at Wilkes-Barre Campus",
+    "listed_course_id": "MATH 251",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "sure-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:sure:wilkes-barre:phys-211:sure-plan-1:1-spring",
+    "required_course_id": "2026-27:sure:wilkes-barre:phys-211",
+    "academic_year": 1,
+    "semester": "spring",
+    "suggested_semester": 2,
+    "campus": "Wilkes-Barre",
+    "option_or_track": null,
+    "plan": "Surveying Engineering, B.S. at Wilkes-Barre Campus",
+    "listed_course_id": "PHYS 211",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "sure-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:sure:wilkes-barre:phys-212:sure-plan-1:2-fall",
+    "required_course_id": "2026-27:sure:wilkes-barre:phys-212",
+    "academic_year": 2,
+    "semester": "fall",
+    "suggested_semester": 3,
+    "campus": "Wilkes-Barre",
+    "option_or_track": null,
+    "plan": "Surveying Engineering, B.S. at Wilkes-Barre Campus",
+    "listed_course_id": "PHYS 212",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "sure-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "2026-27:sure:wilkes-barre:phys-214:sure-plan-1:2-spring",
+    "required_course_id": "2026-27:sure:wilkes-barre:phys-214",
+    "academic_year": 2,
+    "semester": "spring",
+    "suggested_semester": 4,
+    "campus": "Wilkes-Barre",
+    "option_or_track": null,
+    "plan": "Surveying Engineering, B.S. at Wilkes-Barre Campus",
+    "listed_course_id": "PHYS 214",
+    "catalog_edition": "2026-2027",
+    "source_ids": [
+      "sure-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  }
+]

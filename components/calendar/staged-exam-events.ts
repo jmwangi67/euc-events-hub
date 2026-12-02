@@ -75,6 +75,16 @@ export function stagedExamCalendarItems(
             : claim.sourceStatus === "reported-unverified"
               ? "Source-reported, not independently verified"
               : claim.sourceStatus.replaceAll("-", " ");
+        const publicCard = claim.publicationStatus === "approved-for-public";
+        const warning = [
+          segment.possible && "Possible additional date",
+          (conflicting || claim.sourceStatus === "conflicting") &&
+            "Conflicting source information",
+          claim.sourceStatus === "requested-unapproved" &&
+            "Requested, not approved",
+        ]
+          .filter(Boolean)
+          .join(" · ");
         const timeLabel = timed
           ? formatEventTime({
               allDay: false,
@@ -102,14 +112,18 @@ export function stagedExamCalendarItems(
           extendedProps: {
             kind: "exam-review",
             canonicalExamId: exam.id,
+            compactExam: publicCard,
+            cardWarning: warning,
+
             certainty:
               claim.publicationStatus === "approved-for-public"
                 ? status
                 : undefined,
-            category,
-            reviewDates: timed
-              ? undefined
-              : `Reported dates: ${dateLabel}${possibleDates(claim.timing).length ? ` · ${possibleDates(claim.timing).length} additional possible date(s)` : ""}`,
+            category: publicCard ? warning : category,
+            reviewDates:
+              timed || publicCard
+                ? undefined
+                : `Reported dates: ${dateLabel}${possibleDates(claim.timing).length ? ` · ${possibleDates(claim.timing).length} additional possible date(s)` : ""}`,
             timeLabel,
             listTimes: timed
               ? listEventTimes({
@@ -118,7 +132,9 @@ export function stagedExamCalendarItems(
                   end: timed.end,
                 })
               : [segment.possible ? "Possible date" : "Time unknown"],
-            reviewLabel: `${title}. ${timeLabel}. ${category}. ${claim.designation ?? "Exam designation not supplied"}. ${dataset.termId}. One canonical exam; date options are not separate examinations. Open ${claim.publicationStatus === "approved-for-public" ? "exam details" : "exam review details"}.`,
+            reviewLabel: publicCard
+              ? `${title}. ${timed ? timeLabel : `${formatAllDayDate(segment.start)} · Time unknown`}. ${warning ? `${warning}. ` : ""}Open exam details.`
+              : `${title}. ${timeLabel}. ${category}. ${claim.designation ?? "Exam designation not supplied"}. ${dataset.termId}. One canonical exam; date options are not separate examinations. Open ${claim.publicationStatus === "approved-for-public" ? "exam details" : "exam review details"}.`,
           },
         });
       }

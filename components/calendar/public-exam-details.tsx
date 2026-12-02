@@ -1,3 +1,6 @@
+import { ExamCurriculum } from "./exam-curriculum";
+import type { CourseCurriculum } from "../../lib/domain/course-curriculum";
+import type { PlanningAudience } from "../../lib/domain/planning-audience";
 import type { PublicExam } from "../../lib/data/contracts";
 import type { StagedExamDataset } from "../../lib/exams/staging";
 import {
@@ -19,9 +22,13 @@ export function PublicExamDetails({
   exam,
   dataset,
   triggerId,
+  curriculum,
+  audience,
   onClose,
 }: {
   exam: PublicExam;
+  curriculum: CourseCurriculum[];
+  audience?: PlanningAudience;
   dataset: StagedExamDataset;
   triggerId: string;
   onClose: () => void;
@@ -37,6 +44,13 @@ export function PublicExamDetails({
       <p>
         Fall 2026 schedule pilot. Date options belong to one exam occurrence.
       </p>
+      {curriculum.map((course) => (
+        <ExamCurriculum
+          key={course.courseId}
+          course={course}
+          audience={audience}
+        />
+      ))}
       {exam.scheduleOrderNumber && (
         <p>
           Exam number follows the order of dates in the supplied schedule. The
@@ -55,6 +69,10 @@ export function PublicExamDetails({
               <div>
                 <dt>Status</dt>
                 <dd>{statuses[claim.sourceStatus]}</dd>
+              </div>
+              <div>
+                <dt>Publication</dt>
+                <dd>{claim.publicationStatus.replaceAll("-", " ")}</dd>
               </div>
               {claim.designation && (
                 <div>
@@ -91,6 +109,8 @@ export function PublicExamDetails({
                         start: claim.timing.start,
                         end: claim.timing.end,
                       })}
+                      {claim.timing.basis === "explicit" &&
+                        " · Explicitly reported hours"}
                       {claim.timing.basis === "source-default" &&
                         " · Source-wide default, course-specific time unverified"}
                     </>
@@ -101,7 +121,7 @@ export function PublicExamDetails({
               </div>
               <div>
                 <dt>Sections and audience</dt>
-                <dd>Sections, major relevance and academic year unknown.</dd>
+                <dd>Sections, enrollment and actual academic year unknown.</dd>
               </div>
               <div>
                 <dt>Source</dt>

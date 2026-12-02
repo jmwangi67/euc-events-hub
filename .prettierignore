@@ -5,3 +5,5 @@ next-env.d.ts
 docs
 AGENTS.md
 data/local
+# Preserve the reviewed research export and its SHA-256 checksums.
+data/curriculum/2026-2027/*.json

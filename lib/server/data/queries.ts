@@ -1,4 +1,5 @@
 import "server-only";
+import { curriculum } from "./curriculum";
 import {
   calendarQuerySchema,
   calendarDataSchema,
@@ -62,7 +63,25 @@ export async function readCalendar(input: unknown) {
     filters?.categories?.length,
   );
   const examContext = !discoveryFilter && !filters?.universityOnly;
+  const exams = examContext
+    ? queryStagedExams(publicExamDataset, window.start, window.end).filter(
+        (exam) =>
+          !search ||
+          exam.title.toLowerCase().includes(search) ||
+          exam.claims.some((claim) =>
+            `academic exam ${claim.courseId} ${claim.designation ?? ""}`
+              .toLowerCase()
+              .includes(search),
+          ),
+      )
+    : [];
+  const courseIds = new Set(
+    exams.flatMap((exam) => exam.claims.map((c) => c.courseId)),
+  );
   return calendarDataSchema.parse({
+    curriculum: [...courseIds].flatMap(
+      (id) => curriculum.byCourse.get(id) ?? [],
+    ),
     events: getEvents(
       { ...window, filters: planning ? undefined : filters },
       publicData.events,
@@ -71,22 +90,14 @@ export async function readCalendar(input: unknown) {
     exams: [],
     publicExams: {
       ...publicExamDataset,
-      exams: examContext
-        ? queryStagedExams(publicExamDataset, window.start, window.end).filter(
-            (exam) =>
-              !search ||
-              exam.title.toLowerCase().includes(search) ||
-              exam.claims.some((claim) =>
-                `academic exam ${claim.courseId} ${claim.designation ?? ""}`
-                  .toLowerCase()
-                  .includes(search),
-              ),
-          )
-        : [],
+      exams,
     },
     externalEvents: discoveryFilter
       ? []
-      : getExternalEvents(window, publicData.externalEvents).filter(
+      : getExternalEvents(
+          { ...window, displayIntervals: true },
+          publicData.externalEvents,
+        ).filter(
           (event) =>
             (!filters?.universityOnly || event.scope === "psu-wide") &&
             (!search ||

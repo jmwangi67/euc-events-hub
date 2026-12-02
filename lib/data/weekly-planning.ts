@@ -1,3 +1,4 @@
+import { calendarInterval } from "../domain/calendar-duration";
 import { dateOnlySchema } from "../domain/models";
 import {
   externalEvents,
@@ -21,19 +22,29 @@ export function getOrganizationClusters() {
   return structuredClone(organizationClusters);
 }
 export function getExternalEvents(
-  window: DateWindow & { includeIdentityAlternatives?: boolean },
+  window: DateWindow & {
+    includeIdentityAlternatives?: boolean;
+    displayIntervals?: boolean;
+  },
   eventFixtures: readonly ExternalEvent[] = externalEvents,
 ) {
   dateOnlySchema.parse(window.start);
   dateOnlySchema.parse(window.end);
   if (window.end <= window.start)
     throw new RangeError("Window end must follow start.");
-  const matching = eventFixtures.filter((event) =>
-    intervalsOverlap(eventInterval(event), {
-      start: easternDayStart(window.start),
-      end: easternDayStart(window.end),
-    }),
-  );
+  const range = {
+    start: easternDayStart(window.start),
+    end: easternDayStart(window.end),
+  };
+  const matching = eventFixtures.filter((event) => {
+    const display = window.displayIntervals
+      ? calendarInterval(event)
+      : undefined;
+    return intervalsOverlap(
+      display && display.method !== "unknown" ? display : eventInterval(event),
+      range,
+    );
+  });
   const matchingIds = new Set(matching.map((event) => event.id));
   return structuredClone(
     window.includeIdentityAlternatives

@@ -21,6 +21,7 @@ function context(
     lastDate?: string;
     clock?: string;
     doors?: string;
+    sport?: ExternalEvent["sport"];
     note?: string;
     ownerReported?: boolean;
     scope?: ExternalEvent["scope"];
@@ -44,6 +45,7 @@ function context(
         ? "psu-wide"
         : "campus-local"),
     dateWide: details.dateWide,
+    sport: details.sport,
     reportedStart: details.clock
       ? resolveEasternLocal(startDate, details.clock)
       : undefined,
@@ -148,6 +150,7 @@ const arenaAthletics = [
   [
     "cleveland-state",
     "PSU Women’s Basketball vs Cleveland State",
+    "womens-basketball",
     "2026-11-02",
     "17:00",
     "psu-vs-cleveland-state",
@@ -156,6 +159,7 @@ const arenaAthletics = [
   [
     "canisius",
     "PSU Men’s Basketball vs Canisius",
+    "mens-basketball",
     "2026-11-02",
     "19:30",
     "psu-vs-canisius",
@@ -164,6 +168,7 @@ const arenaAthletics = [
   [
     "chattanooga",
     "PSU Men’s Basketball vs Chattanooga",
+    "mens-basketball",
     "2026-11-05",
     "18:00",
     "psu-vs-chattanooga",
@@ -172,6 +177,7 @@ const arenaAthletics = [
   [
     "mercyhurst",
     "PSU Men’s Basketball vs Mercyhurst",
+    "mens-basketball",
     "2026-11-12",
     "18:30",
     "psu-vs-mercyhurst",
@@ -180,6 +186,7 @@ const arenaAthletics = [
   [
     "new-haven",
     "PSU Men’s Basketball vs New Haven",
+    "mens-basketball",
     "2026-11-15",
     "16:30",
     "psu-vs-newhaven",
@@ -188,6 +195,7 @@ const arenaAthletics = [
   [
     "iu-indy",
     "PSU Men’s Basketball vs IU Indy",
+    "mens-basketball",
     "2026-11-18",
     "18:30",
     "psu-vs-iuindy",
@@ -196,6 +204,7 @@ const arenaAthletics = [
   [
     "ualbany",
     "PSU Men’s Basketball vs UAlbany",
+    "mens-basketball",
     "2026-12-01",
     "19:00",
     "psu-vs-ualbany",
@@ -204,6 +213,7 @@ const arenaAthletics = [
   [
     "james-madison",
     "PSU Women’s Basketball vs James Madison",
+    "womens-basketball",
     "2026-12-02",
     "18:00",
     "psu-vs-james-madison",
@@ -212,6 +222,7 @@ const arenaAthletics = [
   [
     "nebraska",
     "PSU Men’s Basketball vs Nebraska",
+    "mens-basketball",
     "2026-12-08",
     "20:00",
     "psu-vs-canisius-6",
@@ -220,6 +231,7 @@ const arenaAthletics = [
   [
     "army",
     "PSU Women’s Basketball vs Army",
+    "womens-basketball",
     "2026-12-10",
     "18:00",
     "psu-vs-army",
@@ -228,6 +240,7 @@ const arenaAthletics = [
   [
     "west-virginia-wrestling",
     "PSU Wrestling vs West Virginia",
+    "wrestling-dual",
     "2026-12-13",
     "12:00",
     "psu-vs-west-virginia",
@@ -236,6 +249,7 @@ const arenaAthletics = [
   [
     "ut-martin",
     "PSU Men’s Basketball vs UT Martin",
+    "mens-basketball",
     "2026-12-16",
     "18:30",
     "psu-vs-utmartin",
@@ -244,6 +258,7 @@ const arenaAthletics = [
   [
     "oregon",
     "PSU Men’s Basketball vs Oregon",
+    "mens-basketball",
     "2027-01-02",
     "14:00",
     "psu-vs-oregon",
@@ -252,6 +267,7 @@ const arenaAthletics = [
   [
     "rutgers-january",
     "PSU Women’s Basketball vs Rutgers",
+    "womens-basketball",
     "2027-01-08",
     "18:00",
     "psu-vs-rutgers-1",
@@ -260,6 +276,7 @@ const arenaAthletics = [
   [
     "northwestern",
     "PSU Men’s Basketball vs Northwestern",
+    "mens-basketball",
     "2027-01-10",
     "12:00",
     "psu-vs-northwestern",
@@ -268,6 +285,7 @@ const arenaAthletics = [
   [
     "michigan-wrestling",
     "PSU Wrestling vs Michigan",
+    "wrestling-dual",
     "2027-01-15",
     "19:00",
     "psu-vs-michigan-1",
@@ -276,6 +294,7 @@ const arenaAthletics = [
   [
     "purdue",
     "PSU Men’s Basketball vs Purdue",
+    "mens-basketball",
     "2027-01-20",
     "18:30",
     "psu-vs-purdue",
@@ -284,6 +303,7 @@ const arenaAthletics = [
   [
     "maryland-january",
     "PSU Men’s Basketball vs Maryland",
+    "mens-basketball",
     "2027-01-30",
     "12:00",
     "psu-vs-maryland",
@@ -292,6 +312,7 @@ const arenaAthletics = [
   [
     "indiana",
     "PSU Men’s Basketball vs Indiana",
+    "mens-basketball",
     "2027-02-02",
     "17:00",
     "psu-vs-indiana",
@@ -301,6 +322,7 @@ const arenaAthletics = [
   [
     "iowa-wrestling",
     "PSU Wrestling vs Iowa",
+    "wrestling-dual",
     "2027-02-05",
     "20:00",
     "psu-vs-iowa",
@@ -309,6 +331,7 @@ const arenaAthletics = [
   [
     "ohio-state",
     "PSU Men’s Basketball vs Ohio State",
+    "mens-basketball",
     "2027-02-06",
     "12:00",
     "psu-vs-ohiostate",
@@ -317,6 +340,7 @@ const arenaAthletics = [
   [
     "maryland-february",
     "PSU Women’s Basketball vs Maryland",
+    "womens-basketball",
     "2027-02-07",
     "13:00",
     "psu-vs-maryland-1",
@@ -325,6 +349,7 @@ const arenaAthletics = [
   [
     "washington",
     "PSU Men’s Basketball vs Washington",
+    "mens-basketball",
     "2027-02-17",
     "19:00",
     "psu-vs-washington",
@@ -333,6 +358,7 @@ const arenaAthletics = [
   [
     "michigan",
     "PSU Men’s Basketball vs Michigan",
+    "mens-basketball",
     "2027-02-23",
     "18:00",
     "psu-vs-michigan",
@@ -341,6 +367,7 @@ const arenaAthletics = [
   [
     "rutgers-march",
     "PSU Men’s Basketball vs Rutgers",
+    "mens-basketball",
     "2027-03-07",
     "15:00",
     "psu-vs-rutgers",
@@ -416,14 +443,14 @@ const football = [
     `https://gopsusports.com/sports/football/schedule/season/${date.slice(0, 4)}`,
     "football",
     stadium,
-    { clock },
+    { clock, sport: "football" },
   ),
 );
 
 export const publicContext = externalEventSchema.array().parse([
   ...academic,
   ...football,
-  ...arenaAthletics.map(([id, title, date, clock, slug, doors, note]) =>
+  ...arenaAthletics.map(([id, title, sport, date, clock, slug, doors, note]) =>
     context(
       `bjc-${id}`,
       title,
@@ -431,7 +458,7 @@ export const publicContext = externalEventSchema.array().parse([
       `https://bjc.psu.edu/events/detail/${slug}`,
       "athletic-event",
       bjc,
-      { clock, doors, note },
+      { clock, doors, note, sport },
     ),
   ),
   ...arena.map(([id, title, date, clock, category, url, doors, note]) =>

@@ -36,13 +36,18 @@ export function displayBusynessDays(
       item.display === "background"
     )
       return;
-    const first = item.allDay
-      ? String(item.start)
-      : easternDate(String(item.start));
+    const reportedDates = p?.estimatedEnd ? p.externalEvent : undefined;
+    const first = reportedDates
+      ? reportedDates.startDate
+      : item.allDay
+        ? String(item.start)
+        : easternDate(String(item.start));
     // Exclusive ends: a midnight end occupies no part of the following date.
-    const last = item.allDay
-      ? addCalendarDays(String(item.end), -1)
-      : easternDate(new Date(Date.parse(String(item.end)) - 1).toISOString());
+    const last = reportedDates
+      ? addCalendarDays(reportedDates.endDate, -1)
+      : item.allDay
+        ? addCalendarDays(String(item.end), -1)
+        : easternDate(new Date(Date.parse(String(item.end)) - 1).toISOString());
     const id = String(p?.canonicalExamId ?? p?.canonicalEventId ?? item.id);
     for (
       let date = first < range.start ? range.start : first;

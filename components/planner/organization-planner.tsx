@@ -42,6 +42,7 @@ import { EVENT_CATEGORIES } from "../../lib/domain/event-categories";
 import { EventCalendar } from "../calendar/event-calendar";
 import { EventDetails } from "../calendar/event-details";
 import { useCompactCalendar } from "../calendar/use-compact-calendar";
+import { potentialCalendarOverlaps } from "../../lib/domain/calendar-duration";
 import { ConflictPanel } from "./conflict-panel";
 import {
   ALL_LEVELS,
@@ -673,6 +674,14 @@ function LoadedOrganizationPlanner({
             <ConflictPanel
               proposal={proposal}
               conflicts={proposalAnalysis?.conflicts ?? []}
+              potential={
+                proposal && proposalContext
+                  ? potentialCalendarOverlaps(
+                      proposalContext.externalEvents,
+                      proposal,
+                    )
+                  : []
+              }
               majors={majors}
               onEventSelect={setSelectedId}
               onExamSelect={setSelectedExam}

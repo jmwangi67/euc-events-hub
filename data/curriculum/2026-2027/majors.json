@@ -1,0 +1,610 @@
+[
+  {
+    "id": "aersp",
+    "official_name": "Aerospace Engineering, B.S.",
+    "degree": "B.S.",
+    "abbreviation": "AERSP",
+    "plan_codes": [
+      "AERSP_BS"
+    ],
+    "existing_euc_id": null,
+    "id_status": "proposed",
+    "begin_campuses": [
+      "Any Penn State Campus"
+    ],
+    "completion_campuses": [
+      "University Park"
+    ],
+    "university_park": true,
+    "catalog_edition": "2026-2027",
+    "source_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/aerospace-engineering-bs/",
+    "source_ids": [
+      "college-list",
+      "aersp-program"
+    ],
+    "verified_on": "2026-12-01",
+    "plan_code_by_completion_campus": {
+      "University Park": "AERSP_BS"
+    },
+    "applicable_option_scope": "All options of this College of Engineering listing"
+  },
+  {
+    "id": "ae",
+    "official_name": "Architectural Engineering, B.A.E.",
+    "degree": "B.A.E.",
+    "abbreviation": "AE",
+    "plan_codes": [
+      "AE_BAE"
+    ],
+    "existing_euc_id": null,
+    "id_status": "proposed",
+    "begin_campuses": [
+      "Any Penn State Campus"
+    ],
+    "completion_campuses": [
+      "University Park"
+    ],
+    "university_park": true,
+    "catalog_edition": "2026-2027",
+    "source_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/architectural-engineering-bae/",
+    "source_ids": [
+      "college-list",
+      "ae-program"
+    ],
+    "verified_on": "2026-12-01",
+    "plan_code_by_completion_campus": {
+      "University Park": "AE_BAE"
+    },
+    "applicable_option_scope": "All options of this College of Engineering listing"
+  },
+  {
+    "id": "aie",
+    "official_name": "Artificial Intelligence Engineering, B.S.",
+    "degree": "B.S.",
+    "abbreviation": "AIE",
+    "plan_codes": [
+      "AIE_BS"
+    ],
+    "existing_euc_id": null,
+    "id_status": "proposed",
+    "begin_campuses": [
+      "Any Penn State Campus"
+    ],
+    "completion_campuses": [
+      "University Park"
+    ],
+    "university_park": true,
+    "catalog_edition": "2026-2027",
+    "source_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/artificial-intelligence-engineering-bs/",
+    "source_ids": [
+      "college-list",
+      "aie-program"
+    ],
+    "verified_on": "2026-12-01",
+    "plan_code_by_completion_campus": {
+      "University Park": "AIE_BS"
+    },
+    "applicable_option_scope": "All options of this College of Engineering listing"
+  },
+  {
+    "id": "be",
+    "official_name": "Biological Engineering, B.S.",
+    "degree": "B.S.",
+    "abbreviation": "BE",
+    "plan_codes": [
+      "BE_BS"
+    ],
+    "existing_euc_id": null,
+    "id_status": "proposed",
+    "begin_campuses": [
+      "Any Penn State Campus"
+    ],
+    "completion_campuses": [
+      "University Park"
+    ],
+    "university_park": true,
+    "catalog_edition": "2026-2027",
+    "source_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/biological-engineering-bs/",
+    "source_ids": [
+      "college-list",
+      "be-program"
+    ],
+    "verified_on": "2026-12-01",
+    "plan_code_by_completion_campus": {
+      "University Park": "BE_BS"
+    },
+    "applicable_option_scope": "All options of this College of Engineering listing"
+  },
+  {
+    "id": "bme",
+    "official_name": "Biomedical Engineering, B.S.",
+    "degree": "B.S.",
+    "abbreviation": "BME",
+    "plan_codes": [
+      "BME_BS"
+    ],
+    "existing_euc_id": "bme",
+    "id_status": "existing",
+    "begin_campuses": [
+      "Any Penn State Campus"
+    ],
+    "completion_campuses": [
+      "University Park"
+    ],
+    "university_park": true,
+    "catalog_edition": "2026-2027",
+    "source_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/biomedical-engineering-bs/",
+    "source_ids": [
+      "college-list",
+      "bme-program"
+    ],
+    "verified_on": "2026-12-01",
+    "plan_code_by_completion_campus": {
+      "University Park": "BME_BS"
+    },
+    "applicable_option_scope": "All options of this College of Engineering listing"
+  },
+  {
+    "id": "che",
+    "official_name": "Chemical Engineering, B.S.",
+    "degree": "B.S.",
+    "abbreviation": "CHE",
+    "plan_codes": [
+      "CHE_BS"
+    ],
+    "existing_euc_id": "che",
+    "id_status": "existing",
+    "begin_campuses": [
+      "Any Penn State Campus"
+    ],
+    "completion_campuses": [
+      "University Park"
+    ],
+    "university_park": true,
+    "catalog_edition": "2026-2027",
+    "source_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/chemical-engineering-bs/",
+    "source_ids": [
+      "college-list",
+      "che-program"
+    ],
+    "verified_on": "2026-12-01",
+    "plan_code_by_completion_campus": {
+      "University Park": "CHE_BS"
+    },
+    "applicable_option_scope": "All options of this College of Engineering listing"
+  },
+  {
+    "id": "ce",
+    "official_name": "Civil Engineering, B.S. (Engineering)",
+    "degree": "B.S.",
+    "abbreviation": "CE",
+    "plan_codes": [
+      "CE_BS"
+    ],
+    "existing_euc_id": "ce",
+    "id_status": "existing",
+    "begin_campuses": [
+      "Any Penn State Campus"
+    ],
+    "completion_campuses": [
+      "University Park"
+    ],
+    "university_park": true,
+    "catalog_edition": "2026-2027",
+    "source_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/civil-engineering-bs/",
+    "source_ids": [
+      "college-list",
+      "ce-program"
+    ],
+    "verified_on": "2026-12-01",
+    "plan_code_by_completion_campus": {
+      "University Park": "CE_BS"
+    },
+    "applicable_option_scope": "All options of this College of Engineering listing"
+  },
+  {
+    "id": "cmpen",
+    "official_name": "Computer Engineering, B.S. (Engineering)",
+    "degree": "B.S.",
+    "abbreviation": "CMPEN",
+    "plan_codes": [
+      "CMPEN_BS"
+    ],
+    "existing_euc_id": null,
+    "id_status": "proposed",
+    "begin_campuses": [
+      "Any Penn State Campus"
+    ],
+    "completion_campuses": [
+      "University Park"
+    ],
+    "university_park": true,
+    "catalog_edition": "2026-2027",
+    "source_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/computer-engineering-bs/",
+    "source_ids": [
+      "college-list",
+      "cmpen-program"
+    ],
+    "verified_on": "2026-12-01",
+    "plan_code_by_completion_campus": {
+      "University Park": "CMPEN_BS"
+    },
+    "applicable_option_scope": "All options of this College of Engineering listing"
+  },
+  {
+    "id": "cmpsc",
+    "official_name": "Computer Science, B.S. (Engineering)",
+    "degree": "B.S.",
+    "abbreviation": "CMPSC",
+    "plan_codes": [
+      "CMPSC_BS",
+      "CSENG_BS"
+    ],
+    "existing_euc_id": null,
+    "id_status": "proposed",
+    "begin_campuses": [
+      "Any Penn State Campus"
+    ],
+    "completion_campuses": [
+      "Beaver",
+      "Brandywine",
+      "Hazleton",
+      "University Park"
+    ],
+    "university_park": true,
+    "catalog_edition": "2026-2027",
+    "source_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/computer-science-bs/",
+    "source_ids": [
+      "college-list",
+      "cmpsc-program"
+    ],
+    "verified_on": "2026-12-01",
+    "plan_code_by_completion_campus": {
+      "Beaver": "CSENG_BS",
+      "Brandywine": "CSENG_BS",
+      "Hazleton": "CSENG_BS",
+      "University Park": "CMPSC_BS"
+    },
+    "applicable_option_scope": "All options of this College of Engineering listing"
+  },
+  {
+    "id": "dtsce",
+    "official_name": "Data Sciences, B.S. (Engineering)",
+    "degree": "B.S.",
+    "abbreviation": "DTSCE",
+    "plan_codes": [
+      "DTSCE_BS"
+    ],
+    "existing_euc_id": null,
+    "id_status": "proposed",
+    "begin_campuses": [
+      "Any Penn State Campus"
+    ],
+    "completion_campuses": [
+      "University Park"
+    ],
+    "university_park": true,
+    "catalog_edition": "2026-2027",
+    "source_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/data-sciences-bs/",
+    "source_ids": [
+      "college-list",
+      "dtsce-program"
+    ],
+    "verified_on": "2026-12-01",
+    "plan_code_by_completion_campus": {
+      "University Park": "DTSCE_BS"
+    },
+    "applicable_option_scope": "Computational Data Sciences only (DTSCE_BS)"
+  },
+  {
+    "id": "eeten",
+    "official_name": "Electrical Engineering Technology, B.S. (Engineering)",
+    "degree": "B.S.",
+    "abbreviation": "EETEN",
+    "plan_codes": [
+      "EETEN_BS"
+    ],
+    "existing_euc_id": null,
+    "id_status": "proposed",
+    "begin_campuses": [
+      "Any Penn State Campus"
+    ],
+    "completion_campuses": [
+      "Wilkes-Barre"
+    ],
+    "university_park": false,
+    "catalog_edition": "2026-2027",
+    "source_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/electrical-engineering-technology-bs/",
+    "source_ids": [
+      "college-list",
+      "eeten-program"
+    ],
+    "verified_on": "2026-12-01",
+    "plan_code_by_completion_campus": {
+      "Wilkes-Barre": "EETEN_BS"
+    },
+    "applicable_option_scope": "All options of this College of Engineering listing"
+  },
+  {
+    "id": "ee",
+    "official_name": "Electrical Engineering, B.S. (Engineering)",
+    "degree": "B.S.",
+    "abbreviation": "EE",
+    "plan_codes": [
+      "EE_BS"
+    ],
+    "existing_euc_id": null,
+    "id_status": "proposed",
+    "begin_campuses": [
+      "Any Penn State Campus"
+    ],
+    "completion_campuses": [
+      "University Park"
+    ],
+    "university_park": true,
+    "catalog_edition": "2026-2027",
+    "source_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/electrical-engineering-bs/",
+    "source_ids": [
+      "college-list",
+      "ee-program"
+    ],
+    "verified_on": "2026-12-01",
+    "plan_code_by_completion_campus": {
+      "University Park": "EE_BS"
+    },
+    "applicable_option_scope": "All options of this College of Engineering listing"
+  },
+  {
+    "id": "emet",
+    "official_name": "Electro-Mechanical Engineering Technology, B.S. (Engineering)",
+    "degree": "B.S.",
+    "abbreviation": "EMET",
+    "plan_codes": [
+      "EMET_BS"
+    ],
+    "existing_euc_id": null,
+    "id_status": "proposed",
+    "begin_campuses": [
+      "Any Penn State Campus"
+    ],
+    "completion_campuses": [
+      "Beaver",
+      "Fayette",
+      "New Kensington",
+      "York"
+    ],
+    "university_park": false,
+    "catalog_edition": "2026-2027",
+    "source_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/electro-mechanical-engineering-technology-bs/",
+    "source_ids": [
+      "college-list",
+      "emet-program"
+    ],
+    "verified_on": "2026-12-01",
+    "plan_code_by_completion_campus": {
+      "Beaver": "EMET_BS",
+      "Fayette": "EMET_BS",
+      "New Kensington": "EMET_BS",
+      "York": "EMET_BS"
+    },
+    "applicable_option_scope": "All options of this College of Engineering listing"
+  },
+  {
+    "id": "esc",
+    "official_name": "Engineering Science, B.S.",
+    "degree": "B.S.",
+    "abbreviation": "ESC",
+    "plan_codes": [
+      "ESC_BS"
+    ],
+    "existing_euc_id": null,
+    "id_status": "proposed",
+    "begin_campuses": [
+      "Any Penn State Campus"
+    ],
+    "completion_campuses": [
+      "University Park"
+    ],
+    "university_park": true,
+    "catalog_edition": "2026-2027",
+    "source_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/engineering-science-bs/",
+    "source_ids": [
+      "college-list",
+      "esc-program"
+    ],
+    "verified_on": "2026-12-01",
+    "plan_code_by_completion_campus": {
+      "University Park": "ESC_BS"
+    },
+    "applicable_option_scope": "All options of this College of Engineering listing"
+  },
+  {
+    "id": "ge",
+    "official_name": "Engineering, B.S.",
+    "degree": "B.S.",
+    "abbreviation": "GE",
+    "plan_codes": [
+      "GE_BS"
+    ],
+    "existing_euc_id": null,
+    "id_status": "proposed",
+    "begin_campuses": [
+      "Abington",
+      "Brandywine",
+      "DuBois",
+      "Hazleton",
+      "Lehigh Valley"
+    ],
+    "completion_campuses": [
+      "Abington",
+      "Brandywine",
+      "DuBois",
+      "Hazleton",
+      "Lehigh Valley"
+    ],
+    "university_park": false,
+    "catalog_edition": "2026-2027",
+    "source_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/engineering-bs/",
+    "source_ids": [
+      "college-list",
+      "ge-program"
+    ],
+    "verified_on": "2026-12-01",
+    "plan_code_by_completion_campus": {
+      "Abington": "GE_BS",
+      "Brandywine": "GE_BS",
+      "DuBois": "GE_BS",
+      "Hazleton": "GE_BS",
+      "Lehigh Valley": "GE_BS"
+    },
+    "applicable_option_scope": "All options of this College of Engineering listing"
+  },
+  {
+    "id": "env-e",
+    "official_name": "Environmental Engineering, B.S.",
+    "degree": "B.S.",
+    "abbreviation": "ENV_E",
+    "plan_codes": [
+      "ENV_E_BS"
+    ],
+    "existing_euc_id": null,
+    "id_status": "proposed",
+    "begin_campuses": [
+      "Any Penn State Campus"
+    ],
+    "completion_campuses": [
+      "University Park"
+    ],
+    "university_park": true,
+    "catalog_edition": "2026-2027",
+    "source_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/environmental-engineering-bs/",
+    "source_ids": [
+      "college-list",
+      "env-e-program"
+    ],
+    "verified_on": "2026-12-01",
+    "plan_code_by_completion_campus": {
+      "University Park": "ENV_E_BS"
+    },
+    "applicable_option_scope": "All options of this College of Engineering listing"
+  },
+  {
+    "id": "ie",
+    "official_name": "Industrial Engineering, B.S. (Engineering)",
+    "degree": "B.S.",
+    "abbreviation": "IE",
+    "plan_codes": [
+      "IE_BS"
+    ],
+    "existing_euc_id": null,
+    "id_status": "proposed",
+    "begin_campuses": [
+      "Any Penn State Campus"
+    ],
+    "completion_campuses": [
+      "University Park"
+    ],
+    "university_park": true,
+    "catalog_edition": "2026-2027",
+    "source_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/industrial-engineering-bs/",
+    "source_ids": [
+      "college-list",
+      "ie-program"
+    ],
+    "verified_on": "2026-12-01",
+    "plan_code_by_completion_campus": {
+      "University Park": "IE_BS"
+    },
+    "applicable_option_scope": "All options of this College of Engineering listing"
+  },
+  {
+    "id": "me",
+    "official_name": "Mechanical Engineering, B.S. (Engineering)",
+    "degree": "B.S.",
+    "abbreviation": "ME",
+    "plan_codes": [
+      "MEENG_BS",
+      "ME_BS"
+    ],
+    "existing_euc_id": "me",
+    "id_status": "existing",
+    "begin_campuses": [
+      "Any Penn State Campus"
+    ],
+    "completion_campuses": [
+      "Scranton",
+      "University Park"
+    ],
+    "university_park": true,
+    "catalog_edition": "2026-2027",
+    "source_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/mechanical-engineering-bs/",
+    "source_ids": [
+      "college-list",
+      "me-program"
+    ],
+    "verified_on": "2026-12-01",
+    "plan_code_by_completion_campus": {
+      "Scranton": "MEENG_BS",
+      "University Park": "ME_BS"
+    },
+    "applicable_option_scope": "All options of this College of Engineering listing"
+  },
+  {
+    "id": "nuce",
+    "official_name": "Nuclear Engineering, B.S.",
+    "degree": "B.S.",
+    "abbreviation": "NUCE",
+    "plan_codes": [
+      "NUCE_BS"
+    ],
+    "existing_euc_id": null,
+    "id_status": "proposed",
+    "begin_campuses": [
+      "Any Penn State Campus"
+    ],
+    "completion_campuses": [
+      "University Park"
+    ],
+    "university_park": true,
+    "catalog_edition": "2026-2027",
+    "source_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/nuclear-engineering-bs/",
+    "source_ids": [
+      "college-list",
+      "nuce-program"
+    ],
+    "verified_on": "2026-12-01",
+    "plan_code_by_completion_campus": {
+      "University Park": "NUCE_BS"
+    },
+    "applicable_option_scope": "All options of this College of Engineering listing"
+  },
+  {
+    "id": "sure",
+    "official_name": "Surveying Engineering, B.S.",
+    "degree": "B.S.",
+    "abbreviation": "SURE",
+    "plan_codes": [
+      "SURE_BS"
+    ],
+    "existing_euc_id": null,
+    "id_status": "proposed",
+    "begin_campuses": [
+      "Wilkes-Barre"
+    ],
+    "completion_campuses": [
+      "Wilkes-Barre"
+    ],
+    "university_park": false,
+    "catalog_edition": "2026-2027",
+    "source_url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/surveying-engineering-bs/",
+    "source_ids": [
+      "college-list",
+      "sure-program"
+    ],
+    "verified_on": "2026-12-01",
+    "plan_code_by_completion_campus": {
+      "Wilkes-Barre": "SURE_BS"
+    },
+    "applicable_option_scope": "All options of this College of Engineering listing"
+  }
+]

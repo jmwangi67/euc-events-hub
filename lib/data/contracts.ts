@@ -69,12 +69,14 @@ const publicExamDatasetSchema = stagedExamDatasetSchema.safeExtend({
 });
 export type PublicExam = z.infer<typeof publicExamSchema>;
 
+import { courseCurriculumSchema } from "../domain/course-curriculum";
 export const calendarDataSchema = z
   .object({
     events: z.array(eventSchema),
     exams: z.array(examSchema),
     externalEvents: z.array(externalEventSchema),
     publicExams: publicExamDatasetSchema.optional(),
+    curriculum: z.array(courseCurriculumSchema).optional(),
     organizations: z.array(organizationSchema),
   })
   .strict();
