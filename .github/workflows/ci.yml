@@ -1,7 +1,7 @@
 name: Application checks
 on:
   push:
-    branches: [main]
+    branches: [main, feat/required-curriculum-exam-relevance]
   pull_request:
     branches: [main, feat/real-data-calendar-launch]
 permissions:
