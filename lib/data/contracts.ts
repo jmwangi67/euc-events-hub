@@ -60,12 +60,21 @@ export const calendarQuerySchema = z
     planning: z.boolean().default(false),
   })
   .strict();
+const publicExamSchema = stagedExamDatasetSchema.shape.exams.element.extend({
+  title: z.string().min(1),
+  scheduleOrderNumber: z.number().int().positive().optional(),
+});
+const publicExamDatasetSchema = stagedExamDatasetSchema.safeExtend({
+  exams: publicExamSchema.array().max(10000),
+});
+export type PublicExam = z.infer<typeof publicExamSchema>;
+
 export const calendarDataSchema = z
   .object({
     events: z.array(eventSchema),
     exams: z.array(examSchema),
     externalEvents: z.array(externalEventSchema),
-    publicExams: stagedExamDatasetSchema.optional(),
+    publicExams: publicExamDatasetSchema.optional(),
     organizations: z.array(organizationSchema),
   })
   .strict();

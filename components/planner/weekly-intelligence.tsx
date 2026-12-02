@@ -1,6 +1,6 @@
 "use client";
 import { EventTypeIcon } from "../calendar/event-type-icon";
-import type { StagedExam } from "../../lib/exams/staging";
+import type { PublicExam } from "../../lib/data/contracts";
 import { reportedDates, possibleDates } from "../../lib/exams/staging";
 import type { WeeklySummary } from "../../lib/domain/weekly-planning";
 import { SCHEDULING_FACTORS } from "../../lib/domain/weekly-planning";
@@ -117,7 +117,7 @@ export function WeeklyDetails({
   triggerId,
   onClose,
 }: {
-  week: WeeklySummary & { reportedExams?: StagedExam[] };
+  week: WeeklySummary & { reportedExams?: PublicExam[] };
   triggerId: string;
   audience: PlanningAudience;
   onClose: () => void;
@@ -154,17 +154,10 @@ export function WeeklyDetails({
           <ul className="weekly-detail-records">
             {week.reportedExams.map((exam) => (
               <li key={exam.id}>
-                <strong>
-                  {[
-                    ...new Set(
-                      exam.claims.map((claim) =>
-                        [claim.courseId, claim.designation]
-                          .filter(Boolean)
-                          .join(" · "),
-                      ),
-                    ),
-                  ].join(" / ")}
-                </strong>
+                <strong>{exam.title}</strong>
+                {exam.scheduleOrderNumber && (
+                  <span>Numbered in schedule order</span>
+                )}
                 <span>
                   {[
                     ...new Set(

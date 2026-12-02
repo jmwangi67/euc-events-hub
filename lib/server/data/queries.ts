@@ -24,9 +24,14 @@ import {
 } from "../../../data/public-calendar/reference";
 import publicExamJson from "../../../data/public-calendar/fall-2026-exams.json";
 import { normalizeExamDataset, queryStagedExams } from "../../exams/staging";
+import { addPublicExamTitles } from "../../exams/public-titles";
 import { toReviewedCanonicalExams } from "../../exams/canonical";
 
 const { dataset } = normalizeExamDataset(publicExamJson);
+const publicExamDataset = {
+  ...dataset,
+  exams: addPublicExamTitles(dataset.exams),
+};
 const references = {
   majors: publicMajors,
   organizations: publicOrganizations,
@@ -65,11 +70,12 @@ export async function readCalendar(input: unknown) {
     ),
     exams: [],
     publicExams: {
-      ...dataset,
+      ...publicExamDataset,
       exams: examContext
-        ? queryStagedExams(dataset, window.start, window.end).filter(
+        ? queryStagedExams(publicExamDataset, window.start, window.end).filter(
             (exam) =>
               !search ||
+              exam.title.toLowerCase().includes(search) ||
               exam.claims.some((claim) =>
                 `academic exam ${claim.courseId} ${claim.designation ?? ""}`
                   .toLowerCase()
@@ -110,8 +116,12 @@ export async function readPlanningContext(input: unknown) {
       ? {
           ...getWeeklyPlanningContext(query.window, publicData),
           publicExams: {
-            ...dataset,
-            exams: queryStagedExams(dataset, weeks[0].start, weeks.at(-1)!.end),
+            ...publicExamDataset,
+            exams: queryStagedExams(
+              publicExamDataset,
+              weeks[0].start,
+              weeks.at(-1)!.end,
+            ),
           },
         }
       : {

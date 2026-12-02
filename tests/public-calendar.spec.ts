@@ -31,7 +31,7 @@ test("regular student calendar shows possible dates and source uncertainty on mo
   await page.goto("/?date=2026-11-20&view=listMonth");
   await page.getByLabel("Search events", { exact: true }).fill("BIOL 224");
   const possible = page.getByRole("button", {
-    name: /Academic Exam BIOL 224.*Possible additional date/,
+    name: /BIOL 224 Exam 3.*Possible additional date/,
   });
   await expect(possible).toBeVisible();
   await possible.click();
@@ -54,7 +54,7 @@ test("public planner shows provisional exams and restores weekly focus across co
   await page.getByRole("button", { name: "List", exact: true }).click();
   await expect(
     page.getByRole("button", {
-      name: /Academic Exam BIOL 224.*Possible additional date/,
+      name: /BIOL 224 Exam 3.*Possible additional date/,
     }),
   ).toBeVisible();
   const summary = page.getByRole("button", {
@@ -93,4 +93,31 @@ test("career and arena occurrences display accurate times and provenance", async
     "href",
     /bjc\.psu\.edu/,
   );
+});
+
+test("public titles identify the sport and the exam number", async ({
+  page,
+}) => {
+  await page.goto("/?date=2026-12-02&view=listMonth");
+  const exam = page.getByRole("button", { name: /^CHEM 212 Exam 3\./ });
+  await expect(exam).toBeVisible();
+  await exam.click();
+  const dialog = page.getByRole("dialog");
+  await expect(
+    dialog.getByRole("heading", { name: "CHEM 212 Exam 3", exact: true }),
+  ).toBeVisible();
+  await expect(dialog).toContainText("Exam number follows the order of dates");
+  await page.keyboard.press("Escape");
+
+  const army = page.getByRole("button", {
+    name: /^PSU Women’s Basketball vs Army\./,
+  });
+  await expect(army).toBeVisible();
+  await army.click();
+  await expect(
+    dialog.getByRole("heading", {
+      name: "PSU Women’s Basketball vs Army",
+      exact: true,
+    }),
+  ).toBeVisible();
 });

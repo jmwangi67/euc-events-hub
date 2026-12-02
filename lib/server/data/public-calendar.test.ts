@@ -107,3 +107,51 @@ it("honors search, host and major filters while keeping unknown end times", asyn
   expect(arena.externalEvents[0]).not.toHaveProperty("end");
   expect(arena.publicExams!.exams).toEqual([]);
 });
+
+it("keeps schedule-order exam numbers stable across range, search, and planner reads", async () => {
+  const selected = { start: "2026-12-02", end: "2026-12-03" };
+  const title = "CHEM 212 Exam 3";
+  const result = await readCalendar({
+    window: selected,
+    filters: { search: title },
+  });
+  expect(result.publicExams!.exams).toMatchObject([
+    {
+      title,
+      scheduleOrderNumber: 3,
+      claims: [{ designation: "Evening exam — designation not supplied" }],
+    },
+  ]);
+  const weekly = await readPlanningContext({
+    kind: "weekly",
+    window: selected,
+  });
+  expect(weekly.publicExams!.exams).toContainEqual(
+    result.publicExams!.exams[0],
+  );
+
+  const eTesting = await readCalendar({
+    window,
+    filters: { search: "BIOL 224 Exam 3" },
+  });
+  expect(eTesting.publicExams!.exams).toMatchObject([
+    {
+      title: "BIOL 224 Exam 3",
+      claims: [{ designation: "eTesting Exam 3" }],
+    },
+  ]);
+  expect(eTesting.publicExams!.exams[0].scheduleOrderNumber).toBeUndefined();
+});
+
+it("identifies the sport for venue matchups and football listings", async () => {
+  const result = await readCalendar({ window });
+  const titles = new Map(
+    result.externalEvents.map(({ id, title }) => [id, title]),
+  );
+  expect(titles.get("bjc-army")).toBe("PSU Women’s Basketball vs Army");
+  expect(titles.get("bjc-oregon")).toBe("PSU Men’s Basketball vs Oregon");
+  expect(titles.get("bjc-west-virginia-wrestling")).toBe(
+    "PSU Wrestling vs West Virginia",
+  );
+  expect(titles.get("psu-football-2026-11-21")).toBe("PSU Football vs Rutgers");
+});

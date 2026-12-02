@@ -1,7 +1,8 @@
 "use client";
 import { dayGridItems } from "./display-items";
 import { PublicExamDetails } from "./public-exam-details";
-import type { StagedExam, StagedExamDataset } from "../../lib/exams/staging";
+import type { PublicExam } from "../../lib/data/contracts";
+import type { StagedExamDataset } from "../../lib/exams/staging";
 import { ExternalEventDetails } from "./external-event-details";
 import type { ExternalEvent } from "../../lib/domain/external-events";
 import { plannerEventOrder } from "./planner-presentation";
@@ -113,7 +114,7 @@ export function EventCalendar(props: EventCalendarProps) {
     end: addCalendarDays(date, 1),
   });
   const [publicExam, setPublicExam] = useState<{
-    exam: StagedExam;
+    exam: PublicExam;
     dataset: StagedExamDataset;
     triggerId: string;
   } | null>(null);
@@ -123,7 +124,7 @@ export function EventCalendar(props: EventCalendarProps) {
   } | null>(null);
   const [weekTriggerId, setWeekTriggerId] = useState("");
   const [selectedWeek, setSelectedWeek] = useState<
-    (WeeklySummary & { reportedExams?: StagedExam[] }) | null
+    (WeeklySummary & { reportedExams?: PublicExam[] }) | null
   >(null);
   const [summarySelection, setSummarySelection] = useState<{
     date: string;

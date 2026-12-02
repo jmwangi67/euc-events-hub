@@ -1,4 +1,5 @@
-import type { StagedExam, StagedExamDataset } from "../../lib/exams/staging";
+import type { PublicExam } from "../../lib/data/contracts";
+import type { StagedExamDataset } from "../../lib/exams/staging";
 import {
   examHasConflict,
   possibleDates,
@@ -20,7 +21,7 @@ export function PublicExamDetails({
   triggerId,
   onClose,
 }: {
-  exam: StagedExam;
+  exam: PublicExam;
   dataset: StagedExamDataset;
   triggerId: string;
   onClose: () => void;
@@ -30,12 +31,18 @@ export function PublicExamDetails({
       triggerId={triggerId}
       titleId="public-exam-title"
       label="Exam details"
-      title={`Academic Exam ${[...new Set(exam.claims.map((claim) => claim.courseId))].join(" / ")}`}
+      title={exam.title}
       onClose={onClose}
     >
       <p>
         Fall 2026 schedule pilot. Date options belong to one exam occurrence.
       </p>
+      {exam.scheduleOrderNumber && (
+        <p>
+          Exam number follows the order of dates in the supplied schedule. The
+          source did not provide an official exam number.
+        </p>
+      )}
       {examHasConflict(exam) && <p>Conflicting source information.</p>}
       {exam.claims.map((claim, index) => {
         const source = dataset.sources.find(

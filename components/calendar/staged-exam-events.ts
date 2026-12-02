@@ -1,3 +1,4 @@
+import type { PublicExam } from "../../lib/data/contracts";
 import type { EventInput } from "@fullcalendar/core";
 import {
   addCalendarDays,
@@ -14,7 +15,8 @@ import {
 import { listEventTimes } from "./calendar-events";
 
 export function stagedExamCalendarItems(
-  exams: readonly StagedExam[],
+  exams: readonly (StagedExam &
+    Partial<Pick<PublicExam, "title" | "scheduleOrderNumber">>)[],
   dataset: StagedExamDataset,
 ): EventInput[] {
   const items = new Map<string, EventInput>();
@@ -27,7 +29,9 @@ export function stagedExamCalendarItems(
         ),
       ),
     ].join(" / ");
-    const title = `Academic Exam ${[...new Set(exam.claims.map((claim) => claim.courseId))].join(" / ")}${designation ? ` · ${designation}` : ""}`;
+    const title =
+      exam.title ??
+      `Academic Exam ${[...new Set(exam.claims.map((claim) => claim.courseId))].join(" / ")}${designation ? ` · ${designation}` : ""}`;
     for (const [index, claim] of exam.claims.entries()) {
       const timed = claim.timing.kind === "timed" ? claim.timing : null;
       const reported = reportedDates(claim.timing).sort();
@@ -78,7 +82,7 @@ export function stagedExamCalendarItems(
               end: timed.end,
             })
           : segment.start;
-        const category = `${dateDescription} · ${status} · ${claim.publicationStatus.replaceAll("-", " ")}`;
+        const category = `${dateDescription} · ${status}${exam.scheduleOrderNumber ? " · Numbered in schedule order" : ""} · ${claim.publicationStatus.replaceAll("-", " ")}`;
         const id = `staged:${exam.id}:${index}:${segment.start}`;
         items.set(key, {
           id,

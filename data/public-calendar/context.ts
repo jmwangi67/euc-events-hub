@@ -147,7 +147,7 @@ const academic = [
 const arenaAthletics = [
   [
     "cleveland-state",
-    "Penn State vs Cleveland State",
+    "PSU Women’s Basketball vs Cleveland State",
     "2026-11-02",
     "17:00",
     "psu-vs-cleveland-state",
@@ -155,7 +155,7 @@ const arenaAthletics = [
   ],
   [
     "canisius",
-    "Penn State vs Canisius",
+    "PSU Men’s Basketball vs Canisius",
     "2026-11-02",
     "19:30",
     "psu-vs-canisius",
@@ -163,7 +163,7 @@ const arenaAthletics = [
   ],
   [
     "chattanooga",
-    "Penn State vs Chattanooga",
+    "PSU Men’s Basketball vs Chattanooga",
     "2026-11-05",
     "18:00",
     "psu-vs-chattanooga",
@@ -171,7 +171,7 @@ const arenaAthletics = [
   ],
   [
     "mercyhurst",
-    "Penn State vs Mercyhurst",
+    "PSU Men’s Basketball vs Mercyhurst",
     "2026-11-12",
     "18:30",
     "psu-vs-mercyhurst",
@@ -179,7 +179,7 @@ const arenaAthletics = [
   ],
   [
     "new-haven",
-    "Penn State vs New Haven",
+    "PSU Men’s Basketball vs New Haven",
     "2026-11-15",
     "16:30",
     "psu-vs-newhaven",
@@ -187,7 +187,7 @@ const arenaAthletics = [
   ],
   [
     "iu-indy",
-    "Penn State vs IU Indy",
+    "PSU Men’s Basketball vs IU Indy",
     "2026-11-18",
     "18:30",
     "psu-vs-iuindy",
@@ -195,7 +195,7 @@ const arenaAthletics = [
   ],
   [
     "ualbany",
-    "Penn State vs UAlbany",
+    "PSU Men’s Basketball vs UAlbany",
     "2026-12-01",
     "19:00",
     "psu-vs-ualbany",
@@ -203,7 +203,7 @@ const arenaAthletics = [
   ],
   [
     "james-madison",
-    "Penn State vs James Madison",
+    "PSU Women’s Basketball vs James Madison",
     "2026-12-02",
     "18:00",
     "psu-vs-james-madison",
@@ -211,16 +211,23 @@ const arenaAthletics = [
   ],
   [
     "nebraska",
-    "Penn State vs Nebraska",
+    "PSU Men’s Basketball vs Nebraska",
     "2026-12-08",
     "20:00",
     "psu-vs-canisius-6",
     "19:00",
   ],
-  ["army", "Penn State vs Army", "2026-12-10", "18:00", "psu-vs-army", "17:00"],
+  [
+    "army",
+    "PSU Women’s Basketball vs Army",
+    "2026-12-10",
+    "18:00",
+    "psu-vs-army",
+    "17:00",
+  ],
   [
     "west-virginia-wrestling",
-    "Penn State Wrestling vs West Virginia",
+    "PSU Wrestling vs West Virginia",
     "2026-12-13",
     "12:00",
     "psu-vs-west-virginia",
@@ -228,7 +235,7 @@ const arenaAthletics = [
   ],
   [
     "ut-martin",
-    "Penn State vs UT Martin",
+    "PSU Men’s Basketball vs UT Martin",
     "2026-12-16",
     "18:30",
     "psu-vs-utmartin",
@@ -236,7 +243,7 @@ const arenaAthletics = [
   ],
   [
     "oregon",
-    "Penn State vs Oregon",
+    "PSU Men’s Basketball vs Oregon",
     "2027-01-02",
     "14:00",
     "psu-vs-oregon",
@@ -244,7 +251,7 @@ const arenaAthletics = [
   ],
   [
     "rutgers-january",
-    "Penn State vs Rutgers",
+    "PSU Women’s Basketball vs Rutgers",
     "2027-01-08",
     "18:00",
     "psu-vs-rutgers-1",
@@ -252,7 +259,7 @@ const arenaAthletics = [
   ],
   [
     "northwestern",
-    "Penn State vs Northwestern",
+    "PSU Men’s Basketball vs Northwestern",
     "2027-01-10",
     "12:00",
     "psu-vs-northwestern",
@@ -260,7 +267,7 @@ const arenaAthletics = [
   ],
   [
     "michigan-wrestling",
-    "Penn State Wrestling vs Michigan",
+    "PSU Wrestling vs Michigan",
     "2027-01-15",
     "19:00",
     "psu-vs-michigan-1",
@@ -268,7 +275,7 @@ const arenaAthletics = [
   ],
   [
     "purdue",
-    "Penn State vs Purdue",
+    "PSU Men’s Basketball vs Purdue",
     "2027-01-20",
     "18:30",
     "psu-vs-purdue",
@@ -276,7 +283,7 @@ const arenaAthletics = [
   ],
   [
     "maryland-january",
-    "Penn State vs Maryland",
+    "PSU Men’s Basketball vs Maryland",
     "2027-01-30",
     "12:00",
     "psu-vs-maryland",
@@ -284,7 +291,7 @@ const arenaAthletics = [
   ],
   [
     "indiana",
-    "Penn State vs Indiana",
+    "PSU Men’s Basketball vs Indiana",
     "2027-02-02",
     "17:00",
     "psu-vs-indiana",
@@ -293,7 +300,7 @@ const arenaAthletics = [
   ],
   [
     "iowa-wrestling",
-    "Penn State Wrestling vs Iowa",
+    "PSU Wrestling vs Iowa",
     "2027-02-05",
     "20:00",
     "psu-vs-iowa",
@@ -301,7 +308,7 @@ const arenaAthletics = [
   ],
   [
     "ohio-state",
-    "Penn State vs Ohio State",
+    "PSU Men’s Basketball vs Ohio State",
     "2027-02-06",
     "12:00",
     "psu-vs-ohiostate",
@@ -309,7 +316,7 @@ const arenaAthletics = [
   ],
   [
     "maryland-february",
-    "Penn State vs Maryland",
+    "PSU Women’s Basketball vs Maryland",
     "2027-02-07",
     "13:00",
     "psu-vs-maryland-1",
@@ -317,7 +324,7 @@ const arenaAthletics = [
   ],
   [
     "washington",
-    "Penn State vs Washington",
+    "PSU Men’s Basketball vs Washington",
     "2027-02-17",
     "19:00",
     "psu-vs-washington",
@@ -325,7 +332,7 @@ const arenaAthletics = [
   ],
   [
     "michigan",
-    "Penn State vs Michigan",
+    "PSU Men’s Basketball vs Michigan",
     "2027-02-23",
     "18:00",
     "psu-vs-michigan",
@@ -333,7 +340,7 @@ const arenaAthletics = [
   ],
   [
     "rutgers-march",
-    "Penn State vs Rutgers",
+    "PSU Men’s Basketball vs Rutgers",
     "2027-03-07",
     "15:00",
     "psu-vs-rutgers",
@@ -404,7 +411,7 @@ const football = [
 ].map(([date, opponent, clock]) =>
   context(
     `psu-football-${date}`,
-    `Penn State Football vs ${opponent}`,
+    `PSU Football vs ${opponent}`,
     date,
     `https://gopsusports.com/sports/football/schedule/season/${date.slice(0, 4)}`,
     "football",

@@ -366,8 +366,8 @@ export function normalizeExamDataset(input: unknown) {
   };
 }
 /** One canonical occurrence per result, including intersections with possible-only dates. */
-export function queryStagedExams(
-  dataset: StagedExamDataset,
+export function queryStagedExams<T extends StagedExam>(
+  dataset: { exams: readonly T[] },
   start: string,
   end: string,
 ) {
