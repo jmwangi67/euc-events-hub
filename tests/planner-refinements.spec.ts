@@ -259,6 +259,84 @@ test("Sunday week controls provide logical keyboard access and restore focus acr
   await page.keyboard.press("Escape");
   await expect(summary).toBeFocused();
 });
+for (const { reverse, moveFocus } of [
+  { reverse: false, moveFocus: false },
+  { reverse: true, moveFocus: false },
+  { reverse: false, moveFocus: true },
+]) {
+  const direction = reverse ? "mobile to desktop" : "desktop to mobile";
+  test(`keeps the selected weekly dialog open during a delayed ${direction} resize${moveFocus ? " and respects later focus movement" : ""}`, async ({
+    page,
+  }) => {
+    await sample(page);
+    await page
+      .getByRole("button", {
+        name: /^Focus this week in calendar: Oct 18, 2026/,
+      })
+      .click();
+    await expect(page.locator(".fc-timeGridWeek-view")).toBeVisible();
+    if (reverse) {
+      await page.setViewportSize({ width: 375, height: 1100 });
+      await expect(page.locator(".fc-listMonth-view")).toBeVisible();
+    }
+    const summary = page.getByRole("button", {
+      name: /^Weekly summary: Oct 18, 2026/,
+    });
+    await summary.press("Enter");
+    const dialog = page.getByRole("dialog");
+    await expect(dialog).toBeVisible();
+
+    let release!: () => void;
+    let requested!: () => void;
+    const gate = new Promise<void>((resolve) => {
+      release = resolve;
+    });
+    const pending = new Promise<void>((resolve) => {
+      requested = resolve;
+    });
+    await page.route("**/api/data/planning", async (route) => {
+      if (route.request().postDataJSON().kind !== "weekly")
+        return route.continue();
+      requested();
+      await gate;
+      await route.continue();
+    });
+
+    try {
+      await page.setViewportSize({ width: reverse ? 1440 : 375, height: 1100 });
+      await expect(
+        page.locator(reverse ? ".fc-timeGridWeek-view" : ".fc-listMonth-view"),
+      ).toBeVisible();
+      await pending;
+      await expect(summary).toHaveCount(0);
+      await expect(dialog).toBeVisible();
+      await expect(dialog).toContainText("Oct 18, 2026");
+      await page.keyboard.press("Escape");
+      await expect(dialog).toHaveCount(0);
+
+      const date = page.getByLabel("Go to date", { exact: true });
+      if (moveFocus) {
+        await date.focus();
+        await expect(date).toBeFocused();
+        // Even if that control subsequently loses focus, cancel the pending restoration.
+        await date.blur();
+      }
+      release();
+      await expect(summary).toBeVisible();
+      await expect(moveFocus ? page.locator("body") : summary).toBeFocused();
+      await expect(dialog).toHaveCount(0);
+
+      if (!moveFocus) {
+        await page.keyboard.press("Space");
+        await expect(dialog).toBeVisible();
+        await page.keyboard.press("Escape");
+        await expect(summary).toBeFocused();
+      }
+    } finally {
+      release();
+    }
+  });
+}
 test("compact week controls remain below the list with full counts in accessible details", async ({
   page,
 }) => {

@@ -319,6 +319,7 @@ export function EventCalendar(props: EventCalendarProps) {
   const openWeek = (week: WeeklySummary) => {
     setSummarySelection({ date, start: week.start });
     setWeekTriggerId(`week:${week.start}`);
+    // The selected snapshot stays available while the resized range reloads.
     setSelectedWeek(week);
   };
   const focusCalendarWeek = (week: WeeklySummary) => {
@@ -712,7 +713,7 @@ export function EventCalendar(props: EventCalendarProps) {
           onClose={() => setExternalSelection(null)}
         />
       )}
-      {selectedWeek && planning && context && (
+      {selectedWeek && planning && (
         <WeeklyDetails
           triggerId={weekTriggerId}
           week={selectedWeek}
