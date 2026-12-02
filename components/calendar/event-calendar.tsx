@@ -1,6 +1,7 @@
 "use client";
 import { dayGridItems } from "./display-items";
 import { PublicExamDetails } from "./public-exam-details";
+import type { CourseCurriculum } from "../../lib/domain/course-curriculum";
 import type { PublicExam } from "../../lib/data/contracts";
 import type { StagedExamDataset } from "../../lib/exams/staging";
 import { ExternalEventDetails } from "./external-event-details";
@@ -116,6 +117,7 @@ export function EventCalendar(props: EventCalendarProps) {
   const [publicExam, setPublicExam] = useState<{
     exam: PublicExam;
     dataset: StagedExamDataset;
+    curriculum: CourseCurriculum[];
     triggerId: string;
   } | null>(null);
   const [externalSelection, setExternalSelection] = useState<{
@@ -338,8 +340,14 @@ export function EventCalendar(props: EventCalendarProps) {
       const exam = dataset?.exams.find(
         (item) => item.id === event.extendedProps.canonicalExamId,
       );
-      if (exam && dataset)
-        setPublicExam({ exam, dataset, triggerId: event.id });
+      if (exam && dataset) {
+        const courseIds = new Set(exam.claims.map((claim) => claim.courseId));
+        const curriculum =
+          records.data?.curriculum?.filter((course) =>
+            courseIds.has(course.courseId),
+          ) ?? [];
+        setPublicExam({ exam, dataset, curriculum, triggerId: event.id });
+      }
     } else if (event.extendedProps.kind === "external")
       setExternalSelection({
         event: event.extendedProps.externalEvent,
@@ -753,6 +761,12 @@ export function EventCalendar(props: EventCalendarProps) {
       {publicExam && (
         <PublicExamDetails
           {...publicExam}
+          audience={
+            planning?.audience ??
+            (filters.audience?.mode === "recommended"
+              ? filters.audience
+              : undefined)
+          }
           onClose={() => setPublicExam(null)}
         />
       )}

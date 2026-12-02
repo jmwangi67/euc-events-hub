@@ -11,6 +11,7 @@ import {
 } from "../domain/models";
 import { stagedExamDatasetSchema } from "../exams/staging";
 import { externalEventSchema } from "../domain/external-events";
+import { courseCurriculumSchema } from "../domain/course-curriculum";
 
 const ids = z.array(z.string().min(1).max(200)).max(100);
 export const dateWindowSchema = z
@@ -75,6 +76,7 @@ export const calendarDataSchema = z
     exams: z.array(examSchema),
     externalEvents: z.array(externalEventSchema),
     publicExams: publicExamDatasetSchema.optional(),
+    curriculum: z.array(courseCurriculumSchema).optional(),
     organizations: z.array(organizationSchema),
   })
   .strict();

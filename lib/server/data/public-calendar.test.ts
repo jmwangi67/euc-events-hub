@@ -11,12 +11,20 @@ import { possibleDates, reportedDates } from "../../exams/staging";
 const window = { start: "2026-08-01", end: "2027-10-01" };
 
 it("publishes one occurrence per reviewed exam and no private source metadata", async () => {
-  const { publicExams, events, externalEvents } = await readCalendar({
-    window,
-  });
+  const { curriculum, publicExams, events, externalEvents } =
+    await readCalendar({
+      window,
+    });
   const claims = publicExams!.exams.flatMap((item) => item.claims);
   expect(new Set(publicExams!.exams.map((item) => item.id)).size).toBe(84);
   expect(new Set(claims.map((claim) => claim.courseId)).size).toBe(32);
+  expect(curriculum).toHaveLength(32);
+  expect(
+    curriculum?.filter((course) => course.requirements.length),
+  ).toHaveLength(14);
+  expect(
+    curriculum?.find((course) => course.courseId === "CHEM 110B"),
+  ).toMatchObject({ title: null, requirements: [] });
   expect(claims.flatMap((claim) => reportedDates(claim.timing))).toHaveLength(
     98,
   );
@@ -52,6 +60,10 @@ it("publishes one occurrence per reviewed exam and no private source metadata", 
     events.length + externalEvents.length,
   );
   const refs = await loadReferenceData();
+  expect(refs.majors).toHaveLength(16);
+  expect(refs.majors.map((major) => major.id)).toEqual(
+    expect.arrayContaining(["bme", "ce", "che", "me"]),
+  );
   expect(
     refs.organizations.every((org) => !org.id.startsWith("example-")),
   ).toBe(true);
@@ -79,6 +91,7 @@ it("keeps eligible preparation and non-exam calculations independent from provis
   });
   expect(proposal.exams).toEqual([]);
   expect(proposal.publicExams).toBeUndefined();
+  expect(proposal.curriculum).toBeUndefined();
 });
 
 it("honors search, host and major filters while keeping unknown end times", async () => {
@@ -106,6 +119,7 @@ it("honors search, host and major filters while keeping unknown end times", asyn
   ]);
   expect(arena.externalEvents[0]).not.toHaveProperty("end");
   expect(arena.publicExams!.exams).toEqual([]);
+  expect(arena.curriculum).toEqual([]);
 });
 
 it("keeps schedule-order exam numbers stable across range, search, and planner reads", async () => {

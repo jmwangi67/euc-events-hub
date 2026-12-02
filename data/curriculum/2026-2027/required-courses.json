@@ -1,0 +1,1658 @@
+[
+  {
+    "id": "2026-27:aersp:university-park:chem-110",
+    "major_id": "aersp",
+    "course_id": "CHEM 110",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "aersp-degree",
+      "aersp-degree-pdf",
+      "aersp-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:aersp:university-park:math-220",
+    "major_id": "aersp",
+    "course_id": "MATH 220",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "aersp-degree",
+      "aersp-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:aersp:university-park:math-230",
+    "major_id": "aersp",
+    "course_id": "MATH 230",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "aersp-degree",
+      "aersp-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:aersp:university-park:phys-211",
+    "major_id": "aersp",
+    "course_id": "PHYS 211",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "aersp-degree",
+      "aersp-degree-pdf",
+      "aersp-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:aersp:university-park:phys-212",
+    "major_id": "aersp",
+    "course_id": "PHYS 212",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "aersp-degree",
+      "aersp-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:aersp:university-park:phys-214",
+    "major_id": "aersp",
+    "course_id": "PHYS 214",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "aersp-degree",
+      "aersp-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ae:university-park:chem-110",
+    "major_id": "ae",
+    "course_id": "CHEM 110",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "ae-degree",
+      "ae-degree-pdf",
+      "ae-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ae:university-park:chem-111",
+    "major_id": "ae",
+    "course_id": "CHEM 111",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "ae-degree",
+      "ae-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ae:university-park:math-220",
+    "major_id": "ae",
+    "course_id": "MATH 220",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "ae-degree",
+      "ae-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-211",
+    "major_id": "ae",
+    "course_id": "PHYS 211",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "ae-degree",
+      "ae-degree-pdf",
+      "ae-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-212",
+    "major_id": "ae",
+    "course_id": "PHYS 212",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "ae-degree",
+      "ae-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-213",
+    "major_id": "ae",
+    "course_id": "PHYS 213",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "ae-degree",
+      "ae-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:aie:university-park:math-140",
+    "major_id": "aie",
+    "course_id": "MATH 140",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "aie-degree",
+      "aie-degree-pdf",
+      "aie-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:aie:university-park:math-141",
+    "major_id": "aie",
+    "course_id": "MATH 141",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "aie-degree",
+      "aie-degree-pdf",
+      "aie-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:aie:university-park:math-225",
+    "major_id": "aie",
+    "course_id": "MATH 225",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "aie-degree",
+      "aie-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:aie:university-park:phys-211",
+    "major_id": "aie",
+    "course_id": "PHYS 211",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "aie-degree",
+      "aie-degree-pdf",
+      "aie-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:aie:university-park:phys-212",
+    "major_id": "aie",
+    "course_id": "PHYS 212",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "aie-degree",
+      "aie-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:be:university-park:chem-110",
+    "major_id": "be",
+    "course_id": "CHEM 110",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "be-degree",
+      "be-degree-pdf",
+      "be-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:be:university-park:chem-111",
+    "major_id": "be",
+    "course_id": "CHEM 111",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "be-degree",
+      "be-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:be:university-park:math-231",
+    "major_id": "be",
+    "course_id": "MATH 231",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "be-degree",
+      "be-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:be:university-park:phys-211",
+    "major_id": "be",
+    "course_id": "PHYS 211",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "be-degree",
+      "be-degree-pdf",
+      "be-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:be:university-park:phys-212",
+    "major_id": "be",
+    "course_id": "PHYS 212",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "be-degree",
+      "be-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-110",
+    "major_id": "bme",
+    "course_id": "CHEM 110",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "bme-degree",
+      "bme-degree-pdf",
+      "bme-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-111",
+    "major_id": "bme",
+    "course_id": "CHEM 111",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "bme-degree",
+      "bme-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-112",
+    "major_id": "bme",
+    "course_id": "CHEM 112",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "bme-degree",
+      "bme-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-113",
+    "major_id": "bme",
+    "course_id": "CHEM 113",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "bme-degree",
+      "bme-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:bme:university-park:phys-211",
+    "major_id": "bme",
+    "course_id": "PHYS 211",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "bme-degree",
+      "bme-degree-pdf",
+      "bme-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:bme:university-park:phys-212",
+    "major_id": "bme",
+    "course_id": "PHYS 212",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "bme-degree",
+      "bme-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:che:university-park:chem-110",
+    "major_id": "che",
+    "course_id": "CHEM 110",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "che-degree",
+      "che-degree-pdf",
+      "che-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:che:university-park:chem-111",
+    "major_id": "che",
+    "course_id": "CHEM 111",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "che-degree",
+      "che-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:che:university-park:chem-112",
+    "major_id": "che",
+    "course_id": "CHEM 112",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "che-degree",
+      "che-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:che:university-park:chem-113",
+    "major_id": "che",
+    "course_id": "CHEM 113",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "che-degree",
+      "che-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:che:university-park:chem-210",
+    "major_id": "che",
+    "course_id": "CHEM 210",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "che-degree",
+      "che-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:che:university-park:chem-212",
+    "major_id": "che",
+    "course_id": "CHEM 212",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "che-degree",
+      "che-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:che:university-park:chem-213",
+    "major_id": "che",
+    "course_id": "CHEM 213",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "che-degree",
+      "che-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:che:university-park:math-231",
+    "major_id": "che",
+    "course_id": "MATH 231",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "che-degree",
+      "che-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:che:university-park:math-251",
+    "major_id": "che",
+    "course_id": "MATH 251",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "che-degree",
+      "che-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:che:university-park:phys-211",
+    "major_id": "che",
+    "course_id": "PHYS 211",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "che-degree",
+      "che-degree-pdf",
+      "che-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:che:university-park:phys-212",
+    "major_id": "che",
+    "course_id": "PHYS 212",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "che-degree",
+      "che-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ce:university-park:chem-110",
+    "major_id": "ce",
+    "course_id": "CHEM 110",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "ce-degree",
+      "ce-degree-pdf",
+      "ce-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ce:university-park:chem-111",
+    "major_id": "ce",
+    "course_id": "CHEM 111",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "ce-degree",
+      "ce-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ce:university-park:math-220",
+    "major_id": "ce",
+    "course_id": "MATH 220",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "ce-degree",
+      "ce-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ce:university-park:phys-211",
+    "major_id": "ce",
+    "course_id": "PHYS 211",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "ce-degree",
+      "ce-degree-pdf",
+      "ce-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ce:university-park:phys-212",
+    "major_id": "ce",
+    "course_id": "PHYS 212",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "ce-degree",
+      "ce-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:cmpen:university-park:chem-110",
+    "major_id": "cmpen",
+    "course_id": "CHEM 110",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "cmpen-degree",
+      "cmpen-degree-pdf",
+      "cmpen-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:cmpen:university-park:math-231",
+    "major_id": "cmpen",
+    "course_id": "MATH 231",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "cmpen-degree",
+      "cmpen-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:cmpen:university-park:phys-211",
+    "major_id": "cmpen",
+    "course_id": "PHYS 211",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "cmpen-degree",
+      "cmpen-degree-pdf",
+      "cmpen-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:cmpen:university-park:phys-212",
+    "major_id": "cmpen",
+    "course_id": "PHYS 212",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "cmpen-degree",
+      "cmpen-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:cmpen:university-park:phys-214",
+    "major_id": "cmpen",
+    "course_id": "PHYS 214",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "cmpen-degree",
+      "cmpen-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:cmpsc:university-park:phys-211",
+    "major_id": "cmpsc",
+    "course_id": "PHYS 211",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "cmpsc-degree",
+      "cmpsc-degree-pdf",
+      "cmpsc-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:cmpsc:university-park:phys-212",
+    "major_id": "cmpsc",
+    "course_id": "PHYS 212",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "cmpsc-degree",
+      "cmpsc-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:dtsce:university-park:math-140",
+    "major_id": "dtsce",
+    "course_id": "MATH 140",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "dtsce-degree",
+      "dtsce-degree-pdf",
+      "dtsce-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:dtsce:university-park:math-141",
+    "major_id": "dtsce",
+    "course_id": "MATH 141",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "dtsce-degree",
+      "dtsce-degree-pdf",
+      "dtsce-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:dtsce:university-park:math-220",
+    "major_id": "dtsce",
+    "course_id": "MATH 220",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "dtsce-degree",
+      "dtsce-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:dtsce:university-park:math-230",
+    "major_id": "dtsce",
+    "course_id": "MATH 230",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Computational Data Sciences (DTSCE_BS): 47 credits / Prescribed Courses",
+    "source_ids": [
+      "dtsce-degree",
+      "dtsce-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:dtsce:university-park:math-414",
+    "major_id": "dtsce",
+    "course_id": "MATH 414",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Computational Data Sciences (DTSCE_BS): 47 credits / Prescribed Courses",
+    "source_ids": [
+      "dtsce-degree",
+      "dtsce-degree-pdf",
+      "course-math-414"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:dtsce:university-park:math-415",
+    "major_id": "dtsce",
+    "course_id": "MATH 415",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Computational Data Sciences (DTSCE_BS): 47 credits / Prescribed Courses",
+    "source_ids": [
+      "dtsce-degree",
+      "dtsce-degree-pdf",
+      "course-math-415"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ee:university-park:chem-110",
+    "major_id": "ee",
+    "course_id": "CHEM 110",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "ee-degree",
+      "ee-degree-pdf",
+      "ee-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ee:university-park:math-220",
+    "major_id": "ee",
+    "course_id": "MATH 220",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "ee-degree",
+      "ee-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ee:university-park:phys-211",
+    "major_id": "ee",
+    "course_id": "PHYS 211",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "ee-degree",
+      "ee-degree-pdf",
+      "ee-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ee:university-park:phys-212",
+    "major_id": "ee",
+    "course_id": "PHYS 212",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "ee-degree",
+      "ee-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ee:university-park:phys-214",
+    "major_id": "ee",
+    "course_id": "PHYS 214",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "ee-degree",
+      "ee-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:esc:university-park:chem-110",
+    "major_id": "esc",
+    "course_id": "CHEM 110",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "esc-degree",
+      "esc-degree-pdf",
+      "esc-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:esc:university-park:chem-111",
+    "major_id": "esc",
+    "course_id": "CHEM 111",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "esc-degree",
+      "esc-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:esc:university-park:math-220",
+    "major_id": "esc",
+    "course_id": "MATH 220",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "esc-degree",
+      "esc-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:esc:university-park:math-230",
+    "major_id": "esc",
+    "course_id": "MATH 230",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "esc-degree",
+      "esc-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:esc:university-park:math-251",
+    "major_id": "esc",
+    "course_id": "MATH 251",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "esc-degree",
+      "esc-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:esc:university-park:phys-211",
+    "major_id": "esc",
+    "course_id": "PHYS 211",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "esc-degree",
+      "esc-degree-pdf",
+      "esc-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:esc:university-park:phys-212",
+    "major_id": "esc",
+    "course_id": "PHYS 212",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "esc-degree",
+      "esc-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:esc:university-park:phys-214",
+    "major_id": "esc",
+    "course_id": "PHYS 214",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "esc-degree",
+      "esc-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:env-e:university-park:chem-110",
+    "major_id": "env-e",
+    "course_id": "CHEM 110",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "env-e-degree",
+      "env-e-degree-pdf",
+      "env-e-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "unknown"
+  },
+  {
+    "id": "2026-27:env-e:university-park:chem-111",
+    "major_id": "env-e",
+    "course_id": "CHEM 111",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "env-e-degree",
+      "env-e-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "unknown"
+  },
+  {
+    "id": "2026-27:env-e:university-park:chem-112",
+    "major_id": "env-e",
+    "course_id": "CHEM 112",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "env-e-degree",
+      "env-e-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "unknown"
+  },
+  {
+    "id": "2026-27:env-e:university-park:chem-113",
+    "major_id": "env-e",
+    "course_id": "CHEM 113",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "env-e-degree",
+      "env-e-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "unknown"
+  },
+  {
+    "id": "2026-27:env-e:university-park:math-140",
+    "major_id": "env-e",
+    "course_id": "MATH 140",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "env-e-degree",
+      "env-e-degree-pdf",
+      "env-e-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "unknown"
+  },
+  {
+    "id": "2026-27:env-e:university-park:math-141",
+    "major_id": "env-e",
+    "course_id": "MATH 141",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "env-e-degree",
+      "env-e-degree-pdf",
+      "env-e-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "unknown"
+  },
+  {
+    "id": "2026-27:env-e:university-park:phys-211",
+    "major_id": "env-e",
+    "course_id": "PHYS 211",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "env-e-degree",
+      "env-e-degree-pdf",
+      "env-e-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "unknown"
+  },
+  {
+    "id": "2026-27:ie:university-park:chem-110",
+    "major_id": "ie",
+    "course_id": "CHEM 110",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "ie-degree",
+      "ie-degree-pdf",
+      "ie-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ie:university-park:chem-111",
+    "major_id": "ie",
+    "course_id": "CHEM 111",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "ie-degree",
+      "ie-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ie:university-park:math-140",
+    "major_id": "ie",
+    "course_id": "MATH 140",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "ie-degree",
+      "ie-degree-pdf",
+      "ie-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ie:university-park:math-141",
+    "major_id": "ie",
+    "course_id": "MATH 141",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "ie-degree",
+      "ie-degree-pdf",
+      "ie-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ie:university-park:math-220",
+    "major_id": "ie",
+    "course_id": "MATH 220",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "ie-degree",
+      "ie-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ie:university-park:math-231",
+    "major_id": "ie",
+    "course_id": "MATH 231",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "ie-degree",
+      "ie-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ie:university-park:math-250",
+    "major_id": "ie",
+    "course_id": "MATH 250",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "ie-degree",
+      "ie-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ie:university-park:phys-211",
+    "major_id": "ie",
+    "course_id": "PHYS 211",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "ie-degree",
+      "ie-degree-pdf",
+      "ie-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:ie:university-park:phys-212",
+    "major_id": "ie",
+    "course_id": "PHYS 212",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Common Requirements for the Major (All Options) / Prescribed Courses",
+    "source_ids": [
+      "ie-degree",
+      "ie-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:me:university-park:chem-110",
+    "major_id": "me",
+    "course_id": "CHEM 110",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "me-degree",
+      "me-degree-pdf",
+      "me-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:me:university-park:math-140",
+    "major_id": "me",
+    "course_id": "MATH 140",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "me-degree",
+      "me-degree-pdf",
+      "me-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:me:university-park:math-141",
+    "major_id": "me",
+    "course_id": "MATH 141",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "me-degree",
+      "me-degree-pdf",
+      "me-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:me:university-park:math-220",
+    "major_id": "me",
+    "course_id": "MATH 220",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "me-degree",
+      "me-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:me:university-park:math-231",
+    "major_id": "me",
+    "course_id": "MATH 231",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "me-degree",
+      "me-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:me:university-park:math-251",
+    "major_id": "me",
+    "course_id": "MATH 251",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "me-degree",
+      "me-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:me:university-park:phys-211",
+    "major_id": "me",
+    "course_id": "PHYS 211",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "me-degree",
+      "me-degree-pdf",
+      "me-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:me:university-park:phys-212",
+    "major_id": "me",
+    "course_id": "PHYS 212",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "me-degree",
+      "me-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:nuce:university-park:chem-110",
+    "major_id": "nuce",
+    "course_id": "CHEM 110",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "nuce-degree",
+      "nuce-degree-pdf",
+      "nuce-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:nuce:university-park:chem-111",
+    "major_id": "nuce",
+    "course_id": "CHEM 111",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "nuce-degree",
+      "nuce-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:nuce:university-park:math-230",
+    "major_id": "nuce",
+    "course_id": "MATH 230",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "nuce-degree",
+      "nuce-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:nuce:university-park:math-251",
+    "major_id": "nuce",
+    "course_id": "MATH 251",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "nuce-degree",
+      "nuce-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:nuce:university-park:phys-211",
+    "major_id": "nuce",
+    "course_id": "PHYS 211",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": true,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "nuce-degree",
+      "nuce-degree-pdf",
+      "nuce-entry"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:nuce:university-park:phys-212",
+    "major_id": "nuce",
+    "course_id": "PHYS 212",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "nuce-degree",
+      "nuce-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  },
+  {
+    "id": "2026-27:nuce:university-park:phys-214",
+    "major_id": "nuce",
+    "course_id": "PHYS 214",
+    "campus": "University Park",
+    "catalog_edition": "2026-2027",
+    "universally_required": true,
+    "entrance_to_major": false,
+    "requirement_section": "Requirements for the Major / Prescribed Courses",
+    "source_ids": [
+      "nuce-degree",
+      "nuce-degree-pdf"
+    ],
+    "verified_on": "2026-12-01",
+    "academic_year_status": "verified"
+  }
+]

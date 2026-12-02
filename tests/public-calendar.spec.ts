@@ -1,4 +1,5 @@
 import { test, expect } from "@playwright/test";
+import { openPlannerChoices } from "./helpers/planner-controls";
 
 test("public routes ignore the fixture flag and return curated calendar data", async ({
   request,
@@ -120,4 +121,68 @@ test("public titles identify the sport and the exam number", async ({
       exact: true,
     }),
   ).toBeVisible();
+});
+
+test("curriculum evidence accompanies a public exam without changing its schedule", async ({
+  page,
+}) => {
+  await page.goto("/?date=2026-12-02&view=listMonth&majors=che&q=CHEM%20212");
+  await page.getByRole("button", { name: /^CHEM 212 Exam 3/ }).click();
+  const dialog = page.getByRole("dialog");
+  await expect(
+    dialog.getByRole("link", { name: "Organic Chemistry II", exact: true }),
+  ).toHaveAttribute("href", /bulletins\.psu\.edu/);
+  await expect(dialog).toContainText(
+    "Core requirement for the selected audience",
+  );
+  await expect(dialog).toContainText("2026-2027 Bulletin");
+  await expect(dialog).toContainText(
+    "Source-reported, not independently verified",
+  );
+  await expect(dialog).toContainText("6:15–7:30 PM");
+
+  await page.setViewportSize({ width: 375, height: 844 });
+  await page.goto("/?date=2026-11-10&view=listMonth&q=CHEM%20110B");
+  await page.getByRole("button", { name: /^CHEM 110B Exam 3/ }).click();
+  await expect(dialog).toContainText(
+    "Core curriculum relevance has not been established for the indexed engineering programs.",
+  );
+  await expect(dialog).toContainText(
+    "excluded from numerical exam preparation",
+  );
+  await expect(
+    dialog.getByRole("link", { name: /Chemical Engineering/ }),
+  ).toHaveCount(0);
+});
+
+test("planner uses the selected year even when the exam occurs outside the suggested semester", async ({
+  page,
+}) => {
+  await page.goto("/planner?date=2026-11-05");
+  await openPlannerChoices(page);
+  await page
+    .getByLabel("Architectural Engineering (AE)", { exact: true })
+    .check();
+  await page
+    .getByRole("button", { name: "Underclassmen", exact: true })
+    .click();
+  await page.getByLabel("First year", { exact: true }).uncheck();
+  await page.getByRole("button", { name: "List", exact: true }).click();
+  const exam = page.getByRole("button", { name: /^MATH 220 Exam 2/ });
+  await exam.click();
+  const dialog = page.getByRole("dialog");
+  const ae = dialog
+    .getByRole("listitem")
+    .filter({ hasText: "Architectural Engineering" });
+  await expect(ae).toContainText("Year 2, spring");
+  await expect(ae).toContainText("Year 3, fall");
+  await expect(ae).toContainText("Selected major and typical year");
+  await page.keyboard.press("Escape");
+  await page.getByLabel("Second year", { exact: true }).uncheck();
+  await page.getByLabel("Fourth year", { exact: true }).check();
+  await exam.click();
+  await expect(ae).toContainText("Selected major, different typical year");
+  await expect(dialog).toContainText(
+    "Core requirement for the selected audience",
+  );
 });

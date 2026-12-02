@@ -1,3 +1,4 @@
+import { curriculum } from "../../lib/server/data/curriculum";
 import { registeredHosts } from "../fixtures/hosts";
 import {
   majorSchema,
@@ -5,12 +6,13 @@ import {
   type OrganizationCluster,
 } from "../../lib/domain/models";
 
-export const publicMajors = majorSchema.array().parse([
-  { id: "bme", name: "Biomedical Engineering", abbreviation: "BME" },
-  { id: "ce", name: "Civil Engineering", abbreviation: "CE" },
-  { id: "che", name: "Chemical Engineering", abbreviation: "CHE" },
-  { id: "me", name: "Mechanical Engineering", abbreviation: "ME" },
-]);
+export const publicMajors = majorSchema.array().parse(
+  curriculum.majors.map((major) => ({
+    id: major.id,
+    name: major.official_name.split(",")[0],
+    abbreviation: major.abbreviation,
+  })),
+);
 export const publicOrganizations = organizationSchema.array().parse([
   ...registeredHosts,
   {
