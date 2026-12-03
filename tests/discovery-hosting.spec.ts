@@ -70,7 +70,7 @@ for (const view of [
         const node = page
           .locator(`.student-category-calendar .fc-event.category-${id}`)
           .first();
-        if (view === "dayGridMonth") {
+        if (view !== "timeGridDay") {
           await expect(node).toBeVisible();
         } else if (!(await node.count())) {
           continue;
