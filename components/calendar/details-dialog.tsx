@@ -10,6 +10,70 @@ type Props = {
   children: ReactNode;
   onClose: () => void;
 };
+// The resized calendar may get its weekly controls from a new range request.
+function restoreWeekFocus(calendar: Element, triggerId: string) {
+  const selector = `button[data-calendar-event-id="${CSS.escape(triggerId)}"]`;
+  const restore = () => {
+    const active = document.activeElement;
+    if (
+      !calendar.isConnected ||
+      (active &&
+        active !== document.body &&
+        active !== document.documentElement)
+    )
+      return true;
+
+    const trigger = [
+      ...calendar.querySelectorAll<HTMLButtonElement>(selector),
+    ].find(
+      (button) =>
+        !button.matches(":disabled") &&
+        !button.closest("[inert]") &&
+        button.getClientRects().length > 0 &&
+        getComputedStyle(button).visibility === "visible",
+    );
+    if (!trigger) return false;
+    trigger.focus();
+    return document.activeElement === trigger;
+  };
+
+  if (restore()) return;
+
+  const pending = new AbortController();
+  const cancel = () => pending.abort();
+  const observer = new MutationObserver(() => {
+    if (restore()) cancel();
+  });
+  const timeout = window.setTimeout(cancel, 3000);
+  pending.signal.addEventListener(
+    "abort",
+    () => {
+      observer.disconnect();
+      window.clearTimeout(timeout);
+    },
+    { once: true },
+  );
+
+  // Yield to the next interaction or focus change, including another modal.
+  const options = { capture: true, signal: pending.signal };
+  document.addEventListener("focusin", cancel, options);
+  document.addEventListener("keydown", cancel, options);
+  document.addEventListener("pointerdown", cancel, options);
+  observer.observe(calendar, {
+    childList: true,
+    subtree: true,
+    attributes: true,
+    attributeFilter: [
+      "data-calendar-event-id",
+      "class",
+      "style",
+      "hidden",
+      "disabled",
+      "inert",
+    ],
+  });
+}
+
 export function DetailsDialog({
   triggerId,
   title,
@@ -25,10 +89,17 @@ export function DetailsDialog({
     const element = dialog.current!;
     const previousFocus = document.activeElement as HTMLElement | null;
     const calendarRegion = previousFocus?.closest(".calendar-region");
+    const weekCalendar = triggerId.startsWith("week:")
+      ? element.closest(".calendar-region")
+      : null;
     element.showModal();
     heading.current?.focus();
     return () => {
       element.close();
+      if (weekCalendar) {
+        restoreWeekFocus(weekCalendar, triggerId);
+        return;
+      }
       // FullCalendar may replace the opener during a responsive view change.
       const trigger =
         previousFocus?.isConnected &&
