@@ -1,3 +1,4 @@
+import type { PublicExam } from "../../lib/data/contracts";
 import type { EventInput } from "@fullcalendar/core";
 import {
   addCalendarDays,
@@ -14,7 +15,8 @@ import {
 import { listEventTimes } from "./calendar-events";
 
 export function stagedExamCalendarItems(
-  exams: readonly StagedExam[],
+  exams: readonly (StagedExam &
+    Partial<Pick<PublicExam, "title" | "scheduleOrderNumber">>)[],
   dataset: StagedExamDataset,
 ): EventInput[] {
   const items = new Map<string, EventInput>();
@@ -27,7 +29,9 @@ export function stagedExamCalendarItems(
         ),
       ),
     ].join(" / ");
-    const title = `Academic Exam ${[...new Set(exam.claims.map((claim) => claim.courseId))].join(" / ")}${designation ? ` · ${designation}` : ""}`;
+    const title =
+      exam.title ??
+      `Academic Exam ${[...new Set(exam.claims.map((claim) => claim.courseId))].join(" / ")}${designation ? ` · ${designation}` : ""}`;
     for (const [index, claim] of exam.claims.entries()) {
       const timed = claim.timing.kind === "timed" ? claim.timing : null;
       const reported = reportedDates(claim.timing).sort();
@@ -63,10 +67,14 @@ export function stagedExamCalendarItems(
               : "Source-reported explicit hours"
             : claim.timing.kind === "date-only"
               ? "Examination date — hours unknown"
-              : "Testing window — individual exam time unknown";
+              : "Alternative testing date — individual exam time unknown";
         const status = conflicting
           ? "Conflicting source information"
-          : claim.sourceStatus.replaceAll("-", " ");
+          : claim.sourceStatus === "requested-unapproved"
+            ? "Requested, not approved"
+            : claim.sourceStatus === "reported-unverified"
+              ? "Source-reported, not independently verified"
+              : claim.sourceStatus.replaceAll("-", " ");
         const timeLabel = timed
           ? formatEventTime({
               allDay: false,
@@ -74,7 +82,7 @@ export function stagedExamCalendarItems(
               end: timed.end,
             })
           : segment.start;
-        const category = `${dateDescription} · ${status} · ${claim.publicationStatus.replaceAll("-", " ")}`;
+        const category = `${dateDescription} · ${status}${exam.scheduleOrderNumber ? " · Numbered in schedule order" : ""} · ${claim.publicationStatus.replaceAll("-", " ")}`;
         const id = `staged:${exam.id}:${index}:${segment.start}`;
         items.set(key, {
           id,
@@ -94,6 +102,10 @@ export function stagedExamCalendarItems(
           extendedProps: {
             kind: "exam-review",
             canonicalExamId: exam.id,
+            certainty:
+              claim.publicationStatus === "approved-for-public"
+                ? status
+                : undefined,
             category,
             reviewDates: timed
               ? undefined
@@ -106,7 +118,7 @@ export function stagedExamCalendarItems(
                   end: timed.end,
                 })
               : [segment.possible ? "Possible date" : "Time unknown"],
-            reviewLabel: `${title}. ${timeLabel}. ${category}. ${claim.designation ?? "Exam designation not supplied"}. ${dataset.termId}. One canonical exam; date options are not separate examinations. Open exam review details.`,
+            reviewLabel: `${title}. ${timeLabel}. ${category}. ${claim.designation ?? "Exam designation not supplied"}. ${dataset.termId}. One canonical exam; date options are not separate examinations. Open ${claim.publicationStatus === "approved-for-public" ? "exam details" : "exam review details"}.`,
           },
         });
       }
