@@ -42,6 +42,9 @@ export function ExternalEventDetails({
         </p>
       )}
       {event.scheduleNote && <p>{event.scheduleNote}</p>}
+      {event.description && (
+        <p className="detail-description">{event.description}</p>
+      )}
       <p>
         <EventTypeIcon props={{ externalEvent: event }} large />
         {EXTERNAL_CATEGORIES[event.category]} ·{" "}

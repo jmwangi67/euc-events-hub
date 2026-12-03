@@ -102,12 +102,6 @@ const academic = [
   ["spring-drop", "Spring regular drop deadline", "2027-01-16", "", "23:59"],
   ["spring-add", "Spring regular add deadline", "2027-01-17", "", "23:59"],
   ["mlk", "Martin Luther King Jr. Day · No classes", "2027-01-18"],
-  [
-    "spring-conflict-filing",
-    "Spring final exam conflict filing",
-    "2027-02-15",
-    "2027-03-07",
-  ],
   ["spring-break", "Spring break · No classes", "2027-03-07", "2027-03-13"],
   [
     "spring-late-deadlines",
@@ -450,6 +444,24 @@ const football = [
 
 export const publicContext = externalEventSchema.array().parse([
   ...academic,
+  ...["2027-01-12", "2027-01-13"].map((date) => ({
+    id: `psu-spring-involvement-fair-${date}`,
+    seriesId: "psu-spring-involvement-fair-2027",
+    title: "Spring 2027 Involvement Fair",
+    description:
+      "Explore Penn State student organizations, connect with organization representatives, and learn about opportunities to get involved on campus.",
+    category: "campus-event",
+    scope: "psu-wide",
+    analysis: "context-only",
+    geography: "Alumni and Heritage Halls, HUB-Robeson Center",
+    audience: "All Penn State students",
+    source: { label: "Owner-supplied schedule", verification: "unverified" },
+    startDate: date,
+    endDate: addCalendarDays(date, 1),
+    timeKnown: true,
+    start: resolveEasternLocal(date, "11:00"),
+    end: resolveEasternLocal(date, "17:00"),
+  })),
   ...football,
   ...arenaAthletics.map(
     ([id, title, sport, date, clock, slug, doors, note, source]) =>

@@ -69,6 +69,44 @@ const showcase = {
 };
 
 export const publicEvents = eventSchema.array().parse([
+  timed(
+    "euc-williams-lunch-and-learn-2027-02-01",
+    "EUC x Williams Lunch and Learn",
+    "2027-02-01",
+    "12:00",
+    "13:30",
+    "ECoRE, 2nd floor",
+    "psu-euc",
+    "",
+    careerCategory,
+    {
+      ...broad,
+      description:
+        "Join EUC and Williams for a Lunch and Learn.\n\nFree Chick-fil-A will be provided.",
+    },
+    true,
+  ),
+  timed(
+    "euc-ask-an-alum-2026-12-04",
+    "Ask an Alum: How to Finish the Semester Strong",
+    "2026-12-04",
+    "13:00",
+    "15:00",
+    "ECoRE Lobby",
+    "psu-euc",
+    "",
+    careerCategory,
+    {
+      ...broad,
+      description: [
+        "WITH ALUMS:",
+        "🎓 Dale Hoffman (Electrical Engineering ’72)",
+        "🎓 Zach Van Horn (Nuclear Engineering ’11, Engineering Law & Policy ’24)",
+        "🎓 Mike Edwards (Industrial Engineering ’80)",
+      ].join("\n\n"),
+    },
+    true,
+  ),
   ...[
     ["2026-11-09", "16:00"],
     ["2026-11-12", "16:00"],
