@@ -1,0 +1,825 @@
+[
+  {
+    "id": "BIOL 114",
+    "official_title": "Biology: Basic Concepts and Biodiversity - Lecture",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-biol-114"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "BIOL 141",
+    "official_title": "Introduction to Human Physiology",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-biol-141"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "BIOL 142",
+    "official_title": "Physiology Laboratory",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-biol-142"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "BIOL 161",
+    "official_title": "Human Anatomy and Physiology I - Lecture",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-biol-161"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "BIOL 162",
+    "official_title": "Human Anatomy and Physiology I - Laboratory",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-biol-162"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "BIOL 164",
+    "official_title": "Human Anatomy and Physiology II - Laboratory",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-biol-164"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "BIOL 224",
+    "official_title": "Biology: Populations and Communities - Lecture",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-biol-224"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "BIOL 230W",
+    "official_title": "Biology: Molecules and Cells",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-biol-230w"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "BIOL 240",
+    "official_title": null,
+    "title_status": "no_separate_bulletin_title",
+    "cross_listed_as": [],
+    "identity_type": "source_label",
+    "source_ids": [
+      "course-biol-240",
+      "bme-degree",
+      "bme-plan-3"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "BIOL 240W",
+    "official_title": "Biology: Function and Development of Organisms",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-biol-240w"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "CHEM 106",
+    "official_title": "Introductory and General Chemistry",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-chem-106"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "CHEM 110",
+    "official_title": "Chemical Principles I",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-chem-110"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "CHEM 110B",
+    "official_title": null,
+    "title_status": "no_separate_bulletin_title",
+    "cross_listed_as": [],
+    "identity_type": "exam_label",
+    "source_ids": [
+      "course-chem-110b",
+      "chem110b-label",
+      "chem110b-term"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "CHEM 111",
+    "official_title": "Experimental Chemistry I",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-chem-111"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "CHEM 112",
+    "official_title": "Chemical Principles II",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-chem-112"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "CHEM 113",
+    "official_title": "Experimental Chemistry II",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-chem-113"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "CHEM 130",
+    "official_title": "Introduction to General, Organic, and Biochemistry",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-chem-130"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "CHEM 202",
+    "official_title": "Fundamentals of Organic Chemistry I",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-chem-202"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "CHEM 210",
+    "official_title": "Organic Chemistry I",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-chem-210"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "CHEM 212",
+    "official_title": "Organic Chemistry II",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-chem-212"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "CHEM 213",
+    "official_title": "Laboratory in Organic Chemistry",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-chem-213"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "CHEM 227",
+    "official_title": "Analytical Chemistry",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-chem-227"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "CHEM 404",
+    "official_title": "Environmental Chemistry: Water and Soil",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-chem-404"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "CHEM 430",
+    "official_title": "Structural Analysis of Organic Compounds",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-chem-430"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "CHEM 452",
+    "official_title": "Physical Chemistry - Quantum Chemistry",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-chem-452"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 110",
+    "official_title": "Techniques of Calculus I",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-110"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 140",
+    "official_title": "Calculus With Analytic Geometry I",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-140"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 140B",
+    "official_title": "Calculus and Biology I",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-140b"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 140E",
+    "official_title": "Calculus with Engineering Applications I",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-140e"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 140H",
+    "official_title": "Honors Calculus with Analytic Geometry I",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-140h"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 141",
+    "official_title": "Calculus with Analytic Geometry II",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-141"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 141B",
+    "official_title": "Calculus and Biology II",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-141b"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 141E",
+    "official_title": "Calculus with Engineering Applications II",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-141e"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 141H",
+    "official_title": "Honors Calculus with Analytic Geometry II",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-141h"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 21",
+    "official_title": "College Algebra with Analytic Geometry with Applications I",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-21"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 22",
+    "official_title": "College Algebra With Analytic Geometry and Applications II",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-22"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 220",
+    "official_title": "Matrices",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-220"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 220H",
+    "official_title": "Honors Matrices",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-220h"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 225",
+    "official_title": "Mathematical Foundations for Machine Learning",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-225"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 230",
+    "official_title": "Calculus and Vector Analysis",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-230"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 230H",
+    "official_title": "Honors Calculus and Vector Analysis",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-230h"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 231",
+    "official_title": "Calculus of Several Variables",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-231"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 232",
+    "official_title": "Integral Vector Calculus",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-232"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 250",
+    "official_title": "Ordinary Differential Equations",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-250"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 251",
+    "official_title": "Ordinary and Partial Differential Equations",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-251"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 251H",
+    "official_title": "Honors Ordinary and Partial Differential Equations",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-251h"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 252",
+    "official_title": "Partial Differential Equations",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-252"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 26",
+    "official_title": "Plane Trigonometry and Applications of Trigonometry",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-26"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 311W",
+    "official_title": "Concepts of Discrete Mathematics",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-311w"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 318",
+    "official_title": "Elementary Probability",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-318"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 319",
+    "official_title": "Elementary Mathematical Statistics",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-319"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 41",
+    "official_title": "Trigonometry and Analytic Geometry",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-41"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 414",
+    "official_title": "Introduction to Probability Theory",
+    "title_status": "verified",
+    "cross_listed_as": [
+      "STAT 414"
+    ],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-414"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 415",
+    "official_title": "Introduction to Mathematical Statistics",
+    "title_status": "verified",
+    "cross_listed_as": [
+      "STAT 415"
+    ],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-415"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 418",
+    "official_title": "Introduction to Probability and Stochastic Processes for Engineering",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-418"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 448",
+    "official_title": "Mathematics of Finance",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-448"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 452",
+    "official_title": "Deep Learning Algorithms and Analysis",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-452"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 484",
+    "official_title": "Linear Programs and Related Problems",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-484"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "MATH 486",
+    "official_title": "Mathematical Theory of Games",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-math-486"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "PHYS 211",
+    "official_title": "General Physics: Mechanics",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-phys-211"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "PHYS 211L",
+    "official_title": null,
+    "title_status": "no_separate_bulletin_title",
+    "cross_listed_as": [],
+    "identity_type": "source_label",
+    "source_ids": [
+      "course-phys-211l",
+      "ae-degree",
+      "ae-plan-1",
+      "ae-plan-2",
+      "ae-plan-3",
+      "ae-plan-4",
+      "ae-plan-5",
+      "ae-plan-6",
+      "ae-plan-7",
+      "ae-plan-8",
+      "bme-degree",
+      "bme-plan-1",
+      "bme-plan-4",
+      "ce-degree",
+      "ce-plan-1",
+      "ee-degree",
+      "ee-plan-1",
+      "esc-degree",
+      "esc-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "PHYS 211R",
+    "official_title": null,
+    "title_status": "no_separate_bulletin_title",
+    "cross_listed_as": [],
+    "identity_type": "source_label",
+    "source_ids": [
+      "course-phys-211r",
+      "bme-degree",
+      "bme-plan-1",
+      "bme-plan-4",
+      "ce-degree",
+      "ce-plan-1",
+      "ee-degree",
+      "ee-plan-1",
+      "esc-degree",
+      "esc-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "PHYS 212",
+    "official_title": "General Physics: Electricity and Magnetism",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-phys-212"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "PHYS 212L",
+    "official_title": null,
+    "title_status": "no_separate_bulletin_title",
+    "cross_listed_as": [],
+    "identity_type": "source_label",
+    "source_ids": [
+      "course-phys-212l",
+      "ae-degree",
+      "ae-plan-1",
+      "ae-plan-2",
+      "ae-plan-3",
+      "ae-plan-4",
+      "ae-plan-5",
+      "ae-plan-6",
+      "ae-plan-7",
+      "ae-plan-8",
+      "bme-degree",
+      "bme-plan-1",
+      "bme-plan-4",
+      "ce-degree",
+      "ce-plan-1",
+      "ee-degree",
+      "ee-plan-1",
+      "esc-degree",
+      "esc-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "PHYS 212R",
+    "official_title": null,
+    "title_status": "no_separate_bulletin_title",
+    "cross_listed_as": [],
+    "identity_type": "source_label",
+    "source_ids": [
+      "course-phys-212r",
+      "ae-degree",
+      "ae-plan-6",
+      "bme-degree",
+      "bme-plan-1",
+      "bme-plan-4",
+      "ce-degree",
+      "ce-plan-1",
+      "ee-degree",
+      "ee-plan-1",
+      "esc-degree",
+      "esc-plan-1"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "PHYS 213",
+    "official_title": "General Physics: Fluids and Thermal Physics",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-phys-213"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "PHYS 214",
+    "official_title": "General Physics: Wave Motion and Quantum Physics",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-phys-214"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "PHYS 250",
+    "official_title": "Introductory Physics I",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-phys-250"
+    ],
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "PHYS 251",
+    "official_title": "Introductory Physics II",
+    "title_status": "verified",
+    "cross_listed_as": [],
+    "identity_type": "catalog_course",
+    "source_ids": [
+      "course-phys-251"
+    ],
+    "verified_on": "2026-12-01"
+  }
+]

@@ -49,3 +49,7 @@ The former synthetic provider remains available to tests and explicitly enabled 
 | Sample proposal and sample-date shortcuts | Explicit fixture-mode controls |
 
 The published student and planner query path uses sourced registry entries and preserves the existing verified hosts and majors. Curated context records with unknown hours or no attendance audience remain outside precise overlap and preparation calculations. Weekly details list reported exams separately from the analytical commitment total. Missing exam records do not establish that a student has no exam.
+
+## Timing and curriculum details
+
+The calendar labels derived ends separately from published times. The [duration documentation](CALENDAR_DURATION_AND_CURRICULUM.md) and [estimate inventory](previews/calendar-durations/estimated-events.csv) describe the display rules and proposal overlap treatment. The [University Park registry](CURRICULUM_REGISTRY.md) supplies catalog-specific curriculum evidence for 34 of the 84 occurrences. The schedule retains all 84 canonical occurrences and its separate source verification and public approval. Curriculum relevance and estimated intervals leave numerical preparation eligibility unchanged.

@@ -1,0 +1,1723 @@
+[
+  {
+    "id": "college-list",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/#majorsminorsandcertificatestext",
+    "section": "Baccalaureate Degrees",
+    "summary": "20 baccalaureate program links, including one B.A.E.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "archive",
+    "url": "https://bulletins.psu.edu/undergraduate/archive/",
+    "section": "Which Bulletin Should I Use?",
+    "summary": "Since Summer 2019, the entry-semester Bulletin determines program, degree and general education requirements. Earlier students have different program rules.",
+    "major_id": null,
+    "catalog_edition": null,
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "petitions",
+    "url": "https://advising.engr.psu.edu/degree-requirements/transferring-credits.aspx",
+    "section": "College Petitions",
+    "summary": "A student may request a waiver or substitution. Approval is individual and conditional.",
+    "major_id": null,
+    "catalog_edition": null,
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "new-enve",
+    "url": "https://bulletins.psu.edu/undergraduate/general-information/using-this-bulletin/#changestotheugbulletintext",
+    "section": "Changes effective Fall 2026",
+    "summary": "The University recorded ENV_E_BS as a new program in Fall 2026.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "chem110b-label",
+    "url": "https://science.psu.edu/news/course-highlight-chem-110b",
+    "section": "Course Highlight, 20 August 2019",
+    "summary": "Eberly describes CHEM 110B as a biology-focused section of CHEM 110. Separate exam identity retained.",
+    "major_id": null,
+    "catalog_edition": null,
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "chem110b-term",
+    "url": "https://pennstatelearning.psu.edu/tutoring/sciences",
+    "section": "Fall 2026 guided study groups",
+    "summary": "Penn State Learning uses the exact label CHEM 110B for Fall 2026 support.",
+    "major_id": null,
+    "catalog_edition": null,
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "aersp-program",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/aerospace-engineering-bs/",
+    "section": "Overview / Plan Code / Begin and End Campus",
+    "summary": "Completion: University Park. Published plan code(s): AERSP_BS.",
+    "major_id": "aersp",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "aersp-entry",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/aerospace-engineering-bs/#howtogetintext",
+    "section": "Entrance to Major",
+    "summary": "Course-specific entrance requirements inspected, including campus-specific sections where supplied. Active ETM identifiers: CHEM 110, PHYS 211.",
+    "major_id": "aersp",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "aersp-degree",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/aerospace-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / Requirements for the Major",
+    "summary": "Reviewed all 1 requirement table(s) and associated notes. Verified University Park course identities: CHEM 110, MATH 220, MATH 230, PHYS 211, PHYS 212, PHYS 214.",
+    "major_id": "aersp",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "aersp-degree-pdf",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/aerospace-engineering-bs/aerospace-engineering-bs_programrequirementstext.pdf",
+    "section": "Degree Requirements, print version",
+    "summary": "Second representation used to cross-check the listed course identifiers and decision groups.",
+    "major_id": "aersp",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "aersp-plan-1",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/aerospace-engineering-bs/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Aerospace Engineering, B.S. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, MATH 220 Y2 fall, MATH 230 Y2 spring, PHYS 211 Y1 fall, PHYS 212 Y1 spring, PHYS 214 Y3 spring.",
+    "major_id": "aersp",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "aersp-history-2025-2026",
+    "url": "https://bulletins.psu.edu/archive/2025-2026/undergraduate/colleges/engineering/aerospace-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / common requirements / scoped course-row comparison",
+    "summary": "Same scoped common-table rows as 2026–2027. Screening did not validate every historical pathway or placement.",
+    "major_id": "aersp",
+    "catalog_edition": "2025-2026",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ae-program",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/architectural-engineering-bae/",
+    "section": "Overview / Plan Code / Begin and End Campus",
+    "summary": "Completion: University Park. Published plan code(s): AE_BAE.",
+    "major_id": "ae",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ae-entry",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/architectural-engineering-bae/#howtogetintext",
+    "section": "Entrance to Major",
+    "summary": "Course-specific entrance requirements inspected, including campus-specific sections where supplied. Active ETM identifiers: CHEM 110, PHYS 211.",
+    "major_id": "ae",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ae-degree",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/architectural-engineering-bae/#programrequirementstext",
+    "section": "Degree Requirements / Requirements for the Major",
+    "summary": "Reviewed all 5 requirement table(s) and associated notes. Verified University Park course identities: CHEM 110, CHEM 111, MATH 220, PHYS 211, PHYS 212, PHYS 213.",
+    "major_id": "ae",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ae-degree-pdf",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/architectural-engineering-bae/architectural-engineering-bae_programrequirementstext.pdf",
+    "section": "Degree Requirements, print version",
+    "summary": "Second representation used to cross-check the listed course identifiers and decision groups.",
+    "major_id": "ae",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ae-plan-1",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/architectural-engineering-bae/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Construction Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, CHEM 111 Y1 fall, MATH 220 Y3 fall, PHYS 211 Y1 spring, PHYS 212 Y2 spring, PHYS 213 Y2 fall.",
+    "major_id": "ae",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ae-plan-2",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/architectural-engineering-bae/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Construction Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, CHEM 111 Y1 fall, MATH 220 Y2 spring, PHYS 211 Y1 spring, PHYS 212 Y2 fall, PHYS 213 Y2 spring.",
+    "major_id": "ae",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ae-plan-3",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/architectural-engineering-bae/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Lighting/Electrical Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, CHEM 111 Y1 fall, MATH 220 Y3 fall, PHYS 211 Y1 spring, PHYS 212 Y2 spring, PHYS 213 Y2 fall.",
+    "major_id": "ae",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ae-plan-4",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/architectural-engineering-bae/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Lighting/Electrical Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, CHEM 111 Y1 fall, MATH 220 Y2 spring, PHYS 211 Y1 spring, PHYS 212 Y2 fall, PHYS 213 Y2 spring.",
+    "major_id": "ae",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ae-plan-5",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/architectural-engineering-bae/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Mechanical Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, CHEM 111 Y1 fall, MATH 220 Y3 fall, PHYS 211 Y1 spring, PHYS 212 Y2 spring, PHYS 213 Y2 fall.",
+    "major_id": "ae",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ae-plan-6",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/architectural-engineering-bae/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Mechanical Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, CHEM 111 Y1 fall, MATH 220 Y2 spring, PHYS 211 Y1 spring, PHYS 212 Y2 fall, PHYS 213 Y2 spring.",
+    "major_id": "ae",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ae-plan-7",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/architectural-engineering-bae/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Structural Option (2nd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, CHEM 111 Y1 fall, MATH 220 Y3 fall, PHYS 211 Y1 spring, PHYS 212 Y2 spring, PHYS 213 Y2 fall.",
+    "major_id": "ae",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ae-plan-8",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/architectural-engineering-bae/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Structural Option (3rd Year ETM): Architectural Engineering, B.A.E. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, CHEM 111 Y1 fall, MATH 220 Y2 spring, PHYS 211 Y1 spring, PHYS 212 Y2 fall, PHYS 213 Y2 spring.",
+    "major_id": "ae",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ae-history-2025-2026",
+    "url": "https://bulletins.psu.edu/archive/2025-2026/undergraduate/colleges/engineering/architectural-engineering-bae/#programrequirementstext",
+    "section": "Degree Requirements / common requirements / scoped course-row comparison",
+    "summary": "Same scoped common-table rows as 2026–2027. Screening did not validate every historical pathway or placement.",
+    "major_id": "ae",
+    "catalog_edition": "2025-2026",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "aie-program",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/artificial-intelligence-engineering-bs/",
+    "section": "Overview / Plan Code / Begin and End Campus",
+    "summary": "Completion: University Park. Published plan code(s): AIE_BS.",
+    "major_id": "aie",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "aie-entry",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/artificial-intelligence-engineering-bs/#howtogetintext",
+    "section": "Entrance to Major",
+    "summary": "Course-specific entrance requirements inspected, including campus-specific sections where supplied. Active ETM identifiers: MATH 140, MATH 141, PHYS 211.",
+    "major_id": "aie",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "aie-degree",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/artificial-intelligence-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / Requirements for the Major",
+    "summary": "Reviewed all 1 requirement table(s) and associated notes. Verified University Park course identities: MATH 140, MATH 141, MATH 225, PHYS 211, PHYS 212.",
+    "major_id": "aie",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "aie-degree-pdf",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/artificial-intelligence-engineering-bs/artificial-intelligence-engineering-bs_programrequirementstext.pdf",
+    "section": "Degree Requirements, print version",
+    "summary": "Second representation used to cross-check the listed course identifiers and decision groups.",
+    "major_id": "aie",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "aie-plan-1",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/artificial-intelligence-engineering-bs/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Artificial Intelligence Engineering, B.S. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. MATH 140 Y1 fall, MATH 141 Y1 spring, MATH 225 Y2 fall, PHYS 211 Y1 spring, PHYS 212 Y2 fall.",
+    "major_id": "aie",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "aie-history-2025-2026",
+    "url": "https://bulletins.psu.edu/archive/2025-2026/undergraduate/colleges/engineering/artificial-intelligence-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / common requirements / scoped course-row comparison",
+    "summary": "Same scoped common-table rows as 2026–2027. Screening did not validate every historical pathway or placement.",
+    "major_id": "aie",
+    "catalog_edition": "2025-2026",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "be-program",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/biological-engineering-bs/",
+    "section": "Overview / Plan Code / Begin and End Campus",
+    "summary": "Completion: University Park. Published plan code(s): BE_BS.",
+    "major_id": "be",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "be-entry",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/biological-engineering-bs/#howtogetintext",
+    "section": "Entrance to Major",
+    "summary": "Course-specific entrance requirements inspected, including campus-specific sections where supplied. Active ETM identifiers: CHEM 110, PHYS 211.",
+    "major_id": "be",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "be-degree",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/biological-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / Requirements for the Major",
+    "summary": "Reviewed all 4 requirement table(s) and associated notes. Verified University Park course identities: CHEM 110, CHEM 111, MATH 231, PHYS 211, PHYS 212.",
+    "major_id": "be",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "be-degree-pdf",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/biological-engineering-bs/biological-engineering-bs_programrequirementstext.pdf",
+    "section": "Degree Requirements, print version",
+    "summary": "Second representation used to cross-check the listed course identifiers and decision groups.",
+    "major_id": "be",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "be-plan-1",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/biological-engineering-bs/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Agricultural Engineering Option: Biological Engineering, B.S. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, CHEM 111 Y1 spring, MATH 231 Y2 spring, PHYS 211 Y1 spring, PHYS 212 Y2 fall.",
+    "major_id": "be",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "be-plan-2",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/biological-engineering-bs/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Food & Biological Process Engineering Option: Biological Engineering, B.S. Ending at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, CHEM 111 Y1 spring, MATH 231 Y2 spring, PHYS 211 Y1 spring, PHYS 212 Y2 fall.",
+    "major_id": "be",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "be-plan-3",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/biological-engineering-bs/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Natural Resource Engineering Option: Biological Engineering, B.S. Ending at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, CHEM 111 Y1 spring, MATH 231 Y2 spring, PHYS 211 Y1 spring, PHYS 212 Y2 fall.",
+    "major_id": "be",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "be-history-2025-2026",
+    "url": "https://bulletins.psu.edu/archive/2025-2026/undergraduate/colleges/engineering/biological-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / common requirements / scoped course-row comparison",
+    "summary": "Same scoped common-table rows as 2026–2027. Screening did not validate every historical pathway or placement.",
+    "major_id": "be",
+    "catalog_edition": "2025-2026",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "bme-program",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/biomedical-engineering-bs/",
+    "section": "Overview / Plan Code / Begin and End Campus",
+    "summary": "Completion: University Park. Published plan code(s): BME_BS.",
+    "major_id": "bme",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "bme-entry",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/biomedical-engineering-bs/#howtogetintext",
+    "section": "Entrance to Major",
+    "summary": "Course-specific entrance requirements inspected, including campus-specific sections where supplied. Active ETM identifiers: CHEM 110, PHYS 211.",
+    "major_id": "bme",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "bme-degree",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/biomedical-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / Requirements for the Major",
+    "summary": "Reviewed all 5 requirement table(s) and associated notes. Verified University Park course identities: CHEM 110, CHEM 111, CHEM 112, CHEM 113, PHYS 211, PHYS 212.",
+    "major_id": "bme",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "bme-degree-pdf",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/biomedical-engineering-bs/biomedical-engineering-bs_programrequirementstext.pdf",
+    "section": "Degree Requirements, print version",
+    "summary": "Second representation used to cross-check the listed course identifiers and decision groups.",
+    "major_id": "bme",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "bme-plan-1",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/biomedical-engineering-bs/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Biomechanics Option: Biomedical Engineering, B.S. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, CHEM 111 Y1 fall, CHEM 112 Y1 spring, CHEM 113 Y1 spring, PHYS 211 Y1 spring, PHYS 212 Y2 fall.",
+    "major_id": "bme",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "bme-plan-2",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/biomedical-engineering-bs/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Biopharmaceutical Option: Biomedical Engineering, B.S. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, CHEM 111 Y1 fall, CHEM 112 Y1 spring, CHEM 113 Y1 spring, PHYS 211 Y1 spring, PHYS 212 Y2 fall.",
+    "major_id": "bme",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "bme-plan-3",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/biomedical-engineering-bs/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Medical Device Design Option: Biomedical Engineering, B.S. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, CHEM 111 Y1 fall, CHEM 112 Y1 spring, CHEM 113 Y1 spring, PHYS 211 Y1 spring, PHYS 212 Y2 fall.",
+    "major_id": "bme",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "bme-plan-4",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/biomedical-engineering-bs/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Medical Imaging Option: Biomedical Engineering, B.S. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, CHEM 111 Y1 fall, CHEM 112 Y1 spring, CHEM 113 Y1 spring, PHYS 211 Y1 spring, PHYS 212 Y2 fall.",
+    "major_id": "bme",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "bme-history-2025-2026",
+    "url": "https://bulletins.psu.edu/archive/2025-2026/undergraduate/colleges/engineering/biomedical-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / common requirements / scoped course-row comparison",
+    "summary": "Same scoped common-table rows as 2026–2027. Screening did not validate every historical pathway or placement.",
+    "major_id": "bme",
+    "catalog_edition": "2025-2026",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "bme-history-2024-2025",
+    "url": "https://bulletins.psu.edu/archive/2024-2025/undergraduate/colleges/engineering/biomedical-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / common requirements / scoped course-row comparison",
+    "summary": "Scoped common-table rows differ from 2026–2027. See verification report. Screening did not validate every historical pathway or placement.",
+    "major_id": "bme",
+    "catalog_edition": "2024-2025",
+    "verified_on": "2026-12-01",
+    "confirmed_historical_requirements": [
+      "MATH 230",
+      "MATH 251"
+    ]
+  },
+  {
+    "id": "bme-history-2023-2024",
+    "url": "https://bulletins.psu.edu/archive/2023-2024/undergraduate/colleges/engineering/biomedical-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / common requirements / scoped course-row comparison",
+    "summary": "Scoped common-table rows differ from 2026–2027. See verification report. Screening did not validate every historical pathway or placement.",
+    "major_id": "bme",
+    "catalog_edition": "2023-2024",
+    "verified_on": "2026-12-01",
+    "confirmed_historical_requirements": [
+      "MATH 230",
+      "MATH 251"
+    ]
+  },
+  {
+    "id": "che-program",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/chemical-engineering-bs/",
+    "section": "Overview / Plan Code / Begin and End Campus",
+    "summary": "Completion: University Park. Published plan code(s): CHE_BS.",
+    "major_id": "che",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "che-entry",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/chemical-engineering-bs/#howtogetintext",
+    "section": "Entrance to Major",
+    "summary": "Course-specific entrance requirements inspected, including campus-specific sections where supplied. Active ETM identifiers: CHEM 110, PHYS 211.",
+    "major_id": "che",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "che-degree",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/chemical-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / Requirements for the Major",
+    "summary": "Reviewed all 1 requirement table(s) and associated notes. Verified University Park course identities: CHEM 110, CHEM 111, CHEM 112, CHEM 113, CHEM 210, CHEM 212, CHEM 213, MATH 231, MATH 251, PHYS 211, PHYS 212.",
+    "major_id": "che",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "che-degree-pdf",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/chemical-engineering-bs/chemical-engineering-bs_programrequirementstext.pdf",
+    "section": "Degree Requirements, print version",
+    "summary": "Second representation used to cross-check the listed course identifiers and decision groups.",
+    "major_id": "che",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "che-plan-1",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/chemical-engineering-bs/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Chemical Engineering, B.S. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, CHEM 111 Y1 fall, CHEM 112 Y1 spring, CHEM 113 Y1 spring, CHEM 210 Y2 fall, CHEM 212 Y2 spring, CHEM 213 Y3 fall, MATH 231 Y2 spring, MATH 251 Y2 fall, PHYS 211 Y1 spring, PHYS 212 Y2 fall.",
+    "major_id": "che",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "che-history-2025-2026",
+    "url": "https://bulletins.psu.edu/archive/2025-2026/undergraduate/colleges/engineering/chemical-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / common requirements / scoped course-row comparison",
+    "summary": "Same scoped common-table rows as 2026–2027. Screening did not validate every historical pathway or placement.",
+    "major_id": "che",
+    "catalog_edition": "2025-2026",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "che-history-2024-2025",
+    "url": "https://bulletins.psu.edu/archive/2024-2025/undergraduate/colleges/engineering/chemical-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / common requirements / scoped course-row comparison",
+    "summary": "Scoped common-table rows differ from 2026–2027. See verification report. Screening did not validate every historical pathway or placement.",
+    "major_id": "che",
+    "catalog_edition": "2024-2025",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "che-history-2023-2024",
+    "url": "https://bulletins.psu.edu/archive/2023-2024/undergraduate/colleges/engineering/chemical-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / common requirements / scoped course-row comparison",
+    "summary": "Scoped common-table rows differ from 2026–2027. See verification report. Screening did not validate every historical pathway or placement.",
+    "major_id": "che",
+    "catalog_edition": "2023-2024",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ce-program",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/civil-engineering-bs/",
+    "section": "Overview / Plan Code / Begin and End Campus",
+    "summary": "Completion: University Park. Published plan code(s): CE_BS.",
+    "major_id": "ce",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ce-entry",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/civil-engineering-bs/#howtogetintext",
+    "section": "Entrance to Major",
+    "summary": "Course-specific entrance requirements inspected, including campus-specific sections where supplied. Active ETM identifiers: CHEM 110, PHYS 211.",
+    "major_id": "ce",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ce-degree",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/civil-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / Requirements for the Major",
+    "summary": "Reviewed all 1 requirement table(s) and associated notes. Verified University Park course identities: CHEM 110, CHEM 111, MATH 220, PHYS 211, PHYS 212.",
+    "major_id": "ce",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ce-degree-pdf",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/civil-engineering-bs/civil-engineering-bs_programrequirementstext.pdf",
+    "section": "Degree Requirements, print version",
+    "summary": "Second representation used to cross-check the listed course identifiers and decision groups.",
+    "major_id": "ce",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ce-plan-1",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/civil-engineering-bs/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Civil Engineering, B.S. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, CHEM 111 Y1 spring, MATH 220 Y2 spring, PHYS 211 Y1 spring, PHYS 212 Y2 fall.",
+    "major_id": "ce",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ce-history-2025-2026",
+    "url": "https://bulletins.psu.edu/archive/2025-2026/undergraduate/colleges/engineering/civil-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / common requirements / scoped course-row comparison",
+    "summary": "Same scoped common-table rows as 2026–2027. Screening did not validate every historical pathway or placement.",
+    "major_id": "ce",
+    "catalog_edition": "2025-2026",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "cmpen-program",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/computer-engineering-bs/",
+    "section": "Overview / Plan Code / Begin and End Campus",
+    "summary": "Completion: University Park. Published plan code(s): CMPEN_BS.",
+    "major_id": "cmpen",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "cmpen-entry",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/computer-engineering-bs/#howtogetintext",
+    "section": "Entrance to Major",
+    "summary": "Course-specific entrance requirements inspected, including campus-specific sections where supplied. Active ETM identifiers: CHEM 110, PHYS 211.",
+    "major_id": "cmpen",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "cmpen-degree",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/computer-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / Requirements for the Major",
+    "summary": "Reviewed all 1 requirement table(s) and associated notes. Verified University Park course identities: CHEM 110, MATH 231, PHYS 211, PHYS 212, PHYS 214.",
+    "major_id": "cmpen",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "cmpen-degree-pdf",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/computer-engineering-bs/computer-engineering-bs_programrequirementstext.pdf",
+    "section": "Degree Requirements, print version",
+    "summary": "Second representation used to cross-check the listed course identifiers and decision groups.",
+    "major_id": "cmpen",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "cmpen-plan-1",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/computer-engineering-bs/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Computer Engineering, B.S. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, MATH 231 Y2 spring, PHYS 211 Y1 fall, PHYS 212 Y1 spring, PHYS 214 Y2 spring.",
+    "major_id": "cmpen",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "cmpen-history-2025-2026",
+    "url": "https://bulletins.psu.edu/archive/2025-2026/undergraduate/colleges/engineering/computer-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / common requirements / scoped course-row comparison",
+    "summary": "Scoped common-table rows differ from 2026–2027. See verification report. Screening did not validate every historical pathway or placement.",
+    "major_id": "cmpen",
+    "catalog_edition": "2025-2026",
+    "verified_on": "2026-12-01",
+    "confirmed_historical_requirements": [
+      "MATH 220",
+      "MATH 250"
+    ]
+  },
+  {
+    "id": "cmpen-history-2024-2025",
+    "url": "https://bulletins.psu.edu/archive/2024-2025/undergraduate/colleges/engineering/computer-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / common requirements / scoped course-row comparison",
+    "summary": "Scoped common-table rows differ from 2026–2027. See verification report. Screening did not validate every historical pathway or placement.",
+    "major_id": "cmpen",
+    "catalog_edition": "2024-2025",
+    "verified_on": "2026-12-01",
+    "confirmed_historical_requirements": [
+      "MATH 220",
+      "MATH 250"
+    ]
+  },
+  {
+    "id": "cmpen-history-2023-2024",
+    "url": "https://bulletins.psu.edu/archive/2023-2024/undergraduate/colleges/engineering/computer-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / common requirements / scoped course-row comparison",
+    "summary": "Scoped common-table rows differ from 2026–2027. See verification report. Screening did not validate every historical pathway or placement.",
+    "major_id": "cmpen",
+    "catalog_edition": "2023-2024",
+    "verified_on": "2026-12-01",
+    "confirmed_historical_requirements": [
+      "MATH 220",
+      "MATH 250"
+    ]
+  },
+  {
+    "id": "cmpsc-program",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/computer-science-bs/",
+    "section": "Overview / Plan Code / Begin and End Campus",
+    "summary": "Completion: Beaver, Brandywine, Hazleton, University Park. Published plan code(s): CMPSC_BS, CSENG_BS.",
+    "major_id": "cmpsc",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "cmpsc-entry",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/computer-science-bs/#howtogetintext",
+    "section": "Entrance to Major",
+    "summary": "Course-specific entrance requirements inspected, including campus-specific sections where supplied. Active ETM identifiers: PHYS 211.",
+    "major_id": "cmpsc",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "cmpsc-degree",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/computer-science-bs/#programrequirementstext",
+    "section": "Degree Requirements / Requirements for the Major",
+    "summary": "Reviewed all 1 requirement table(s) and associated notes. Verified University Park course identities: PHYS 211, PHYS 212.",
+    "major_id": "cmpsc",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "cmpsc-degree-pdf",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/computer-science-bs/computer-science-bs_programrequirementstext.pdf",
+    "section": "Degree Requirements, print version",
+    "summary": "Second representation used to cross-check the listed course identifiers and decision groups.",
+    "major_id": "cmpsc",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "cmpsc-plan-1",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/computer-science-bs/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Computer Science, B.S. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. PHYS 211 Y1 spring, PHYS 212 Y2 fall.",
+    "major_id": "cmpsc",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "cmpsc-history-2025-2026",
+    "url": "https://bulletins.psu.edu/archive/2025-2026/undergraduate/colleges/engineering/computer-science-bs/#programrequirementstext",
+    "section": "Degree Requirements / common requirements / scoped course-row comparison",
+    "summary": "Same scoped common-table rows as 2026–2027. Screening did not validate every historical pathway or placement.",
+    "major_id": "cmpsc",
+    "catalog_edition": "2025-2026",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "dtsce-program",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/data-sciences-bs/",
+    "section": "Overview / Plan Code / Begin and End Campus",
+    "summary": "Completion: University Park. Published plan code(s): DTSCE_BS.",
+    "major_id": "dtsce",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "dtsce-entry",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/data-sciences-bs/#howtogetintext",
+    "section": "Entrance to Major",
+    "summary": "Course-specific entrance requirements inspected, including campus-specific sections where supplied. Active ETM identifiers: MATH 140, MATH 141.",
+    "major_id": "dtsce",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "dtsce-degree",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/data-sciences-bs/#programrequirementstext",
+    "section": "Degree Requirements / Requirements for the Major",
+    "summary": "Reviewed all 4 requirement table(s) and associated notes. Verified University Park course identities: MATH 140, MATH 141, MATH 220, MATH 230, MATH 414, MATH 415. The Engineering plan includes the Computational option and two prescribed STAT/MATH cross-lists.",
+    "major_id": "dtsce",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "dtsce-degree-pdf",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/data-sciences-bs/data-sciences-bs_programrequirementstext.pdf",
+    "section": "Degree Requirements, print version",
+    "summary": "Second representation used to cross-check the listed course identifiers and decision groups.",
+    "major_id": "dtsce",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "dtsce-plan-1",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/data-sciences-bs/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Computational Data Sciences Option: Data Sciences, B.S. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. MATH 140 Y1 fall, MATH 141 Y1 spring, MATH 220 Y2 fall, MATH 230 Y2 fall, MATH 414 Y2 spring, MATH 415 Y3 fall.",
+    "major_id": "dtsce",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-414",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH414",
+    "section": "Course descriptions / MATH 414",
+    "summary": "Lists MATH 414 with title Introduction to Probability Theory.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-415",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH415",
+    "section": "Course descriptions / MATH 415",
+    "summary": "Lists MATH 415 with title Introduction to Mathematical Statistics.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "dtsce-history-2025-2026",
+    "url": "https://bulletins.psu.edu/archive/2025-2026/undergraduate/colleges/engineering/data-sciences-bs/#programrequirementstext",
+    "section": "Degree Requirements / common requirements / scoped course-row comparison",
+    "summary": "Same scoped common-table rows as 2026–2027. Screening did not validate every historical pathway or placement.",
+    "major_id": "dtsce",
+    "catalog_edition": "2025-2026",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ee-program",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/electrical-engineering-bs/",
+    "section": "Overview / Plan Code / Begin and End Campus",
+    "summary": "Completion: University Park. Published plan code(s): EE_BS.",
+    "major_id": "ee",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ee-entry",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/electrical-engineering-bs/#howtogetintext",
+    "section": "Entrance to Major",
+    "summary": "Course-specific entrance requirements inspected, including campus-specific sections where supplied. Active ETM identifiers: CHEM 110, PHYS 211.",
+    "major_id": "ee",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ee-degree",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/electrical-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / Requirements for the Major",
+    "summary": "Reviewed all 1 requirement table(s) and associated notes. Verified University Park course identities: CHEM 110, MATH 220, PHYS 211, PHYS 212, PHYS 214.",
+    "major_id": "ee",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ee-degree-pdf",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/electrical-engineering-bs/electrical-engineering-bs_programrequirementstext.pdf",
+    "section": "Degree Requirements, print version",
+    "summary": "Second representation used to cross-check the listed course identifiers and decision groups.",
+    "major_id": "ee",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ee-plan-1",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/electrical-engineering-bs/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Electrical Engineering, B.S. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, MATH 220 Y2 fall, PHYS 211 Y1 fall, PHYS 212 Y1 spring, PHYS 214 Y2 spring.",
+    "major_id": "ee",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ee-history-2025-2026",
+    "url": "https://bulletins.psu.edu/archive/2025-2026/undergraduate/colleges/engineering/electrical-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / common requirements / scoped course-row comparison",
+    "summary": "Same scoped common-table rows as 2026–2027. Screening did not validate every historical pathway or placement.",
+    "major_id": "ee",
+    "catalog_edition": "2025-2026",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "esc-program",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/engineering-science-bs/",
+    "section": "Overview / Plan Code / Begin and End Campus",
+    "summary": "Completion: University Park. Published plan code(s): ESC_BS.",
+    "major_id": "esc",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "esc-entry",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/engineering-science-bs/#howtogetintext",
+    "section": "Entrance to Major",
+    "summary": "Course-specific entrance requirements inspected, including campus-specific sections where supplied. Active ETM identifiers: CHEM 110, PHYS 211.",
+    "major_id": "esc",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "esc-degree",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/engineering-science-bs/#programrequirementstext",
+    "section": "Degree Requirements / Requirements for the Major",
+    "summary": "Reviewed all 1 requirement table(s) and associated notes. Verified University Park course identities: CHEM 110, CHEM 111, MATH 220, MATH 230, MATH 251, PHYS 211, PHYS 212, PHYS 214.",
+    "major_id": "esc",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "esc-degree-pdf",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/engineering-science-bs/engineering-science-bs_programrequirementstext.pdf",
+    "section": "Degree Requirements, print version",
+    "summary": "Second representation used to cross-check the listed course identifiers and decision groups.",
+    "major_id": "esc",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "esc-plan-1",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/engineering-science-bs/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Engineering Science, B.S. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, CHEM 111 Y1 spring, MATH 220 Y2 fall, MATH 230 Y2 spring, MATH 251 Y2 fall, PHYS 211 Y1 spring, PHYS 212 Y2 fall, PHYS 214 Y2 spring.",
+    "major_id": "esc",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "esc-history-2025-2026",
+    "url": "https://bulletins.psu.edu/archive/2025-2026/undergraduate/colleges/engineering/engineering-science-bs/#programrequirementstext",
+    "section": "Degree Requirements / common requirements / scoped course-row comparison",
+    "summary": "Same scoped common-table rows as 2026–2027. Screening did not validate every historical pathway or placement.",
+    "major_id": "esc",
+    "catalog_edition": "2025-2026",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "env-e-program",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/environmental-engineering-bs/",
+    "section": "Overview / Plan Code / Begin and End Campus",
+    "summary": "Completion: University Park. Published plan code(s): ENV_E_BS.",
+    "major_id": "env-e",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "env-e-entry",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/environmental-engineering-bs/#howtogetintext",
+    "section": "Entrance to Major",
+    "summary": "Course-specific entrance requirements inspected, including campus-specific sections where supplied. Active ETM identifiers: CHEM 110, MATH 140, MATH 141, PHYS 211.",
+    "major_id": "env-e",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "env-e-degree",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/environmental-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / Requirements for the Major",
+    "summary": "Reviewed all 1 requirement table(s) and associated notes. Verified University Park course identities: CHEM 110, CHEM 111, CHEM 112, CHEM 113, MATH 140, MATH 141, PHYS 211.",
+    "major_id": "env-e",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "env-e-degree-pdf",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/environmental-engineering-bs/environmental-engineering-bs_programrequirementstext.pdf",
+    "section": "Degree Requirements, print version",
+    "summary": "Second representation used to cross-check the listed course identifiers and decision groups.",
+    "major_id": "env-e",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ie-program",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/industrial-engineering-bs/",
+    "section": "Overview / Plan Code / Begin and End Campus",
+    "summary": "Completion: University Park. Published plan code(s): IE_BS.",
+    "major_id": "ie",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ie-entry",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/industrial-engineering-bs/#howtogetintext",
+    "section": "Entrance to Major",
+    "summary": "Course-specific entrance requirements inspected, including campus-specific sections where supplied. Active ETM identifiers: CHEM 110, MATH 140, MATH 141, PHYS 211.",
+    "major_id": "ie",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ie-degree",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/industrial-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / Requirements for the Major",
+    "summary": "Reviewed all 3 requirement table(s) and associated notes. Verified University Park course identities: CHEM 110, CHEM 111, MATH 140, MATH 141, MATH 220, MATH 231, MATH 250, PHYS 211, PHYS 212.",
+    "major_id": "ie",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ie-degree-pdf",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/industrial-engineering-bs/industrial-engineering-bs_programrequirementstext.pdf",
+    "section": "Degree Requirements, print version",
+    "summary": "Second representation used to cross-check the listed course identifiers and decision groups.",
+    "major_id": "ie",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ie-plan-1",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/industrial-engineering-bs/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / General Option: Industrial Engineering, B.S. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, CHEM 111 Y1 spring, MATH 140 Y1 fall, MATH 141 Y1 spring, MATH 220 Y2 fall, MATH 231 Y2 fall, MATH 250 Y2 spring, PHYS 211 Y1 spring, PHYS 212 Y2 fall.",
+    "major_id": "ie",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ie-plan-2",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/industrial-engineering-bs/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Service Systems Engineering Option: Industrial Engineering, B.S. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, CHEM 111 Y1 spring, MATH 140 Y1 fall, MATH 141 Y1 spring, MATH 220 Y2 fall, MATH 231 Y2 fall, MATH 250 Y2 spring, PHYS 211 Y1 spring, PHYS 212 Y2 fall.",
+    "major_id": "ie",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "ie-history-2025-2026",
+    "url": "https://bulletins.psu.edu/archive/2025-2026/undergraduate/colleges/engineering/industrial-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / common requirements / scoped course-row comparison",
+    "summary": "Same scoped common-table rows as 2026–2027. Screening did not validate every historical pathway or placement.",
+    "major_id": "ie",
+    "catalog_edition": "2025-2026",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "me-program",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/mechanical-engineering-bs/",
+    "section": "Overview / Plan Code / Begin and End Campus",
+    "summary": "Completion: Scranton, University Park. Published plan code(s): MEENG_BS, ME_BS.",
+    "major_id": "me",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "me-entry",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/mechanical-engineering-bs/#howtogetintext",
+    "section": "Entrance to Major",
+    "summary": "Course-specific entrance requirements inspected, including campus-specific sections where supplied. Active ETM identifiers: CHEM 110, MATH 140, MATH 141, PHYS 211.",
+    "major_id": "me",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "me-degree",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/mechanical-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / Requirements for the Major",
+    "summary": "Reviewed all 1 requirement table(s) and associated notes. Verified University Park course identities: CHEM 110, MATH 140, MATH 141, MATH 220, MATH 231, MATH 251, PHYS 211, PHYS 212.",
+    "major_id": "me",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "me-degree-pdf",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/mechanical-engineering-bs/mechanical-engineering-bs_programrequirementstext.pdf",
+    "section": "Degree Requirements, print version",
+    "summary": "Second representation used to cross-check the listed course identifiers and decision groups.",
+    "major_id": "me",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "me-plan-1",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/mechanical-engineering-bs/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Mechanical Engineering, B.S. at University Park Campus (Last Names Starting with A-K)",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, MATH 140 Y1 fall, MATH 141 Y1 spring, MATH 220 Y1 spring, MATH 231 Y2 spring, MATH 251 Y2 fall, PHYS 211 Y1 spring, PHYS 212 Y2 fall.",
+    "major_id": "me",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "me-plan-2",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/mechanical-engineering-bs/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Mechanical Engineering, B.S. at University Park Campus (Last Names Starting with L-Z)",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, MATH 140 Y1 fall, MATH 141 Y1 spring, MATH 220 Y1 spring, MATH 231 Y2 spring, MATH 251 Y2 fall, PHYS 211 Y1 spring, PHYS 212 Y2 fall.",
+    "major_id": "me",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "me-history-2025-2026",
+    "url": "https://bulletins.psu.edu/archive/2025-2026/undergraduate/colleges/engineering/mechanical-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / common requirements / scoped course-row comparison",
+    "summary": "Same scoped common-table rows as 2026–2027. Screening did not validate every historical pathway or placement.",
+    "major_id": "me",
+    "catalog_edition": "2025-2026",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "nuce-program",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/nuclear-engineering-bs/",
+    "section": "Overview / Plan Code / Begin and End Campus",
+    "summary": "Completion: University Park. Published plan code(s): NUCE_BS.",
+    "major_id": "nuce",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "nuce-entry",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/nuclear-engineering-bs/#howtogetintext",
+    "section": "Entrance to Major",
+    "summary": "Course-specific entrance requirements inspected, including campus-specific sections where supplied. Active ETM identifiers: CHEM 110, PHYS 211.",
+    "major_id": "nuce",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "nuce-degree",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/nuclear-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / Requirements for the Major",
+    "summary": "Reviewed all 1 requirement table(s) and associated notes. Verified University Park course identities: CHEM 110, CHEM 111, MATH 230, MATH 251, PHYS 211, PHYS 212, PHYS 214.",
+    "major_id": "nuce",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "nuce-degree-pdf",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/nuclear-engineering-bs/nuclear-engineering-bs_programrequirementstext.pdf",
+    "section": "Degree Requirements, print version",
+    "summary": "Second representation used to cross-check the listed course identifiers and decision groups.",
+    "major_id": "nuce",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "nuce-plan-1",
+    "url": "https://bulletins.psu.edu/undergraduate/colleges/engineering/nuclear-engineering-bs/#suggestedacademicplantext",
+    "section": "Suggested Academic Plan / Nuclear Engineering, B.S. at University Park Campus",
+    "summary": "Campus: University Park. Year and term read together from the plan grid. CHEM 110 Y1 fall, CHEM 111 Y1 fall, MATH 230 Y2 spring, MATH 251 Y2 fall, PHYS 211 Y1 spring, PHYS 212 Y2 fall, PHYS 214 Y2 spring.",
+    "major_id": "nuce",
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "nuce-history-2025-2026",
+    "url": "https://bulletins.psu.edu/archive/2025-2026/undergraduate/colleges/engineering/nuclear-engineering-bs/#programrequirementstext",
+    "section": "Degree Requirements / common requirements / scoped course-row comparison",
+    "summary": "Same scoped common-table rows as 2026–2027. Screening did not validate every historical pathway or placement.",
+    "major_id": "nuce",
+    "catalog_edition": "2025-2026",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-biol-114",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/biol/#cb-BIOL114",
+    "section": "Course descriptions / BIOL 114",
+    "summary": "Lists BIOL 114 with title Biology: Basic Concepts and Biodiversity - Lecture.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-biol-141",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/biol/#cb-BIOL141",
+    "section": "Course descriptions / BIOL 141",
+    "summary": "Lists BIOL 141 with title Introduction to Human Physiology.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-biol-142",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/biol/#cb-BIOL142",
+    "section": "Course descriptions / BIOL 142",
+    "summary": "Lists BIOL 142 with title Physiology Laboratory.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-biol-161",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/biol/#cb-BIOL161",
+    "section": "Course descriptions / BIOL 161",
+    "summary": "Lists BIOL 161 with title Human Anatomy and Physiology I - Lecture.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-biol-162",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/biol/#cb-BIOL162",
+    "section": "Course descriptions / BIOL 162",
+    "summary": "Lists BIOL 162 with title Human Anatomy and Physiology I - Laboratory.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-biol-164",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/biol/#cb-BIOL164",
+    "section": "Course descriptions / BIOL 164",
+    "summary": "Lists BIOL 164 with title Human Anatomy and Physiology II - Laboratory.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-biol-224",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/biol/#cb-BIOL224",
+    "section": "Course descriptions / BIOL 224",
+    "summary": "Lists BIOL 224 with title Biology: Populations and Communities - Lecture.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-biol-230w",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/biol/#cb-BIOL230W",
+    "section": "Course descriptions / BIOL 230W",
+    "summary": "Lists BIOL 230W with title Biology: Molecules and Cells.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-biol-240",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/biol/",
+    "section": "Course descriptions / BIOL 240",
+    "summary": "No separately titled entry found for this identifier.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-biol-240w",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/biol/#cb-BIOL240W",
+    "section": "Course descriptions / BIOL 240W",
+    "summary": "Lists BIOL 240W with title Biology: Function and Development of Organisms.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-chem-106",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/chem/#cb-CHEM106",
+    "section": "Course descriptions / CHEM 106",
+    "summary": "Lists CHEM 106 with title Introductory and General Chemistry.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-chem-110",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/chem/#cb-CHEM110",
+    "section": "Course descriptions / CHEM 110",
+    "summary": "Lists CHEM 110 with title Chemical Principles I.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-chem-110b",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/chem/",
+    "section": "Course descriptions / CHEM 110B",
+    "summary": "No separately titled entry found for this identifier.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-chem-111",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/chem/#cb-CHEM111",
+    "section": "Course descriptions / CHEM 111",
+    "summary": "Lists CHEM 111 with title Experimental Chemistry I.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-chem-112",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/chem/#cb-CHEM112",
+    "section": "Course descriptions / CHEM 112",
+    "summary": "Lists CHEM 112 with title Chemical Principles II.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-chem-113",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/chem/#cb-CHEM113",
+    "section": "Course descriptions / CHEM 113",
+    "summary": "Lists CHEM 113 with title Experimental Chemistry II.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-chem-130",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/chem/#cb-CHEM130",
+    "section": "Course descriptions / CHEM 130",
+    "summary": "Lists CHEM 130 with title Introduction to General, Organic, and Biochemistry.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-chem-202",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/chem/#cb-CHEM202",
+    "section": "Course descriptions / CHEM 202",
+    "summary": "Lists CHEM 202 with title Fundamentals of Organic Chemistry I.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-chem-210",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/chem/#cb-CHEM210",
+    "section": "Course descriptions / CHEM 210",
+    "summary": "Lists CHEM 210 with title Organic Chemistry I.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-chem-212",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/chem/#cb-CHEM212",
+    "section": "Course descriptions / CHEM 212",
+    "summary": "Lists CHEM 212 with title Organic Chemistry II.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-chem-213",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/chem/#cb-CHEM213",
+    "section": "Course descriptions / CHEM 213",
+    "summary": "Lists CHEM 213 with title Laboratory in Organic Chemistry.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-chem-227",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/chem/#cb-CHEM227",
+    "section": "Course descriptions / CHEM 227",
+    "summary": "Lists CHEM 227 with title Analytical Chemistry.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-chem-404",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/chem/#cb-CHEM404",
+    "section": "Course descriptions / CHEM 404",
+    "summary": "Lists CHEM 404 with title Environmental Chemistry: Water and Soil.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-chem-430",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/chem/#cb-CHEM430",
+    "section": "Course descriptions / CHEM 430",
+    "summary": "Lists CHEM 430 with title Structural Analysis of Organic Compounds.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-chem-452",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/chem/#cb-CHEM452",
+    "section": "Course descriptions / CHEM 452",
+    "summary": "Lists CHEM 452 with title Physical Chemistry - Quantum Chemistry.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-110",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH110",
+    "section": "Course descriptions / MATH 110",
+    "summary": "Lists MATH 110 with title Techniques of Calculus I.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-140",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH140",
+    "section": "Course descriptions / MATH 140",
+    "summary": "Lists MATH 140 with title Calculus With Analytic Geometry I.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-140b",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH140B",
+    "section": "Course descriptions / MATH 140B",
+    "summary": "Lists MATH 140B with title Calculus and Biology I.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-140e",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH140E",
+    "section": "Course descriptions / MATH 140E",
+    "summary": "Lists MATH 140E with title Calculus with Engineering Applications I.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-140h",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH140H",
+    "section": "Course descriptions / MATH 140H",
+    "summary": "Lists MATH 140H with title Honors Calculus with Analytic Geometry I.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-141",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH141",
+    "section": "Course descriptions / MATH 141",
+    "summary": "Lists MATH 141 with title Calculus with Analytic Geometry II.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-141b",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH141B",
+    "section": "Course descriptions / MATH 141B",
+    "summary": "Lists MATH 141B with title Calculus and Biology II.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-141e",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH141E",
+    "section": "Course descriptions / MATH 141E",
+    "summary": "Lists MATH 141E with title Calculus with Engineering Applications II.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-141h",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH141H",
+    "section": "Course descriptions / MATH 141H",
+    "summary": "Lists MATH 141H with title Honors Calculus with Analytic Geometry II.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-21",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH21",
+    "section": "Course descriptions / MATH 21",
+    "summary": "Lists MATH 21 with title College Algebra with Analytic Geometry with Applications I.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-22",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH22",
+    "section": "Course descriptions / MATH 22",
+    "summary": "Lists MATH 22 with title College Algebra With Analytic Geometry and Applications II.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-220",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH220",
+    "section": "Course descriptions / MATH 220",
+    "summary": "Lists MATH 220 with title Matrices.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-220h",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH220H",
+    "section": "Course descriptions / MATH 220H",
+    "summary": "Lists MATH 220H with title Honors Matrices.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-225",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH225",
+    "section": "Course descriptions / MATH 225",
+    "summary": "Lists MATH 225 with title Mathematical Foundations for Machine Learning.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-230",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH230",
+    "section": "Course descriptions / MATH 230",
+    "summary": "Lists MATH 230 with title Calculus and Vector Analysis.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-230h",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH230H",
+    "section": "Course descriptions / MATH 230H",
+    "summary": "Lists MATH 230H with title Honors Calculus and Vector Analysis.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-231",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH231",
+    "section": "Course descriptions / MATH 231",
+    "summary": "Lists MATH 231 with title Calculus of Several Variables.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-232",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH232",
+    "section": "Course descriptions / MATH 232",
+    "summary": "Lists MATH 232 with title Integral Vector Calculus.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-250",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH250",
+    "section": "Course descriptions / MATH 250",
+    "summary": "Lists MATH 250 with title Ordinary Differential Equations.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-251",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH251",
+    "section": "Course descriptions / MATH 251",
+    "summary": "Lists MATH 251 with title Ordinary and Partial Differential Equations.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-251h",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH251H",
+    "section": "Course descriptions / MATH 251H",
+    "summary": "Lists MATH 251H with title Honors Ordinary and Partial Differential Equations.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-252",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH252",
+    "section": "Course descriptions / MATH 252",
+    "summary": "Lists MATH 252 with title Partial Differential Equations.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-26",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH26",
+    "section": "Course descriptions / MATH 26",
+    "summary": "Lists MATH 26 with title Plane Trigonometry and Applications of Trigonometry.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-311w",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH311W",
+    "section": "Course descriptions / MATH 311W",
+    "summary": "Lists MATH 311W with title Concepts of Discrete Mathematics.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-318",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH318",
+    "section": "Course descriptions / MATH 318",
+    "summary": "Lists MATH 318 with title Elementary Probability.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-319",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH319",
+    "section": "Course descriptions / MATH 319",
+    "summary": "Lists MATH 319 with title Elementary Mathematical Statistics.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-41",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH41",
+    "section": "Course descriptions / MATH 41",
+    "summary": "Lists MATH 41 with title Trigonometry and Analytic Geometry.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-418",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH418",
+    "section": "Course descriptions / MATH 418",
+    "summary": "Lists MATH 418 with title Introduction to Probability and Stochastic Processes for Engineering.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-448",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH448",
+    "section": "Course descriptions / MATH 448",
+    "summary": "Lists MATH 448 with title Mathematics of Finance.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-452",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH452",
+    "section": "Course descriptions / MATH 452",
+    "summary": "Lists MATH 452 with title Deep Learning Algorithms and Analysis.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-484",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH484",
+    "section": "Course descriptions / MATH 484",
+    "summary": "Lists MATH 484 with title Linear Programs and Related Problems.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-math-486",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/math/#cb-MATH486",
+    "section": "Course descriptions / MATH 486",
+    "summary": "Lists MATH 486 with title Mathematical Theory of Games.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-phys-211",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/phys/#cb-PHYS211",
+    "section": "Course descriptions / PHYS 211",
+    "summary": "Lists PHYS 211 with title General Physics: Mechanics.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-phys-211l",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/phys/",
+    "section": "Course descriptions / PHYS 211L",
+    "summary": "No separately titled entry found for this identifier.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-phys-211r",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/phys/",
+    "section": "Course descriptions / PHYS 211R",
+    "summary": "No separately titled entry found for this identifier.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-phys-212",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/phys/#cb-PHYS212",
+    "section": "Course descriptions / PHYS 212",
+    "summary": "Lists PHYS 212 with title General Physics: Electricity and Magnetism.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-phys-212l",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/phys/",
+    "section": "Course descriptions / PHYS 212L",
+    "summary": "No separately titled entry found for this identifier.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-phys-212r",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/phys/",
+    "section": "Course descriptions / PHYS 212R",
+    "summary": "No separately titled entry found for this identifier.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-phys-213",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/phys/#cb-PHYS213",
+    "section": "Course descriptions / PHYS 213",
+    "summary": "Lists PHYS 213 with title General Physics: Fluids and Thermal Physics.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-phys-214",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/phys/#cb-PHYS214",
+    "section": "Course descriptions / PHYS 214",
+    "summary": "Lists PHYS 214 with title General Physics: Wave Motion and Quantum Physics.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-phys-250",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/phys/#cb-PHYS250",
+    "section": "Course descriptions / PHYS 250",
+    "summary": "Lists PHYS 250 with title Introductory Physics I.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  },
+  {
+    "id": "course-phys-251",
+    "url": "https://bulletins.psu.edu/university-course-descriptions/undergraduate/phys/#cb-PHYS251",
+    "section": "Course descriptions / PHYS 251",
+    "summary": "Lists PHYS 251 with title Introductory Physics II.",
+    "major_id": null,
+    "catalog_edition": "2026-2027",
+    "verified_on": "2026-12-01"
+  }
+]

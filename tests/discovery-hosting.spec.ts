@@ -22,6 +22,15 @@ const palette = [
   ["competition", "rgb(229, 154, 165)", "rgb(172, 78, 99)"],
   ["social-recreational", "rgb(169, 207, 138)", "rgb(100, 140, 58)"],
 ];
+const dayCategories: Record<string, string[]> = {
+  "2026-11-16": ["career-networking", "technical-workshop"],
+  "2026-11-17": [
+    "professional-development",
+    "social-recreational",
+    "competition",
+  ],
+  "2026-11-18": ["general-body-meeting", "competition", "social-recreational"],
+};
 function contrast(a: string, b: string) {
   const luminance = (s: string) =>
     s
@@ -63,18 +72,16 @@ for (const view of [
     ).toBeVisible();
     const observed = new Set<string>();
     for (const date of view === "timeGridDay"
-      ? ["2026-11-16", "2026-11-17", "2026-11-18"]
+      ? Object.keys(dayCategories)
       : ["2026-11-16"]) {
       await page.getByLabel("Go to date", { exact: true }).fill(date);
       for (const [id, bg, border] of palette) {
+        if (view === "timeGridDay" && !dayCategories[date].includes(id))
+          continue;
         const node = page
           .locator(`.student-category-calendar .fc-event.category-${id}`)
           .first();
-        if (view === "dayGridMonth") {
-          await expect(node).toBeVisible();
-        } else if (!(await node.count())) {
-          continue;
-        }
+        await expect(node).toBeVisible();
         const trigger =
           view === "listMonth" ? node.locator(".list-event-trigger") : node;
         const colors = await trigger.evaluate((el) => {

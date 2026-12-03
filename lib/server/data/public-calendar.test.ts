@@ -7,16 +7,28 @@ import {
   readPlanningContext,
 } from "./queries";
 import { possibleDates, reportedDates } from "../../exams/staging";
+import {
+  calendarInterval,
+  potentialCalendarOverlaps,
+} from "../../domain/calendar-duration";
 
 const window = { start: "2026-08-01", end: "2027-10-01" };
 
 it("publishes one occurrence per reviewed exam and no private source metadata", async () => {
-  const { publicExams, events, externalEvents } = await readCalendar({
-    window,
-  });
+  const { curriculum, publicExams, events, externalEvents } =
+    await readCalendar({
+      window,
+    });
   const claims = publicExams!.exams.flatMap((item) => item.claims);
   expect(new Set(publicExams!.exams.map((item) => item.id)).size).toBe(84);
   expect(new Set(claims.map((claim) => claim.courseId)).size).toBe(32);
+  expect(curriculum).toHaveLength(32);
+  expect(
+    curriculum?.filter((course) => course.requirements.length),
+  ).toHaveLength(14);
+  expect(
+    curriculum?.find((course) => course.courseId === "CHEM 110B"),
+  ).toMatchObject({ title: null, requirements: [] });
   expect(claims.flatMap((claim) => reportedDates(claim.timing))).toHaveLength(
     98,
   );
@@ -52,6 +64,10 @@ it("publishes one occurrence per reviewed exam and no private source metadata", 
     events.length + externalEvents.length,
   );
   const refs = await loadReferenceData();
+  expect(refs.majors).toHaveLength(16);
+  expect(refs.majors.map((major) => major.id)).toEqual(
+    expect.arrayContaining(["bme", "ce", "che", "me"]),
+  );
   expect(
     refs.organizations.every((org) => !org.id.startsWith("example-")),
   ).toBe(true);
@@ -79,6 +95,7 @@ it("keeps eligible preparation and non-exam calculations independent from provis
   });
   expect(proposal.exams).toEqual([]);
   expect(proposal.publicExams).toBeUndefined();
+  expect(proposal.curriculum).toBeUndefined();
 });
 
 it("honors search, host and major filters while keeping unknown end times", async () => {
@@ -106,6 +123,7 @@ it("honors search, host and major filters while keeping unknown end times", asyn
   ]);
   expect(arena.externalEvents[0]).not.toHaveProperty("end");
   expect(arena.publicExams!.exams).toEqual([]);
+  expect(arena.curriculum).toEqual([]);
 });
 
 it("keeps schedule-order exam numbers stable across range, search, and planner reads", async () => {
@@ -176,4 +194,39 @@ it("publishes the Indiana tipoff at 6 PM Eastern with an unknown door time and e
   expect(game?.doorsOpen).toBeUndefined();
   expect(game?.reportedEnd).toBeUndefined();
   expect(game).not.toHaveProperty("end");
+  expect(game && calendarInterval(game)).toMatchObject({
+    method: "historical-average",
+    start: "2027-02-02T23:00:00.000Z",
+    end: "2027-02-03T01:10:00.000Z",
+    minutes: 130,
+  });
+});
+
+it("keeps a matched exam and an estimated proposal overlap independent on the same evening", async () => {
+  const date = "2026-12-02";
+  const calendar = await readCalendar({
+    window: { start: date, end: "2026-12-03" },
+    planning: true,
+  });
+  expect(
+    calendar.publicExams?.exams.filter(
+      (exam) => exam.title === "CHEM 212 Exam 3",
+    ),
+  ).toHaveLength(1);
+  expect(
+    calendar.curriculum
+      ?.find((course) => course.courseId === "CHEM 212")
+      ?.requirements.map((requirement) => requirement.majorId),
+  ).toEqual(["che"]);
+  const range = {
+    start: "2026-12-02T19:00:00-05:00",
+    end: "2026-12-02T19:30:00-05:00",
+  };
+  const proposal = await readPlanningContext({ kind: "proposal", range });
+  expect(potentialCalendarOverlaps(proposal.externalEvents, range)).toEqual(
+    expect.arrayContaining([
+      expect.objectContaining({ id: "bjc-james-madison" }),
+    ]),
+  );
+  expect(proposal.exams).toEqual([]);
 });

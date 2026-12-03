@@ -20,7 +20,8 @@ export function CalendarItemContent({
   const hourly = info.view.type.startsWith("timeGrid") && !info.event.allDay;
   const headerCard = info.view.type.startsWith("timeGrid") && info.event.allDay;
   const compact =
-    (grid || hourly || headerCard) && (p.kind !== "exam-review" || p.certainty);
+    (grid || hourly || headerCard) &&
+    (p.kind !== "exam-review" || p.compactExam);
   const external = p.kind === "external" ? p.externalEvent : null;
   const times = p.segmentTime
     ? [p.segmentTime, p.segmentNote]
@@ -35,6 +36,11 @@ export function CalendarItemContent({
           className={`time-part ${i === 0 ? "clock-range" : "time-note"}`}
           key={i}
         >
+          {i === 0 && p.estimatedEnd && (
+            <abbr title="Estimated end time" aria-label="Estimated end time">
+              ≈
+            </abbr>
+          )}
           {part}
         </span>
       ))}
@@ -79,10 +85,12 @@ export function CalendarItemContent({
       )}
       {!mobile ? title : null}
       {identity && <span className="compact-identity">{identity}</span>}
-      <span className="event-category">
-        {p.category}
-        {p.synthetic && " · Example Event"}
-      </span>
+      {(p.category || p.synthetic) && (
+        <span className="event-category">
+          {p.category}
+          {p.synthetic && " · Example Event"}
+        </span>
+      )}
       {hosts}
       {p.reviewDates && <span className="event-location">{p.reviewDates}</span>}
       {p.location && <span className="event-location">{p.location}</span>}
@@ -106,7 +114,7 @@ export function CalendarItemContent({
           </span>
         )}
         {title}
-        {p.certainty && <span className="card-detail">{p.certainty}</span>}
+        {p.cardWarning && <span className="card-detail">{p.cardWarning}</span>}
         {identity ? (
           <span className="card-detail compact-identity">{identity}</span>
         ) : !p.kind && (p.hosts || p.hostingIdentity) ? (
@@ -120,7 +128,9 @@ export function CalendarItemContent({
       type="button"
       className={`list-event-trigger ${mobile ? "mobile-list-event" : ""}`}
       data-calendar-event-id={info.event.id}
-      data-canonical-event-id={p.canonicalEventId ?? info.event.id}
+      data-canonical-event-id={
+        p.canonicalExamId ?? p.canonicalEventId ?? info.event.id
+      }
       aria-label={itemLabel(info.event)}
       onClick={(e) => {
         e.stopPropagation();

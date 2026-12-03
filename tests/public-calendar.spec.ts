@@ -1,4 +1,5 @@
 import { test, expect } from "@playwright/test";
+import { openPlannerChoices } from "./helpers/planner-controls";
 
 test("public routes ignore the fixture flag and return curated calendar data", async ({
   request,
@@ -53,6 +54,9 @@ test("public planner shows provisional exams and restores weekly focus across co
   await page.goto("/planner?date=2026-11-18");
   await page.getByRole("button", { name: "List", exact: true }).click();
   await expect(
+    page.getByRole("button", { name: /^PSU Men’s Basketball vs IU Indy/ }),
+  ).toContainText("≈");
+  await expect(
     page.getByRole("button", {
       name: /BIOL 224 Exam 3.*Possible additional date/,
     }),
@@ -73,6 +77,31 @@ test("public planner shows provisional exams and restores weekly focus across co
   await expect(page.getByRole("dialog")).toBeVisible();
 });
 
+test("Indiana shows the corrected tipoff and labels the derived end", async ({
+  page,
+}) => {
+  await page.goto("/?date=2027-02-02&view=listMonth&q=Indiana");
+  const game = page.getByRole("button", {
+    name: /^PSU Men’s Basketball vs Indiana/,
+  });
+  await expect(game).toHaveCount(1);
+  await expect(game).toContainText("6–8:10 PM");
+  await game.click();
+  const dialog = page.getByRole("dialog");
+  await expect(dialog).toContainText("Estimated end");
+  await expect(dialog).toContainText("8:10 PM");
+  await expect(dialog).toContainText(
+    "The organizer has not specified an official end time.",
+  );
+  await expect(dialog.getByText("Doors open", { exact: true })).toHaveCount(0);
+  await expect(
+    dialog.getByRole("link", { name: /Source \(new tab\)/ }),
+  ).toHaveAttribute(
+    "href",
+    "https://gopsusports.com/sports/mens-basketball/schedule",
+  );
+});
+
 test("career and arena occurrences display accurate times and provenance", async ({
   page,
 }) => {
@@ -87,7 +116,12 @@ test("career and arena occurrences display accurate times and provenance", async
   ).toBeVisible();
   await page.getByRole("button", { name: /Breaking Benjamin/ }).click();
   const dialog = page.getByRole("dialog");
-  await expect(dialog).toContainText("End time unlisted");
+  await expect(dialog).toContainText(
+    "The organizer has not specified an official end time.",
+  );
+  await expect(dialog).toContainText("Estimated end");
+  await expect(dialog).toContainText("Default one-hour calendar block");
+  await expect(dialog).toContainText("7:30 PM");
   await expect(dialog).toContainText("Doors open");
   await expect(dialog.getByRole("link", { name: /Source/ })).toHaveAttribute(
     "href",
@@ -120,4 +154,139 @@ test("public titles identify the sport and the exam number", async ({
       exact: true,
     }),
   ).toBeVisible();
+});
+
+test("curriculum evidence accompanies a public exam without changing its schedule", async ({
+  page,
+}) => {
+  await page.goto("/?date=2026-12-02&view=listMonth&majors=che&q=CHEM%20212");
+  await page.getByRole("button", { name: /^CHEM 212 Exam 3/ }).click();
+  const dialog = page.getByRole("dialog");
+  await expect(
+    dialog.getByRole("link", { name: "Organic Chemistry II", exact: true }),
+  ).toHaveAttribute("href", /bulletins\.psu\.edu/);
+  await expect(dialog).toContainText(
+    "Core requirement for the selected audience",
+  );
+  await expect(dialog).toContainText("2026-2027 Bulletin");
+  await expect(dialog).toContainText(
+    "Source-reported, not independently verified",
+  );
+  await expect(dialog).toContainText("6:15–7:30 PM");
+
+  await page.setViewportSize({ width: 375, height: 844 });
+  await page.goto("/?date=2026-11-10&view=listMonth&q=CHEM%20110B");
+  await page.getByRole("button", { name: /^CHEM 110B Exam 3/ }).click();
+  await expect(dialog).toContainText(
+    "Core curriculum relevance has not been established for the indexed engineering programs.",
+  );
+  await expect(dialog).toContainText(
+    "excluded from numerical exam preparation",
+  );
+  await expect(
+    dialog.getByRole("link", { name: /Chemical Engineering/ }),
+  ).toHaveCount(0);
+});
+
+test("planner uses the selected year even when the exam occurs outside the suggested semester", async ({
+  page,
+}) => {
+  await page.goto("/planner?date=2026-11-05");
+  await openPlannerChoices(page);
+  await page
+    .getByLabel("Architectural Engineering (AE)", { exact: true })
+    .check();
+  await page
+    .getByRole("button", { name: "Underclassmen", exact: true })
+    .click();
+  await page.getByLabel("First year", { exact: true }).uncheck();
+  await page.getByRole("button", { name: "List", exact: true }).click();
+  const exam = page.getByRole("button", { name: /^MATH 220 Exam 2/ });
+  await exam.click();
+  const dialog = page.getByRole("dialog");
+  const ae = dialog
+    .getByRole("listitem")
+    .filter({ hasText: "Architectural Engineering" });
+  await expect(ae).toContainText("Year 2, spring");
+  await expect(ae).toContainText("Year 3, fall");
+  await expect(ae).toContainText("Selected major and typical year");
+  await page.keyboard.press("Escape");
+  await page.getByLabel("Second year", { exact: true }).uncheck();
+  await page.getByLabel("Fourth year", { exact: true }).check();
+  await exam.click();
+  await expect(ae).toContainText("Selected major, different typical year");
+  await expect(dialog).toContainText(
+    "Core requirement for the selected audience",
+  );
+});
+
+test("public cards stay compact and disclose estimates and academic context in details", async ({
+  page,
+}) => {
+  for (const view of ["timeGridWeek", "timeGridDay"]) {
+    await page.goto("/?date=2026-12-10&view=" + view);
+    const army = page
+      .locator(".fc-timegrid-event")
+      .filter({ hasText: "PSU Women’s Basketball vs Army" });
+    await expect(army).toHaveCount(1);
+    await expect(army.locator(".hourly-card")).toContainText("6–8 PM");
+    await expect(army).toContainText("≈");
+    await expect(army).not.toContainText(/end time unlisted|verified/i);
+  }
+  await page.goto("/?date=2026-12-02&view=timeGridDay&majors=che&q=CHEM%20212");
+  const exam = page
+    .locator(".hourly-card")
+    .filter({ hasText: "CHEM 212 Exam 3" });
+  await expect(exam).toContainText("6:15–7:30 PM");
+  await expect(exam).not.toContainText(
+    /source|verification|schedule order|approved/i,
+  );
+  await page.getByRole("button", { name: /^CHEM 212 Exam 3/ }).press("Enter");
+  const dialog = page.getByRole("dialog");
+  await expect(dialog).toContainText("Organic Chemistry II");
+  await expect(dialog).toContainText(
+    "Core requirement for the selected audience",
+  );
+  await expect(dialog).toContainText("Source-wide default");
+  await expect(dialog).toContainText("approved for public");
+  await expect(dialog).toContainText(
+    "Source-reported, not independently verified",
+  );
+  await page.setViewportSize({ width: 375, height: 844 });
+  await page.keyboard.press("Escape");
+  await page.goto("/?date=2026-12-02&view=listMonth");
+  const provisional = page
+    .getByRole("button", { name: /BIOL 114 Exam 4.*Requested, not approved/ })
+    .first();
+  await expect(provisional).toContainText("Time unknown");
+  await expect(provisional).toContainText("Requested, not approved");
+  await expect(provisional).not.toContainText(/approved for public/);
+});
+
+test("planner shows the Army estimate in 2 Weeks and flags an estimated overlap separately", async ({
+  page,
+}) => {
+  await page.goto("/planner?date=2026-12-10");
+  await page.getByRole("button", { name: "2 Weeks", exact: true }).click();
+  const army = page.getByRole("button", {
+    name: /^PSU Women’s Basketball vs Army/,
+  });
+  await expect(army).toHaveCount(1);
+  await expect(army).toContainText("6–8 PM");
+  await expect(army).toContainText("≈");
+
+  await page.getByLabel("Proposed event title").fill("Evening planning check");
+  await page.getByLabel("Start date", { exact: true }).fill("2026-12-10");
+  await page.getByLabel("End date", { exact: true }).fill("2026-12-10");
+  await page.getByLabel("Start time", { exact: true }).fill("19:00");
+  await page.getByLabel("End time", { exact: true }).fill("19:30");
+  await page
+    .getByRole("button", { name: "Analyze proposal", exact: true })
+    .click();
+  const panel = page.locator(".conflict-panel");
+  await expect(panel).toContainText(
+    "Potential overlaps with estimated end times",
+  );
+  await expect(panel).toContainText("PSU Women’s Basketball vs Army");
+  await expect(panel).toContainText("0 interval overlaps");
 });

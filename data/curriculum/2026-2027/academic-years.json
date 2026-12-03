@@ -1,0 +1,1888 @@
+[
+  {
+    "id": "2026-27:aersp:university-park:chem-110:y1",
+    "required_course_id": "2026-27:aersp:university-park:chem-110",
+    "course_id": "CHEM 110",
+    "major_id": "aersp",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:aersp:university-park:chem-110:aersp-plan-1:1-fall"
+    ],
+    "source_ids": [
+      "aersp-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:aersp:university-park:math-220:y2",
+    "required_course_id": "2026-27:aersp:university-park:math-220",
+    "course_id": "MATH 220",
+    "major_id": "aersp",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:aersp:university-park:math-220:aersp-plan-1:2-fall"
+    ],
+    "source_ids": [
+      "aersp-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:aersp:university-park:math-230:y2",
+    "required_course_id": "2026-27:aersp:university-park:math-230",
+    "course_id": "MATH 230",
+    "major_id": "aersp",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:aersp:university-park:math-230:aersp-plan-1:2-spring"
+    ],
+    "source_ids": [
+      "aersp-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:aersp:university-park:phys-211:y1",
+    "required_course_id": "2026-27:aersp:university-park:phys-211",
+    "course_id": "PHYS 211",
+    "major_id": "aersp",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:aersp:university-park:phys-211:aersp-plan-1:1-fall"
+    ],
+    "source_ids": [
+      "aersp-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:aersp:university-park:phys-212:y1",
+    "required_course_id": "2026-27:aersp:university-park:phys-212",
+    "course_id": "PHYS 212",
+    "major_id": "aersp",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:aersp:university-park:phys-212:aersp-plan-1:1-spring"
+    ],
+    "source_ids": [
+      "aersp-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:aersp:university-park:phys-214:y3",
+    "required_course_id": "2026-27:aersp:university-park:phys-214",
+    "course_id": "PHYS 214",
+    "major_id": "aersp",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 3,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:aersp:university-park:phys-214:aersp-plan-1:3-spring"
+    ],
+    "source_ids": [
+      "aersp-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:ae:university-park:chem-110:y1",
+    "required_course_id": "2026-27:ae:university-park:chem-110",
+    "course_id": "CHEM 110",
+    "major_id": "ae",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:ae:university-park:chem-110:ae-plan-1:1-fall",
+      "2026-27:ae:university-park:chem-110:ae-plan-2:1-fall",
+      "2026-27:ae:university-park:chem-110:ae-plan-3:1-fall",
+      "2026-27:ae:university-park:chem-110:ae-plan-4:1-fall",
+      "2026-27:ae:university-park:chem-110:ae-plan-5:1-fall",
+      "2026-27:ae:university-park:chem-110:ae-plan-6:1-fall",
+      "2026-27:ae:university-park:chem-110:ae-plan-7:1-fall",
+      "2026-27:ae:university-park:chem-110:ae-plan-8:1-fall"
+    ],
+    "source_ids": [
+      "ae-plan-1",
+      "ae-plan-2",
+      "ae-plan-3",
+      "ae-plan-4",
+      "ae-plan-5",
+      "ae-plan-6",
+      "ae-plan-7",
+      "ae-plan-8"
+    ]
+  },
+  {
+    "id": "2026-27:ae:university-park:chem-111:y1",
+    "required_course_id": "2026-27:ae:university-park:chem-111",
+    "course_id": "CHEM 111",
+    "major_id": "ae",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:ae:university-park:chem-111:ae-plan-1:1-fall",
+      "2026-27:ae:university-park:chem-111:ae-plan-2:1-fall",
+      "2026-27:ae:university-park:chem-111:ae-plan-3:1-fall",
+      "2026-27:ae:university-park:chem-111:ae-plan-4:1-fall",
+      "2026-27:ae:university-park:chem-111:ae-plan-5:1-fall",
+      "2026-27:ae:university-park:chem-111:ae-plan-6:1-fall",
+      "2026-27:ae:university-park:chem-111:ae-plan-7:1-fall",
+      "2026-27:ae:university-park:chem-111:ae-plan-8:1-fall"
+    ],
+    "source_ids": [
+      "ae-plan-1",
+      "ae-plan-2",
+      "ae-plan-3",
+      "ae-plan-4",
+      "ae-plan-5",
+      "ae-plan-6",
+      "ae-plan-7",
+      "ae-plan-8"
+    ]
+  },
+  {
+    "id": "2026-27:ae:university-park:math-220:y2",
+    "required_course_id": "2026-27:ae:university-park:math-220",
+    "course_id": "MATH 220",
+    "major_id": "ae",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:ae:university-park:math-220:ae-plan-2:2-spring",
+      "2026-27:ae:university-park:math-220:ae-plan-4:2-spring",
+      "2026-27:ae:university-park:math-220:ae-plan-6:2-spring",
+      "2026-27:ae:university-park:math-220:ae-plan-8:2-spring"
+    ],
+    "source_ids": [
+      "ae-plan-2",
+      "ae-plan-4",
+      "ae-plan-6",
+      "ae-plan-8"
+    ]
+  },
+  {
+    "id": "2026-27:ae:university-park:math-220:y3",
+    "required_course_id": "2026-27:ae:university-park:math-220",
+    "course_id": "MATH 220",
+    "major_id": "ae",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 3,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:ae:university-park:math-220:ae-plan-1:3-fall",
+      "2026-27:ae:university-park:math-220:ae-plan-3:3-fall",
+      "2026-27:ae:university-park:math-220:ae-plan-5:3-fall",
+      "2026-27:ae:university-park:math-220:ae-plan-7:3-fall"
+    ],
+    "source_ids": [
+      "ae-plan-1",
+      "ae-plan-3",
+      "ae-plan-5",
+      "ae-plan-7"
+    ]
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-211:y1",
+    "required_course_id": "2026-27:ae:university-park:phys-211",
+    "course_id": "PHYS 211",
+    "major_id": "ae",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:ae:university-park:phys-211:ae-plan-1:1-spring",
+      "2026-27:ae:university-park:phys-211:ae-plan-2:1-spring",
+      "2026-27:ae:university-park:phys-211:ae-plan-3:1-spring",
+      "2026-27:ae:university-park:phys-211:ae-plan-4:1-spring",
+      "2026-27:ae:university-park:phys-211:ae-plan-5:1-spring",
+      "2026-27:ae:university-park:phys-211:ae-plan-6:1-spring",
+      "2026-27:ae:university-park:phys-211:ae-plan-7:1-spring",
+      "2026-27:ae:university-park:phys-211:ae-plan-8:1-spring"
+    ],
+    "source_ids": [
+      "ae-plan-1",
+      "ae-plan-2",
+      "ae-plan-3",
+      "ae-plan-4",
+      "ae-plan-5",
+      "ae-plan-6",
+      "ae-plan-7",
+      "ae-plan-8"
+    ]
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-212:y2",
+    "required_course_id": "2026-27:ae:university-park:phys-212",
+    "course_id": "PHYS 212",
+    "major_id": "ae",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall",
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:ae:university-park:phys-212:ae-plan-1:2-spring",
+      "2026-27:ae:university-park:phys-212:ae-plan-2:2-fall",
+      "2026-27:ae:university-park:phys-212:ae-plan-3:2-spring",
+      "2026-27:ae:university-park:phys-212:ae-plan-4:2-fall",
+      "2026-27:ae:university-park:phys-212:ae-plan-5:2-spring",
+      "2026-27:ae:university-park:phys-212:ae-plan-6:2-fall",
+      "2026-27:ae:university-park:phys-212:ae-plan-7:2-spring",
+      "2026-27:ae:university-park:phys-212:ae-plan-8:2-fall"
+    ],
+    "source_ids": [
+      "ae-plan-1",
+      "ae-plan-2",
+      "ae-plan-3",
+      "ae-plan-4",
+      "ae-plan-5",
+      "ae-plan-6",
+      "ae-plan-7",
+      "ae-plan-8"
+    ]
+  },
+  {
+    "id": "2026-27:ae:university-park:phys-213:y2",
+    "required_course_id": "2026-27:ae:university-park:phys-213",
+    "course_id": "PHYS 213",
+    "major_id": "ae",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall",
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:ae:university-park:phys-213:ae-plan-1:2-fall",
+      "2026-27:ae:university-park:phys-213:ae-plan-2:2-spring",
+      "2026-27:ae:university-park:phys-213:ae-plan-3:2-fall",
+      "2026-27:ae:university-park:phys-213:ae-plan-4:2-spring",
+      "2026-27:ae:university-park:phys-213:ae-plan-5:2-fall",
+      "2026-27:ae:university-park:phys-213:ae-plan-6:2-spring",
+      "2026-27:ae:university-park:phys-213:ae-plan-7:2-fall",
+      "2026-27:ae:university-park:phys-213:ae-plan-8:2-spring"
+    ],
+    "source_ids": [
+      "ae-plan-1",
+      "ae-plan-2",
+      "ae-plan-3",
+      "ae-plan-4",
+      "ae-plan-5",
+      "ae-plan-6",
+      "ae-plan-7",
+      "ae-plan-8"
+    ]
+  },
+  {
+    "id": "2026-27:aie:university-park:math-140:y1",
+    "required_course_id": "2026-27:aie:university-park:math-140",
+    "course_id": "MATH 140",
+    "major_id": "aie",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:aie:university-park:math-140:aie-plan-1:1-fall"
+    ],
+    "source_ids": [
+      "aie-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:aie:university-park:math-141:y1",
+    "required_course_id": "2026-27:aie:university-park:math-141",
+    "course_id": "MATH 141",
+    "major_id": "aie",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:aie:university-park:math-141:aie-plan-1:1-spring"
+    ],
+    "source_ids": [
+      "aie-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:aie:university-park:math-225:y2",
+    "required_course_id": "2026-27:aie:university-park:math-225",
+    "course_id": "MATH 225",
+    "major_id": "aie",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:aie:university-park:math-225:aie-plan-1:2-fall"
+    ],
+    "source_ids": [
+      "aie-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:aie:university-park:phys-211:y1",
+    "required_course_id": "2026-27:aie:university-park:phys-211",
+    "course_id": "PHYS 211",
+    "major_id": "aie",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:aie:university-park:phys-211:aie-plan-1:1-spring"
+    ],
+    "source_ids": [
+      "aie-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:aie:university-park:phys-212:y2",
+    "required_course_id": "2026-27:aie:university-park:phys-212",
+    "course_id": "PHYS 212",
+    "major_id": "aie",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:aie:university-park:phys-212:aie-plan-1:2-fall"
+    ],
+    "source_ids": [
+      "aie-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:be:university-park:chem-110:y1",
+    "required_course_id": "2026-27:be:university-park:chem-110",
+    "course_id": "CHEM 110",
+    "major_id": "be",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:be:university-park:chem-110:be-plan-1:1-fall",
+      "2026-27:be:university-park:chem-110:be-plan-2:1-fall",
+      "2026-27:be:university-park:chem-110:be-plan-3:1-fall"
+    ],
+    "source_ids": [
+      "be-plan-1",
+      "be-plan-2",
+      "be-plan-3"
+    ]
+  },
+  {
+    "id": "2026-27:be:university-park:chem-111:y1",
+    "required_course_id": "2026-27:be:university-park:chem-111",
+    "course_id": "CHEM 111",
+    "major_id": "be",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:be:university-park:chem-111:be-plan-1:1-spring",
+      "2026-27:be:university-park:chem-111:be-plan-2:1-spring",
+      "2026-27:be:university-park:chem-111:be-plan-3:1-spring"
+    ],
+    "source_ids": [
+      "be-plan-1",
+      "be-plan-2",
+      "be-plan-3"
+    ]
+  },
+  {
+    "id": "2026-27:be:university-park:math-231:y2",
+    "required_course_id": "2026-27:be:university-park:math-231",
+    "course_id": "MATH 231",
+    "major_id": "be",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:be:university-park:math-231:be-plan-1:2-spring",
+      "2026-27:be:university-park:math-231:be-plan-2:2-spring",
+      "2026-27:be:university-park:math-231:be-plan-3:2-spring"
+    ],
+    "source_ids": [
+      "be-plan-1",
+      "be-plan-2",
+      "be-plan-3"
+    ]
+  },
+  {
+    "id": "2026-27:be:university-park:phys-211:y1",
+    "required_course_id": "2026-27:be:university-park:phys-211",
+    "course_id": "PHYS 211",
+    "major_id": "be",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:be:university-park:phys-211:be-plan-1:1-spring",
+      "2026-27:be:university-park:phys-211:be-plan-2:1-spring",
+      "2026-27:be:university-park:phys-211:be-plan-3:1-spring"
+    ],
+    "source_ids": [
+      "be-plan-1",
+      "be-plan-2",
+      "be-plan-3"
+    ]
+  },
+  {
+    "id": "2026-27:be:university-park:phys-212:y2",
+    "required_course_id": "2026-27:be:university-park:phys-212",
+    "course_id": "PHYS 212",
+    "major_id": "be",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:be:university-park:phys-212:be-plan-1:2-fall",
+      "2026-27:be:university-park:phys-212:be-plan-2:2-fall",
+      "2026-27:be:university-park:phys-212:be-plan-3:2-fall"
+    ],
+    "source_ids": [
+      "be-plan-1",
+      "be-plan-2",
+      "be-plan-3"
+    ]
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-110:y1",
+    "required_course_id": "2026-27:bme:university-park:chem-110",
+    "course_id": "CHEM 110",
+    "major_id": "bme",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:bme:university-park:chem-110:bme-plan-1:1-fall",
+      "2026-27:bme:university-park:chem-110:bme-plan-2:1-fall",
+      "2026-27:bme:university-park:chem-110:bme-plan-3:1-fall",
+      "2026-27:bme:university-park:chem-110:bme-plan-4:1-fall"
+    ],
+    "source_ids": [
+      "bme-plan-1",
+      "bme-plan-2",
+      "bme-plan-3",
+      "bme-plan-4"
+    ]
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-111:y1",
+    "required_course_id": "2026-27:bme:university-park:chem-111",
+    "course_id": "CHEM 111",
+    "major_id": "bme",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:bme:university-park:chem-111:bme-plan-1:1-fall",
+      "2026-27:bme:university-park:chem-111:bme-plan-2:1-fall",
+      "2026-27:bme:university-park:chem-111:bme-plan-3:1-fall",
+      "2026-27:bme:university-park:chem-111:bme-plan-4:1-fall"
+    ],
+    "source_ids": [
+      "bme-plan-1",
+      "bme-plan-2",
+      "bme-plan-3",
+      "bme-plan-4"
+    ]
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-112:y1",
+    "required_course_id": "2026-27:bme:university-park:chem-112",
+    "course_id": "CHEM 112",
+    "major_id": "bme",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:bme:university-park:chem-112:bme-plan-1:1-spring",
+      "2026-27:bme:university-park:chem-112:bme-plan-2:1-spring",
+      "2026-27:bme:university-park:chem-112:bme-plan-3:1-spring",
+      "2026-27:bme:university-park:chem-112:bme-plan-4:1-spring"
+    ],
+    "source_ids": [
+      "bme-plan-1",
+      "bme-plan-2",
+      "bme-plan-3",
+      "bme-plan-4"
+    ]
+  },
+  {
+    "id": "2026-27:bme:university-park:chem-113:y1",
+    "required_course_id": "2026-27:bme:university-park:chem-113",
+    "course_id": "CHEM 113",
+    "major_id": "bme",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:bme:university-park:chem-113:bme-plan-1:1-spring",
+      "2026-27:bme:university-park:chem-113:bme-plan-2:1-spring",
+      "2026-27:bme:university-park:chem-113:bme-plan-3:1-spring",
+      "2026-27:bme:university-park:chem-113:bme-plan-4:1-spring"
+    ],
+    "source_ids": [
+      "bme-plan-1",
+      "bme-plan-2",
+      "bme-plan-3",
+      "bme-plan-4"
+    ]
+  },
+  {
+    "id": "2026-27:bme:university-park:phys-211:y1",
+    "required_course_id": "2026-27:bme:university-park:phys-211",
+    "course_id": "PHYS 211",
+    "major_id": "bme",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:bme:university-park:phys-211:bme-plan-1:1-spring",
+      "2026-27:bme:university-park:phys-211:bme-plan-2:1-spring",
+      "2026-27:bme:university-park:phys-211:bme-plan-3:1-spring",
+      "2026-27:bme:university-park:phys-211:bme-plan-4:1-spring"
+    ],
+    "source_ids": [
+      "bme-plan-1",
+      "bme-plan-2",
+      "bme-plan-3",
+      "bme-plan-4"
+    ]
+  },
+  {
+    "id": "2026-27:bme:university-park:phys-212:y2",
+    "required_course_id": "2026-27:bme:university-park:phys-212",
+    "course_id": "PHYS 212",
+    "major_id": "bme",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:bme:university-park:phys-212:bme-plan-1:2-fall",
+      "2026-27:bme:university-park:phys-212:bme-plan-2:2-fall",
+      "2026-27:bme:university-park:phys-212:bme-plan-3:2-fall",
+      "2026-27:bme:university-park:phys-212:bme-plan-4:2-fall"
+    ],
+    "source_ids": [
+      "bme-plan-1",
+      "bme-plan-2",
+      "bme-plan-3",
+      "bme-plan-4"
+    ]
+  },
+  {
+    "id": "2026-27:che:university-park:chem-110:y1",
+    "required_course_id": "2026-27:che:university-park:chem-110",
+    "course_id": "CHEM 110",
+    "major_id": "che",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:che:university-park:chem-110:che-plan-1:1-fall"
+    ],
+    "source_ids": [
+      "che-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:che:university-park:chem-111:y1",
+    "required_course_id": "2026-27:che:university-park:chem-111",
+    "course_id": "CHEM 111",
+    "major_id": "che",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:che:university-park:chem-111:che-plan-1:1-fall"
+    ],
+    "source_ids": [
+      "che-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:che:university-park:chem-112:y1",
+    "required_course_id": "2026-27:che:university-park:chem-112",
+    "course_id": "CHEM 112",
+    "major_id": "che",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:che:university-park:chem-112:che-plan-1:1-spring"
+    ],
+    "source_ids": [
+      "che-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:che:university-park:chem-113:y1",
+    "required_course_id": "2026-27:che:university-park:chem-113",
+    "course_id": "CHEM 113",
+    "major_id": "che",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:che:university-park:chem-113:che-plan-1:1-spring"
+    ],
+    "source_ids": [
+      "che-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:che:university-park:chem-210:y2",
+    "required_course_id": "2026-27:che:university-park:chem-210",
+    "course_id": "CHEM 210",
+    "major_id": "che",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:che:university-park:chem-210:che-plan-1:2-fall"
+    ],
+    "source_ids": [
+      "che-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:che:university-park:chem-212:y2",
+    "required_course_id": "2026-27:che:university-park:chem-212",
+    "course_id": "CHEM 212",
+    "major_id": "che",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:che:university-park:chem-212:che-plan-1:2-spring"
+    ],
+    "source_ids": [
+      "che-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:che:university-park:chem-213:y3",
+    "required_course_id": "2026-27:che:university-park:chem-213",
+    "course_id": "CHEM 213",
+    "major_id": "che",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 3,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:che:university-park:chem-213:che-plan-1:3-fall"
+    ],
+    "source_ids": [
+      "che-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:che:university-park:math-231:y2",
+    "required_course_id": "2026-27:che:university-park:math-231",
+    "course_id": "MATH 231",
+    "major_id": "che",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:che:university-park:math-231:che-plan-1:2-spring"
+    ],
+    "source_ids": [
+      "che-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:che:university-park:math-251:y2",
+    "required_course_id": "2026-27:che:university-park:math-251",
+    "course_id": "MATH 251",
+    "major_id": "che",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:che:university-park:math-251:che-plan-1:2-fall"
+    ],
+    "source_ids": [
+      "che-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:che:university-park:phys-211:y1",
+    "required_course_id": "2026-27:che:university-park:phys-211",
+    "course_id": "PHYS 211",
+    "major_id": "che",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:che:university-park:phys-211:che-plan-1:1-spring"
+    ],
+    "source_ids": [
+      "che-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:che:university-park:phys-212:y2",
+    "required_course_id": "2026-27:che:university-park:phys-212",
+    "course_id": "PHYS 212",
+    "major_id": "che",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:che:university-park:phys-212:che-plan-1:2-fall"
+    ],
+    "source_ids": [
+      "che-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:ce:university-park:chem-110:y1",
+    "required_course_id": "2026-27:ce:university-park:chem-110",
+    "course_id": "CHEM 110",
+    "major_id": "ce",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:ce:university-park:chem-110:ce-plan-1:1-fall"
+    ],
+    "source_ids": [
+      "ce-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:ce:university-park:chem-111:y1",
+    "required_course_id": "2026-27:ce:university-park:chem-111",
+    "course_id": "CHEM 111",
+    "major_id": "ce",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:ce:university-park:chem-111:ce-plan-1:1-spring"
+    ],
+    "source_ids": [
+      "ce-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:ce:university-park:math-220:y2",
+    "required_course_id": "2026-27:ce:university-park:math-220",
+    "course_id": "MATH 220",
+    "major_id": "ce",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:ce:university-park:math-220:ce-plan-1:2-spring"
+    ],
+    "source_ids": [
+      "ce-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:ce:university-park:phys-211:y1",
+    "required_course_id": "2026-27:ce:university-park:phys-211",
+    "course_id": "PHYS 211",
+    "major_id": "ce",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:ce:university-park:phys-211:ce-plan-1:1-spring"
+    ],
+    "source_ids": [
+      "ce-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:ce:university-park:phys-212:y2",
+    "required_course_id": "2026-27:ce:university-park:phys-212",
+    "course_id": "PHYS 212",
+    "major_id": "ce",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:ce:university-park:phys-212:ce-plan-1:2-fall"
+    ],
+    "source_ids": [
+      "ce-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:cmpen:university-park:chem-110:y1",
+    "required_course_id": "2026-27:cmpen:university-park:chem-110",
+    "course_id": "CHEM 110",
+    "major_id": "cmpen",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:cmpen:university-park:chem-110:cmpen-plan-1:1-fall"
+    ],
+    "source_ids": [
+      "cmpen-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:cmpen:university-park:math-231:y2",
+    "required_course_id": "2026-27:cmpen:university-park:math-231",
+    "course_id": "MATH 231",
+    "major_id": "cmpen",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:cmpen:university-park:math-231:cmpen-plan-1:2-spring"
+    ],
+    "source_ids": [
+      "cmpen-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:cmpen:university-park:phys-211:y1",
+    "required_course_id": "2026-27:cmpen:university-park:phys-211",
+    "course_id": "PHYS 211",
+    "major_id": "cmpen",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:cmpen:university-park:phys-211:cmpen-plan-1:1-fall"
+    ],
+    "source_ids": [
+      "cmpen-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:cmpen:university-park:phys-212:y1",
+    "required_course_id": "2026-27:cmpen:university-park:phys-212",
+    "course_id": "PHYS 212",
+    "major_id": "cmpen",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:cmpen:university-park:phys-212:cmpen-plan-1:1-spring"
+    ],
+    "source_ids": [
+      "cmpen-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:cmpen:university-park:phys-214:y2",
+    "required_course_id": "2026-27:cmpen:university-park:phys-214",
+    "course_id": "PHYS 214",
+    "major_id": "cmpen",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:cmpen:university-park:phys-214:cmpen-plan-1:2-spring"
+    ],
+    "source_ids": [
+      "cmpen-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:cmpsc:university-park:phys-211:y1",
+    "required_course_id": "2026-27:cmpsc:university-park:phys-211",
+    "course_id": "PHYS 211",
+    "major_id": "cmpsc",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:cmpsc:university-park:phys-211:cmpsc-plan-1:1-spring"
+    ],
+    "source_ids": [
+      "cmpsc-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:cmpsc:university-park:phys-212:y2",
+    "required_course_id": "2026-27:cmpsc:university-park:phys-212",
+    "course_id": "PHYS 212",
+    "major_id": "cmpsc",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:cmpsc:university-park:phys-212:cmpsc-plan-1:2-fall"
+    ],
+    "source_ids": [
+      "cmpsc-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:dtsce:university-park:math-140:y1",
+    "required_course_id": "2026-27:dtsce:university-park:math-140",
+    "course_id": "MATH 140",
+    "major_id": "dtsce",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:dtsce:university-park:math-140:dtsce-plan-1:1-fall"
+    ],
+    "source_ids": [
+      "dtsce-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:dtsce:university-park:math-141:y1",
+    "required_course_id": "2026-27:dtsce:university-park:math-141",
+    "course_id": "MATH 141",
+    "major_id": "dtsce",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:dtsce:university-park:math-141:dtsce-plan-1:1-spring"
+    ],
+    "source_ids": [
+      "dtsce-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:dtsce:university-park:math-220:y2",
+    "required_course_id": "2026-27:dtsce:university-park:math-220",
+    "course_id": "MATH 220",
+    "major_id": "dtsce",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:dtsce:university-park:math-220:dtsce-plan-1:2-fall"
+    ],
+    "source_ids": [
+      "dtsce-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:dtsce:university-park:math-230:y2",
+    "required_course_id": "2026-27:dtsce:university-park:math-230",
+    "course_id": "MATH 230",
+    "major_id": "dtsce",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:dtsce:university-park:math-230:dtsce-plan-1:2-fall"
+    ],
+    "source_ids": [
+      "dtsce-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:dtsce:university-park:math-414:y2",
+    "required_course_id": "2026-27:dtsce:university-park:math-414",
+    "course_id": "MATH 414",
+    "major_id": "dtsce",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:dtsce:university-park:math-414:dtsce-plan-1:2-spring"
+    ],
+    "source_ids": [
+      "course-math-414",
+      "dtsce-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:dtsce:university-park:math-415:y3",
+    "required_course_id": "2026-27:dtsce:university-park:math-415",
+    "course_id": "MATH 415",
+    "major_id": "dtsce",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 3,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:dtsce:university-park:math-415:dtsce-plan-1:3-fall"
+    ],
+    "source_ids": [
+      "course-math-415",
+      "dtsce-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:ee:university-park:chem-110:y1",
+    "required_course_id": "2026-27:ee:university-park:chem-110",
+    "course_id": "CHEM 110",
+    "major_id": "ee",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:ee:university-park:chem-110:ee-plan-1:1-fall"
+    ],
+    "source_ids": [
+      "ee-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:ee:university-park:math-220:y2",
+    "required_course_id": "2026-27:ee:university-park:math-220",
+    "course_id": "MATH 220",
+    "major_id": "ee",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:ee:university-park:math-220:ee-plan-1:2-fall"
+    ],
+    "source_ids": [
+      "ee-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:ee:university-park:phys-211:y1",
+    "required_course_id": "2026-27:ee:university-park:phys-211",
+    "course_id": "PHYS 211",
+    "major_id": "ee",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:ee:university-park:phys-211:ee-plan-1:1-fall"
+    ],
+    "source_ids": [
+      "ee-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:ee:university-park:phys-212:y1",
+    "required_course_id": "2026-27:ee:university-park:phys-212",
+    "course_id": "PHYS 212",
+    "major_id": "ee",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:ee:university-park:phys-212:ee-plan-1:1-spring"
+    ],
+    "source_ids": [
+      "ee-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:ee:university-park:phys-214:y2",
+    "required_course_id": "2026-27:ee:university-park:phys-214",
+    "course_id": "PHYS 214",
+    "major_id": "ee",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:ee:university-park:phys-214:ee-plan-1:2-spring"
+    ],
+    "source_ids": [
+      "ee-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:esc:university-park:chem-110:y1",
+    "required_course_id": "2026-27:esc:university-park:chem-110",
+    "course_id": "CHEM 110",
+    "major_id": "esc",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:esc:university-park:chem-110:esc-plan-1:1-fall"
+    ],
+    "source_ids": [
+      "esc-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:esc:university-park:chem-111:y1",
+    "required_course_id": "2026-27:esc:university-park:chem-111",
+    "course_id": "CHEM 111",
+    "major_id": "esc",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:esc:university-park:chem-111:esc-plan-1:1-spring"
+    ],
+    "source_ids": [
+      "esc-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:esc:university-park:math-220:y2",
+    "required_course_id": "2026-27:esc:university-park:math-220",
+    "course_id": "MATH 220",
+    "major_id": "esc",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:esc:university-park:math-220:esc-plan-1:2-fall"
+    ],
+    "source_ids": [
+      "esc-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:esc:university-park:math-230:y2",
+    "required_course_id": "2026-27:esc:university-park:math-230",
+    "course_id": "MATH 230",
+    "major_id": "esc",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:esc:university-park:math-230:esc-plan-1:2-spring"
+    ],
+    "source_ids": [
+      "esc-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:esc:university-park:math-251:y2",
+    "required_course_id": "2026-27:esc:university-park:math-251",
+    "course_id": "MATH 251",
+    "major_id": "esc",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:esc:university-park:math-251:esc-plan-1:2-fall"
+    ],
+    "source_ids": [
+      "esc-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:esc:university-park:phys-211:y1",
+    "required_course_id": "2026-27:esc:university-park:phys-211",
+    "course_id": "PHYS 211",
+    "major_id": "esc",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:esc:university-park:phys-211:esc-plan-1:1-spring"
+    ],
+    "source_ids": [
+      "esc-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:esc:university-park:phys-212:y2",
+    "required_course_id": "2026-27:esc:university-park:phys-212",
+    "course_id": "PHYS 212",
+    "major_id": "esc",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:esc:university-park:phys-212:esc-plan-1:2-fall"
+    ],
+    "source_ids": [
+      "esc-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:esc:university-park:phys-214:y2",
+    "required_course_id": "2026-27:esc:university-park:phys-214",
+    "course_id": "PHYS 214",
+    "major_id": "esc",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:esc:university-park:phys-214:esc-plan-1:2-spring"
+    ],
+    "source_ids": [
+      "esc-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:ie:university-park:chem-110:y1",
+    "required_course_id": "2026-27:ie:university-park:chem-110",
+    "course_id": "CHEM 110",
+    "major_id": "ie",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:ie:university-park:chem-110:ie-plan-1:1-fall",
+      "2026-27:ie:university-park:chem-110:ie-plan-2:1-fall"
+    ],
+    "source_ids": [
+      "ie-plan-1",
+      "ie-plan-2"
+    ]
+  },
+  {
+    "id": "2026-27:ie:university-park:chem-111:y1",
+    "required_course_id": "2026-27:ie:university-park:chem-111",
+    "course_id": "CHEM 111",
+    "major_id": "ie",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:ie:university-park:chem-111:ie-plan-1:1-spring",
+      "2026-27:ie:university-park:chem-111:ie-plan-2:1-spring"
+    ],
+    "source_ids": [
+      "ie-plan-1",
+      "ie-plan-2"
+    ]
+  },
+  {
+    "id": "2026-27:ie:university-park:math-140:y1",
+    "required_course_id": "2026-27:ie:university-park:math-140",
+    "course_id": "MATH 140",
+    "major_id": "ie",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:ie:university-park:math-140:ie-plan-1:1-fall",
+      "2026-27:ie:university-park:math-140:ie-plan-2:1-fall"
+    ],
+    "source_ids": [
+      "ie-plan-1",
+      "ie-plan-2"
+    ]
+  },
+  {
+    "id": "2026-27:ie:university-park:math-141:y1",
+    "required_course_id": "2026-27:ie:university-park:math-141",
+    "course_id": "MATH 141",
+    "major_id": "ie",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:ie:university-park:math-141:ie-plan-1:1-spring",
+      "2026-27:ie:university-park:math-141:ie-plan-2:1-spring"
+    ],
+    "source_ids": [
+      "ie-plan-1",
+      "ie-plan-2"
+    ]
+  },
+  {
+    "id": "2026-27:ie:university-park:math-220:y2",
+    "required_course_id": "2026-27:ie:university-park:math-220",
+    "course_id": "MATH 220",
+    "major_id": "ie",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:ie:university-park:math-220:ie-plan-1:2-fall",
+      "2026-27:ie:university-park:math-220:ie-plan-2:2-fall"
+    ],
+    "source_ids": [
+      "ie-plan-1",
+      "ie-plan-2"
+    ]
+  },
+  {
+    "id": "2026-27:ie:university-park:math-231:y2",
+    "required_course_id": "2026-27:ie:university-park:math-231",
+    "course_id": "MATH 231",
+    "major_id": "ie",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:ie:university-park:math-231:ie-plan-1:2-fall",
+      "2026-27:ie:university-park:math-231:ie-plan-2:2-fall"
+    ],
+    "source_ids": [
+      "ie-plan-1",
+      "ie-plan-2"
+    ]
+  },
+  {
+    "id": "2026-27:ie:university-park:math-250:y2",
+    "required_course_id": "2026-27:ie:university-park:math-250",
+    "course_id": "MATH 250",
+    "major_id": "ie",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:ie:university-park:math-250:ie-plan-1:2-spring",
+      "2026-27:ie:university-park:math-250:ie-plan-2:2-spring"
+    ],
+    "source_ids": [
+      "ie-plan-1",
+      "ie-plan-2"
+    ]
+  },
+  {
+    "id": "2026-27:ie:university-park:phys-211:y1",
+    "required_course_id": "2026-27:ie:university-park:phys-211",
+    "course_id": "PHYS 211",
+    "major_id": "ie",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:ie:university-park:phys-211:ie-plan-1:1-spring",
+      "2026-27:ie:university-park:phys-211:ie-plan-2:1-spring"
+    ],
+    "source_ids": [
+      "ie-plan-1",
+      "ie-plan-2"
+    ]
+  },
+  {
+    "id": "2026-27:ie:university-park:phys-212:y2",
+    "required_course_id": "2026-27:ie:university-park:phys-212",
+    "course_id": "PHYS 212",
+    "major_id": "ie",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:ie:university-park:phys-212:ie-plan-1:2-fall",
+      "2026-27:ie:university-park:phys-212:ie-plan-2:2-fall"
+    ],
+    "source_ids": [
+      "ie-plan-1",
+      "ie-plan-2"
+    ]
+  },
+  {
+    "id": "2026-27:me:university-park:chem-110:y1",
+    "required_course_id": "2026-27:me:university-park:chem-110",
+    "course_id": "CHEM 110",
+    "major_id": "me",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:me:university-park:chem-110:me-plan-1:1-fall",
+      "2026-27:me:university-park:chem-110:me-plan-2:1-fall"
+    ],
+    "source_ids": [
+      "me-plan-1",
+      "me-plan-2"
+    ]
+  },
+  {
+    "id": "2026-27:me:university-park:math-140:y1",
+    "required_course_id": "2026-27:me:university-park:math-140",
+    "course_id": "MATH 140",
+    "major_id": "me",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:me:university-park:math-140:me-plan-1:1-fall",
+      "2026-27:me:university-park:math-140:me-plan-2:1-fall"
+    ],
+    "source_ids": [
+      "me-plan-1",
+      "me-plan-2"
+    ]
+  },
+  {
+    "id": "2026-27:me:university-park:math-141:y1",
+    "required_course_id": "2026-27:me:university-park:math-141",
+    "course_id": "MATH 141",
+    "major_id": "me",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:me:university-park:math-141:me-plan-1:1-spring",
+      "2026-27:me:university-park:math-141:me-plan-2:1-spring"
+    ],
+    "source_ids": [
+      "me-plan-1",
+      "me-plan-2"
+    ]
+  },
+  {
+    "id": "2026-27:me:university-park:math-220:y1",
+    "required_course_id": "2026-27:me:university-park:math-220",
+    "course_id": "MATH 220",
+    "major_id": "me",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:me:university-park:math-220:me-plan-1:1-spring",
+      "2026-27:me:university-park:math-220:me-plan-2:1-spring"
+    ],
+    "source_ids": [
+      "me-plan-1",
+      "me-plan-2"
+    ]
+  },
+  {
+    "id": "2026-27:me:university-park:math-231:y2",
+    "required_course_id": "2026-27:me:university-park:math-231",
+    "course_id": "MATH 231",
+    "major_id": "me",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:me:university-park:math-231:me-plan-1:2-spring",
+      "2026-27:me:university-park:math-231:me-plan-2:2-spring"
+    ],
+    "source_ids": [
+      "me-plan-1",
+      "me-plan-2"
+    ]
+  },
+  {
+    "id": "2026-27:me:university-park:math-251:y2",
+    "required_course_id": "2026-27:me:university-park:math-251",
+    "course_id": "MATH 251",
+    "major_id": "me",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:me:university-park:math-251:me-plan-1:2-fall",
+      "2026-27:me:university-park:math-251:me-plan-2:2-fall"
+    ],
+    "source_ids": [
+      "me-plan-1",
+      "me-plan-2"
+    ]
+  },
+  {
+    "id": "2026-27:me:university-park:phys-211:y1",
+    "required_course_id": "2026-27:me:university-park:phys-211",
+    "course_id": "PHYS 211",
+    "major_id": "me",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:me:university-park:phys-211:me-plan-1:1-spring",
+      "2026-27:me:university-park:phys-211:me-plan-2:1-spring"
+    ],
+    "source_ids": [
+      "me-plan-1",
+      "me-plan-2"
+    ]
+  },
+  {
+    "id": "2026-27:me:university-park:phys-212:y2",
+    "required_course_id": "2026-27:me:university-park:phys-212",
+    "course_id": "PHYS 212",
+    "major_id": "me",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:me:university-park:phys-212:me-plan-1:2-fall",
+      "2026-27:me:university-park:phys-212:me-plan-2:2-fall"
+    ],
+    "source_ids": [
+      "me-plan-1",
+      "me-plan-2"
+    ]
+  },
+  {
+    "id": "2026-27:nuce:university-park:chem-110:y1",
+    "required_course_id": "2026-27:nuce:university-park:chem-110",
+    "course_id": "CHEM 110",
+    "major_id": "nuce",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:nuce:university-park:chem-110:nuce-plan-1:1-fall"
+    ],
+    "source_ids": [
+      "nuce-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:nuce:university-park:chem-111:y1",
+    "required_course_id": "2026-27:nuce:university-park:chem-111",
+    "course_id": "CHEM 111",
+    "major_id": "nuce",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:nuce:university-park:chem-111:nuce-plan-1:1-fall"
+    ],
+    "source_ids": [
+      "nuce-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:nuce:university-park:math-230:y2",
+    "required_course_id": "2026-27:nuce:university-park:math-230",
+    "course_id": "MATH 230",
+    "major_id": "nuce",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:nuce:university-park:math-230:nuce-plan-1:2-spring"
+    ],
+    "source_ids": [
+      "nuce-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:nuce:university-park:math-251:y2",
+    "required_course_id": "2026-27:nuce:university-park:math-251",
+    "course_id": "MATH 251",
+    "major_id": "nuce",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:nuce:university-park:math-251:nuce-plan-1:2-fall"
+    ],
+    "source_ids": [
+      "nuce-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:nuce:university-park:phys-211:y1",
+    "required_course_id": "2026-27:nuce:university-park:phys-211",
+    "course_id": "PHYS 211",
+    "major_id": "nuce",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 1,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:nuce:university-park:phys-211:nuce-plan-1:1-spring"
+    ],
+    "source_ids": [
+      "nuce-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:nuce:university-park:phys-212:y2",
+    "required_course_id": "2026-27:nuce:university-park:phys-212",
+    "course_id": "PHYS 212",
+    "major_id": "nuce",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "fall"
+    ],
+    "placement_ids": [
+      "2026-27:nuce:university-park:phys-212:nuce-plan-1:2-fall"
+    ],
+    "source_ids": [
+      "nuce-plan-1"
+    ]
+  },
+  {
+    "id": "2026-27:nuce:university-park:phys-214:y2",
+    "required_course_id": "2026-27:nuce:university-park:phys-214",
+    "course_id": "PHYS 214",
+    "major_id": "nuce",
+    "catalog_edition": "2026-2027",
+    "campus": "University Park",
+    "academic_year": 2,
+    "suggested_semesters": [
+      "spring"
+    ],
+    "placement_ids": [
+      "2026-27:nuce:university-park:phys-214:nuce-plan-1:2-spring"
+    ],
+    "source_ids": [
+      "nuce-plan-1"
+    ]
+  }
+]
