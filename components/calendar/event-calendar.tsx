@@ -366,6 +366,7 @@ export function EventCalendar(props: EventCalendarProps) {
   const openWeek = (week: WeeklySummary) => {
     setSummarySelection({ date, start: week.start });
     setWeekTriggerId(`week:${week.start}`);
+    // The selected snapshot stays available while the resized range reloads.
     setSelectedWeek(week);
   };
   const focusCalendarWeek = (week: WeeklySummary) => {
@@ -677,7 +678,9 @@ export function EventCalendar(props: EventCalendarProps) {
             const trigger = info.el;
             trigger.dataset.calendarEventId = info.event.id;
             trigger.dataset.canonicalEventId =
-              info.event.extendedProps.canonicalEventId ?? info.event.id;
+              info.event.extendedProps.canonicalExamId ??
+              info.event.extendedProps.canonicalEventId ??
+              info.event.id;
             trigger.tabIndex = 0;
             trigger.setAttribute("role", "button");
             trigger.onkeydown = (key) => {

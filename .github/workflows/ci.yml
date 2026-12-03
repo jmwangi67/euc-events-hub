@@ -1,9 +1,9 @@
 name: Application checks
 on:
   push:
-    branches: [main, feat/required-curriculum-exam-relevance]
+    branches: [main]
   pull_request:
-    branches: [main, feat/real-data-calendar-launch]
+    branches: [main]
 permissions:
   contents: read
 jobs:

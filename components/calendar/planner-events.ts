@@ -1,3 +1,4 @@
+import { calendarInterval } from "../../lib/domain/calendar-duration";
 import type { EventInput } from "@fullcalendar/core";
 import type { Exam } from "../../lib/domain/models";
 import type { Proposal } from "../../lib/domain/planning";
@@ -61,24 +62,36 @@ export function toProposalCalendarItem(proposal: Proposal): EventInput {
 export function toExternalCalendarItem(
   event: import("../../lib/domain/external-events").ExternalEvent,
 ): EventInput {
-  const timeLabel = event.timeKnown
-    ? formatEventTime({ allDay: false, start: event.start, end: event.end })
-    : `${formatAllDayDate(event.startDate)}${event.endDate === addCalendarDays(event.startDate, 1) ? "" : ` – ${formatAllDayDate(addCalendarDays(event.endDate, -1))}`} · ${externalTimingLabel(event)}`;
+  const interval = calendarInterval(event);
+  const estimatedEnd = interval.minutes !== undefined;
+  const timeLabel =
+    interval.method !== "unknown"
+      ? `${formatEventTime({ allDay: false, start: interval.start, end: interval.end })}${estimatedEnd ? " · Estimated end" : ""}`
+      : `${formatAllDayDate(event.startDate)}${event.endDate === addCalendarDays(event.startDate, 1) ? "" : ` – ${formatAllDayDate(addCalendarDays(event.endDate, -1))}`} · ${externalTimingLabel(event)}`;
   return {
     id: `external:${event.id}`,
     title: event.title,
-    allDay: !event.timeKnown,
-    start: event.timeKnown ? event.start : event.startDate,
-    end: event.timeKnown ? event.end : event.endDate,
+    allDay: !interval.start,
+    start: interval.start ?? event.startDate,
+    end: interval.end ?? event.endDate,
     classNames: ["planner-external", `external-${event.scope}`],
     extendedProps: {
       kind: "external",
       externalEvent: event,
-      category: `${externalScopeLabel(event.scope)} · ${event.analysis === "context-only" ? "Context only · " : ""}${verificationLabel(event.source.verification)}`,
+      estimatedEnd,
+      category:
+        event.source.verification === "synthetic"
+          ? `${externalScopeLabel(event.scope)} · ${event.analysis === "context-only" ? "Context only · " : ""}${verificationLabel(event.source.verification)}`
+          : externalScopeLabel(event.scope),
       timeLabel,
-      listTimes: event.timeKnown
-        ? listEventTimes({ allDay: false, start: event.start, end: event.end })
-        : [externalTimingLabel(event)],
+      listTimes:
+        interval.method !== "unknown"
+          ? listEventTimes({
+              allDay: false,
+              start: interval.start,
+              end: interval.end,
+            })
+          : [externalTimingLabel(event)],
       location:
         event.source.verification === "synthetic" ? undefined : event.geography,
     },
@@ -94,7 +107,7 @@ export function externalTimingLabel(
     : event.reportedEnd && !event.reportedStart
       ? `Start time unlisted · Ends ${formatEventClock(event.reportedEnd, true)}`
       : event.reportedStart
-        ? `${formatEventClock(event.reportedStart, true)} · End time unlisted`
+        ? formatEventClock(event.reportedStart, true)
         : event.dateWide
           ? event.category === "academic-date" ||
             (event.category === "academic-break" &&

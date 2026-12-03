@@ -15,6 +15,7 @@ import {
 type Props = {
   proposal: Proposal | null;
   conflicts: PlanningConflict[];
+  potential?: readonly { id: string; title: string }[];
   majors: Major[];
   onEventSelect: (id: string) => void;
   onExamSelect: (exam: Exam) => void;
@@ -22,6 +23,7 @@ type Props = {
 export function ConflictPanel({
   proposal,
   conflicts,
+  potential = [],
   majors,
   onEventSelect,
   onExamSelect,
@@ -53,10 +55,25 @@ export function ConflictPanel({
             <strong>{proposal.title}</strong>
             <span>{formatEventTime({ allDay: false, ...proposal })}</span>
           </p>
+          {potential.length > 0 && (
+            <div>
+              <h3>Potential overlaps with estimated end times</h3>
+              <ul>
+                {potential.map((event) => (
+                  <li key={event.id}>{event.title}</li>
+                ))}
+              </ul>
+              <p>
+                These estimates are excluded from the interval-overlap count and
+                scheduling pressure.
+              </p>
+            </div>
+          )}
           {!conflicts.length ? (
             <p role="status" className="planner-placeholder">
-              No conflicts found in the available records. This does not mean
-              the date is free; coverage may be incomplete.
+              {potential.length
+                ? "No confirmed interval conflicts in the available records."
+                : "No conflicts found in the available records. This does not mean the date is free; coverage may be incomplete."}
             </p>
           ) : (
             <ul className="conflict-list">

@@ -70,7 +70,11 @@ for (const view of [
         const node = page
           .locator(`.student-category-calendar .fc-event.category-${id}`)
           .first();
-        if (!(await node.count())) continue;
+        if (view === "dayGridMonth") {
+          await expect(node).toBeVisible();
+        } else if (!(await node.count())) {
+          continue;
+        }
         const trigger =
           view === "listMonth" ? node.locator(".list-event-trigger") : node;
         const colors = await trigger.evaluate((el) => {

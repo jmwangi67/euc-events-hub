@@ -20,6 +20,9 @@ it("reconciles canonical examinations to exact current University Park relations
   expect(curriculum.majors).toHaveLength(16);
   expect(curriculum.byCourse.size).toBe(69);
   expect([...curriculum.byMajor.values()].flat()).toHaveLength(101);
+  expect(academicYears).toHaveLength(95);
+  expect(placements).toHaveLength(181);
+  expect(sources).toHaveLength(189);
   const mapped = exams.exams.filter((e) =>
     e.claims.some(
       (c) => curriculum.byCourse.get(c.courseId)?.requirements.length,

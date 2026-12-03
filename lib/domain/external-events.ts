@@ -46,6 +46,14 @@ const fields = {
   dateWide: z.boolean().optional(),
   impactPolicy: z.enum(["major-local-music", "academic-break"]).optional(),
   policyRationale: z.string().min(1).optional(),
+  sport: z
+    .enum([
+      "football",
+      "mens-basketball",
+      "womens-basketball",
+      "wrestling-dual",
+    ])
+    .optional(),
   reportedStart: instantSchema.optional(),
   reportedEnd: instantSchema.optional(),
   doorsOpen: instantSchema.optional(),
@@ -72,6 +80,17 @@ export const externalEventSchema = z
     }),
   ])
   .superRefine((event, ctx) => {
+    if (
+      event.reportedStart &&
+      event.reportedEnd &&
+      Date.parse(event.reportedEnd) <= Date.parse(event.reportedStart)
+    ) {
+      ctx.addIssue({
+        code: "custom",
+        path: ["reportedEnd"],
+        message: "Reported end must follow reported start.",
+      });
+    }
     if (event.endDate <= event.startDate)
       ctx.addIssue({
         code: "custom",

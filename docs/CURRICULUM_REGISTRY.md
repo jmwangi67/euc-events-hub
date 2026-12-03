@@ -43,4 +43,4 @@ Keep editions in separate directories. Preserve stable major IDs and exact cours
 - [Mobile matched exam](previews/curriculum/matched-mobile.png)
 - [Mobile unmapped exam](previews/curriculum/unmapped-mobile.png)
 
-The dependency pins are shared with PR #10. Installed and locked Next.js 16.4.1 is affected by the November security advisory, which remains a production release blocker. [Vercel security advisory](https://github.com/vercel/next.js/security/advisories/GHSA-mfr8-8qww-v76h)
+The same calendar also shows reviewed duration estimates. The estimate resolver uses the original event timing data independently of the curriculum registry and preparation eligibility. See [Calendar durations and required-course relevance](CALENDAR_DURATION_AND_CURRICULUM.md).

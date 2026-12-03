@@ -1,3 +1,4 @@
+import { calendarInterval } from "../../lib/domain/calendar-duration";
 import type { ExternalEvent } from "../../lib/domain/external-events";
 import { EXTERNAL_CATEGORIES } from "../../lib/domain/external-events";
 import { DetailsDialog } from "./details-dialog";
@@ -10,6 +11,7 @@ import {
 import {
   formatAllDayDate,
   formatEventClock,
+  formatTimedInstant,
   addCalendarDays,
   formatEventTime,
 } from "../../lib/time/eastern";
@@ -23,6 +25,8 @@ export function ExternalEventDetails({
   triggerId: string;
   onClose: () => void;
 }) {
+  const interval = calendarInterval(event);
+  const estimated = interval.minutes !== undefined;
   return (
     <DetailsDialog
       triggerId={triggerId}
@@ -59,9 +63,15 @@ export function ExternalEventDetails({
           </dd>
         </div>
         <div>
-          <dt>Time precision</dt>
+          <dt>{estimated ? "Published start" : "Time precision"}</dt>
           <dd>
-            {externalTimingLabel(event)}
+            {interval.method === "official" && !event.timeKnown
+              ? formatEventTime({
+                  allDay: false,
+                  start: interval.start,
+                  end: interval.end,
+                })
+              : externalTimingLabel(event)}
             {!event.timeKnown &&
               (event.dateWide
                 ? " — Date-wide commitment; individual hours are not supplied. This does not establish continuous 24-hour attendance."
@@ -70,6 +80,31 @@ export function ExternalEventDetails({
                   : " — Time unknown; no hours or all-day attendance are assumed.")}
           </dd>
         </div>
+        {estimated && (
+          <>
+            <div>
+              <dt>Estimated end</dt>
+              <dd>{formatTimedInstant(interval.end)}</dd>
+            </div>
+            <div>
+              <dt>Duration basis</dt>
+              <dd>
+                {interval.basis
+                  ? `${interval.basis.label} · ${interval.method === "historical-average" ? `historical average of ${interval.basis.sampleSize} games` : "typical dual-meet schedule"} (${interval.minutes} minutes).`
+                  : "Default one-hour calendar block."}{" "}
+                The organizer has not specified an official end time. Actual
+                duration may vary.
+                {interval.basis?.sources.map((url, i) => (
+                  <span className="field-help" key={url}>
+                    <a href={url} target="_blank" rel="noreferrer">
+                      Duration source {i + 1} (new tab)
+                    </a>
+                  </span>
+                ))}
+              </dd>
+            </div>
+          </>
+        )}
         {event.doorsOpen && (
           <div>
             <dt>Doors open</dt>

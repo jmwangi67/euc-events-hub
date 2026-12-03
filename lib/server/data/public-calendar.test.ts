@@ -7,6 +7,10 @@ import {
   readPlanningContext,
 } from "./queries";
 import { possibleDates, reportedDates } from "../../exams/staging";
+import {
+  calendarInterval,
+  potentialCalendarOverlaps,
+} from "../../domain/calendar-duration";
 
 const window = { start: "2026-08-01", end: "2027-10-01" };
 
@@ -168,4 +172,61 @@ it("identifies the sport for venue matchups and football listings", async () => 
     "PSU Wrestling vs West Virginia",
   );
   expect(titles.get("psu-football-2026-11-21")).toBe("PSU Football vs Rutgers");
+});
+
+it("publishes the Indiana tipoff at 6 PM Eastern with an unknown door time and end", async () => {
+  const { externalEvents } = await readCalendar({
+    window: { start: "2027-02-02", end: "2027-02-03" },
+  });
+  const game = externalEvents.find((event) => event.id === "bjc-indiana");
+  expect(game).toMatchObject({
+    title: "PSU Men’s Basketball vs Indiana",
+    startDate: "2027-02-02",
+    reportedStart: "2027-02-02T23:00:00.000Z",
+    category: "athletic-event",
+    geography: "Bryce Jordan Center, University Park",
+    timeKnown: false,
+    source: {
+      url: "https://gopsusports.com/sports/mens-basketball/schedule",
+      verification: "verified",
+    },
+  });
+  expect(game?.doorsOpen).toBeUndefined();
+  expect(game?.reportedEnd).toBeUndefined();
+  expect(game).not.toHaveProperty("end");
+  expect(game && calendarInterval(game)).toMatchObject({
+    method: "historical-average",
+    start: "2027-02-02T23:00:00.000Z",
+    end: "2027-02-03T01:10:00.000Z",
+    minutes: 130,
+  });
+});
+
+it("keeps a matched exam and an estimated proposal overlap independent on the same evening", async () => {
+  const date = "2026-12-02";
+  const calendar = await readCalendar({
+    window: { start: date, end: "2026-12-03" },
+    planning: true,
+  });
+  expect(
+    calendar.publicExams?.exams.filter(
+      (exam) => exam.title === "CHEM 212 Exam 3",
+    ),
+  ).toHaveLength(1);
+  expect(
+    calendar.curriculum
+      ?.find((course) => course.courseId === "CHEM 212")
+      ?.requirements.map((requirement) => requirement.majorId),
+  ).toEqual(["che"]);
+  const range = {
+    start: "2026-12-02T19:00:00-05:00",
+    end: "2026-12-02T19:30:00-05:00",
+  };
+  const proposal = await readPlanningContext({ kind: "proposal", range });
+  expect(potentialCalendarOverlaps(proposal.externalEvents, range)).toEqual(
+    expect.arrayContaining([
+      expect.objectContaining({ id: "bjc-james-madison" }),
+    ]),
+  );
+  expect(proposal.exams).toEqual([]);
 });

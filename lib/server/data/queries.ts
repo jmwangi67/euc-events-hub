@@ -92,7 +92,10 @@ export async function readCalendar(input: unknown) {
     },
     externalEvents: discoveryFilter
       ? []
-      : getExternalEvents(window, publicData.externalEvents).filter(
+      : getExternalEvents(
+          { ...window, displayIntervals: true },
+          publicData.externalEvents,
+        ).filter(
           (event) =>
             (!filters?.universityOnly || event.scope === "psu-wide") &&
             (!search ||
