@@ -155,3 +155,25 @@ it("identifies the sport for venue matchups and football listings", async () => 
   );
   expect(titles.get("psu-football-2026-11-21")).toBe("PSU Football vs Rutgers");
 });
+
+it("publishes the Indiana tipoff at 6 PM Eastern with an unknown door time and end", async () => {
+  const { externalEvents } = await readCalendar({
+    window: { start: "2027-02-02", end: "2027-02-03" },
+  });
+  const game = externalEvents.find((event) => event.id === "bjc-indiana");
+  expect(game).toMatchObject({
+    title: "PSU Men’s Basketball vs Indiana",
+    startDate: "2027-02-02",
+    reportedStart: "2027-02-02T23:00:00.000Z",
+    category: "athletic-event",
+    geography: "Bryce Jordan Center, University Park",
+    timeKnown: false,
+    source: {
+      url: "https://gopsusports.com/sports/mens-basketball/schedule",
+      verification: "verified",
+    },
+  });
+  expect(game?.doorsOpen).toBeUndefined();
+  expect(game?.reportedEnd).toBeUndefined();
+  expect(game).not.toHaveProperty("end");
+});

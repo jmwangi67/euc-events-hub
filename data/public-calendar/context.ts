@@ -293,10 +293,11 @@ const arenaAthletics = [
     "indiana",
     "PSU Men’s Basketball vs Indiana",
     "2027-02-02",
-    "17:00",
+    "18:00",
     "psu-vs-indiana",
     "",
-    "The venue lists doors at 6 PM, after its listed 5 PM start. Door time needs confirmation.",
+    "Penn State Athletics lists tipoff at 6 PM Eastern. The arena door time remains unconfirmed.",
+    "https://gopsusports.com/sports/mens-basketball/schedule",
   ],
   [
     "iowa-wrestling",
@@ -423,12 +424,12 @@ const football = [
 export const publicContext = externalEventSchema.array().parse([
   ...academic,
   ...football,
-  ...arenaAthletics.map(([id, title, date, clock, slug, doors, note]) =>
+  ...arenaAthletics.map(([id, title, date, clock, slug, doors, note, source]) =>
     context(
       `bjc-${id}`,
       title,
       date,
-      `https://bjc.psu.edu/events/detail/${slug}`,
+      source ?? `https://bjc.psu.edu/events/detail/${slug}`,
       "athletic-event",
       bjc,
       { clock, doors, note },
