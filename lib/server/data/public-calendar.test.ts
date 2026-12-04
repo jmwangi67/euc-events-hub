@@ -1,3 +1,5 @@
+import { externalEventSchema } from "../../domain/external-events";
+import { externalEligibility } from "../../domain/scheduling-eligibility";
 import { expect, it, vi } from "vitest";
 vi.mock("server-only", () => ({}));
 import {
@@ -230,3 +232,83 @@ it("keeps a matched exam and an estimated proposal overlap independent on the sa
   );
   expect(proposal.exams).toEqual([]);
 });
+
+it("omits only the spring filing window and publishes distinct contextual fair occurrences", async () => {
+  const { externalEvents } = await readCalendar({ window });
+  const ids = externalEvents.map(({ id }) => id);
+  expect(ids).not.toContain("psu-academic-spring-conflict-filing");
+  expect(ids).toEqual(
+    expect.arrayContaining([
+      "psu-academic-fall-conflict-filing",
+      "psu-academic-spring-break",
+      "psu-academic-spring-finals",
+    ]),
+  );
+  const fair = externalEvents.filter(
+    ({ seriesId }) => seriesId === "psu-spring-involvement-fair-2027",
+  );
+  expect(fair).toHaveLength(2);
+  for (const [index, date] of ["2027-01-12", "2027-01-13"].entries()) {
+    const occurrence = fair[index];
+    expect(occurrence).toMatchObject({
+      id: `psu-spring-involvement-fair-${date}`,
+      startDate: date,
+      scope: "psu-wide",
+      category: "campus-event",
+      analysis: "context-only",
+      source: { verification: "unverified" },
+    });
+    expect(calendarInterval(occurrence)).toEqual({
+      method: "official",
+      start: `${date}T16:00:00.000Z`,
+      end: `${date}T22:00:00.000Z`,
+    });
+    expect(
+      externalEligibility(occurrence, {
+        majorIds: ["ce"],
+        academicLevels: ["first"],
+      }).eligible,
+    ).toBe(false);
+    expect(
+      externalEventSchema.safeParse({
+        ...occurrence,
+        analysis: "broad-context",
+      }).success,
+    ).toBe(false);
+  }
+});
+
+it.each([
+  ["2026-12-04", "euc-ask-an-alum-2026-12-04", "18:00", "20:00", "ECoRE Lobby"],
+  [
+    "2027-02-01",
+    "euc-williams-lunch-and-learn-2027-02-01",
+    "17:00",
+    "18:30",
+    "ECoRE, 2nd floor",
+  ],
+])(
+  "returns the %s EUC event for major, host, and category filters",
+  async (date, id, start, end, location) => {
+    for (const major of ["ce", "me"]) {
+      const result = await readCalendar({
+        window,
+        filters: {
+          organizationIds: ["psu-euc"],
+          categories: ["career-networking"],
+          audience: { mode: "recommended", majorIds: [major] },
+        },
+      });
+      expect(result.events.find((event) => event.id === id)).toMatchObject({
+        allDay: false,
+        hostOrganizationIds: ["psu-euc"],
+        collegeWide: true,
+        category: "career-networking",
+        start: `${date}T${start}:00.000Z`,
+        end: `${date}T${end}:00.000Z`,
+        location,
+        source: { verification: "unverified" },
+      });
+    }
+  },
+);

@@ -36,11 +36,6 @@ export function CalendarItemContent({
           className={`time-part ${i === 0 ? "clock-range" : "time-note"}`}
           key={i}
         >
-          {i === 0 && p.estimatedEnd && (
-            <abbr title="Estimated end time" aria-label="Estimated end time">
-              ≈
-            </abbr>
-          )}
           {part}
         </span>
       ))}

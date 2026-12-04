@@ -23,6 +23,8 @@ export const EXTERNAL_CATEGORIES = {
 const fields = {
   id: z.string().min(1),
   title: z.string().min(1),
+  description: z.string().min(1).optional(),
+  seriesId: z.string().min(1).optional(),
   category: z.enum(
     Object.keys(EXTERNAL_CATEGORIES) as [
       keyof typeof EXTERNAL_CATEGORIES,
@@ -127,11 +129,18 @@ export const externalEventSchema = z
       "academic-break",
       "academic-date",
     ].includes(event.category);
-    if (universityWide !== (event.scope === "psu-wide"))
+    const universityCampusContext =
+      event.category === "campus-event" && event.analysis === "context-only";
+    if (
+      universityWide
+        ? event.scope !== "psu-wide"
+        : event.scope === "psu-wide" && !universityCampusContext
+    )
       ctx.addIssue({
         code: "custom",
         path: ["scope"],
-        message: "University-wide categories require explicit PSU-wide scope.",
+        message:
+          "PSU-wide scope requires a university-wide category or a context-only campus event.",
       });
     if (event.analysis === "broad-context" && event.scope === "campus-local")
       ctx.addIssue({
