@@ -2,7 +2,7 @@
 
 ## Elapsed-time reference
 
-The calendar adds minutes to a published start instant and formats both instants in America/New_York. A source interval takes precedence. The ≈ on a card applies to its end. The game clock, door time and pre-show schedule do not establish an event’s elapsed duration.
+The calendar adds minutes to a published start instant and formats both instants in America/New_York. A source interval takes precedence. Cards show the clock range. The accessible event label and event details disclose when the end is estimated. The game clock, door time and pre-show schedule do not establish an event’s elapsed duration.
 
 | Competition | Observations and period | Arithmetic mean | Calendar block | Pilot events |
 | --- | --- | ---: | ---: | ---: |
@@ -14,7 +14,7 @@ The calendar adds minutes to a published start instant and formats both instants
 
 The historical methods use an unweighted mean rounded to the nearest five minutes. The football reference is a Big Ten team-season proxy. The basketball observations are small convenience samples of Penn State games with published elapsed times. Their means do not predict a particular opponent’s finish. The Army game uses women’s basketball metadata. The Harlem Globetrotters, Hot Wheels and tournaments have no NCAA dual or basketball classification. The pilot contains no hockey or volleyball matchup requiring an estimate. [Penn State women’s basketball schedule](https://gopsusports.com/sports/womens-basketball/schedule/season/2026-27)
 
-The [42-row inventory](previews/calendar-durations/estimated-events.csv) lists the public ID, title, published start, derived end, method, minutes, classification and event source. The 39 regular event records already have published intervals. Among the 77 external records, 42 receive estimates and 35 retain source timing only. Academic milestones, deadlines, breaks, multi-day windows, unscheduled exams and door-only listings retain their source precision. For Movin’ On the doors and published finish are separate facts and the performance start remains unknown.
+The [42-row inventory](previews/calendar-durations/estimated-events.csv) lists the public ID, title, published start, derived end, method, minutes, classification and event source. The 41 regular event records already have published intervals. Among the 78 external records, 42 receive estimates and 36 retain source timing only. Academic milestones, deadlines, breaks, multi-day windows, unscheduled exams and door-only listings retain their source precision. For Movin’ On the doors and published finish are separate facts and the performance start remains unknown.
 
 ### Updating an event
 

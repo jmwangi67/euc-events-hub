@@ -99,7 +99,7 @@ export async function readCalendar(input: unknown) {
           (event) =>
             (!filters?.universityOnly || event.scope === "psu-wide") &&
             (!search ||
-              `${event.title} ${event.geography}`
+              `${event.title} ${event.geography} ${event.description ?? ""}`
                 .toLowerCase()
                 .includes(search)),
         ),

@@ -55,7 +55,7 @@ test("public planner shows provisional exams and restores weekly focus across co
   await page.getByRole("button", { name: "List", exact: true }).click();
   await expect(
     page.getByRole("button", { name: /^PSU Men’s Basketball vs IU Indy/ }),
-  ).toContainText("≈");
+  ).not.toContainText("≈");
   await expect(
     page.getByRole("button", {
       name: /BIOL 224 Exam 3.*Possible additional date/,
@@ -230,7 +230,8 @@ test("public cards stay compact and disclose estimates and academic context in d
       .filter({ hasText: "PSU Women’s Basketball vs Army" });
     await expect(army).toHaveCount(1);
     await expect(army.locator(".hourly-card")).toContainText("6–8 PM");
-    await expect(army).toContainText("≈");
+    await expect(army).not.toContainText("≈");
+    await expect(army).toHaveAccessibleName(/Estimated end/);
     await expect(army).not.toContainText(/end time unlisted|verified/i);
   }
   await page.goto("/?date=2026-12-02&view=timeGridDay&majors=che&q=CHEM%20212");
@@ -273,7 +274,7 @@ test("planner shows the Army estimate in 2 Weeks and flags an estimated overlap 
   });
   await expect(army).toHaveCount(1);
   await expect(army).toContainText("6–8 PM");
-  await expect(army).toContainText("≈");
+  await expect(army).not.toContainText("≈");
 
   await page.getByLabel("Proposed event title").fill("Evening planning check");
   await page.getByLabel("Start date", { exact: true }).fill("2026-12-10");
@@ -289,4 +290,81 @@ test("planner shows the Army estimate in 2 Weeks and flags an estimated overlap 
   );
   await expect(panel).toContainText("PSU Women’s Basketball vs Army");
   await expect(panel).toContainText("0 interval overlaps");
+});
+
+test("the Spring Involvement Fair has two timed PSU-wide occurrences in both calendars", async ({
+  page,
+}) => {
+  for (const path of ["/", "/planner"]) {
+    await page.goto(`${path}?date=2027-01-12&view=listMonth`);
+    if (path === "/planner") {
+      await page.getByRole("button", { name: "List", exact: true }).click();
+    }
+    const cards = page.getByRole("button", {
+      name: /^Spring 2027 Involvement Fair/,
+    });
+    await expect(cards).toHaveCount(2);
+    for (const [index, date] of ["Jan 12, 2027", "Jan 13, 2027"].entries()) {
+      await expect(cards.nth(index)).toContainText("11 AM–5 PM");
+      await expect(cards.nth(index)).toContainText("PSU-wide");
+      await cards.nth(index).click();
+      const dialog = page.getByRole("dialog");
+      await expect(dialog).toContainText(date);
+      await expect(dialog).toContainText("All Penn State students");
+      await expect(dialog).toContainText(
+        "Alumni and Heritage Halls, HUB-Robeson Center",
+      );
+      await expect(dialog).toContainText("Owner-supplied schedule");
+      await expect(dialog).not.toContainText("Estimated end");
+      await page.keyboard.press("Escape");
+    }
+  }
+});
+
+test("the EUC and career filters surface both owner-supplied events across majors", async ({
+  page,
+}) => {
+  for (const event of [
+    {
+      date: "2026-12-04",
+      major: "me",
+      search: "Ask an Alum",
+      title: "Ask an Alum: How to Finish the Semester Strong",
+      venue: "ECoRE Lobby",
+      clock: "1:00–3:00 PM",
+      description: [
+        "Dale Hoffman (Electrical Engineering ’72)",
+        "Zach Van Horn (Nuclear Engineering ’11, Engineering Law & Policy ’24)",
+        "Mike Edwards (Industrial Engineering ’80)",
+      ],
+    },
+    {
+      date: "2027-02-01",
+      major: "ce",
+      search: "Williams",
+      title: "EUC x Williams Lunch and Learn",
+      venue: "ECoRE, 2nd floor",
+      clock: "12:00–1:30 PM",
+      description: [
+        "Join EUC and Williams for a Lunch and Learn.",
+        "Free Chick-fil-A will be provided.",
+      ],
+    },
+  ]) {
+    await page.goto(
+      `/?date=${event.date}&view=listMonth&organizations=psu-euc&categories=career-networking&majors=${event.major}&q=${encodeURIComponent(event.search)}`,
+    );
+    await page
+      .getByRole("button", { name: new RegExp(`^${event.title}`) })
+      .click();
+    const dialog = page.getByRole("dialog");
+    await expect(dialog).toContainText(event.venue);
+    await expect(dialog).toContainText(event.clock);
+    await expect(dialog).toContainText("Career & Networking");
+    await expect(dialog).toContainText("Engineering Undergraduate Council");
+    await expect(dialog).toContainText("Owner-supplied schedule");
+    for (const text of event.description)
+      await expect(dialog).toContainText(text);
+    await expect(dialog).not.toContainText("Estimated end");
+  }
 });
