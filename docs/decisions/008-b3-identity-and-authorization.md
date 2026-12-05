@@ -23,11 +23,14 @@ The [B1 public provider](../B1_DATA_BOUNDARY.md) serves the calendar and organiz
 
 See the [onboarding sequence](../B3_AUTHORIZATION_DESIGN.md#controlled-onboarding), [stewardship and recovery rules](../B3_AUTHORIZATION_DESIGN.md#revocation-approvals-and-continuity) and [Part 1 acceptance cases](../B3_SECURITY_VERIFICATION.md#part-1-acceptance-cases).
 
-## Alternatives considered
+## Parts 2–3 recommendations pending approval
 
-- **User-scoped PostgREST with RLS** offers provider-verified identity at the database API. It would add a directly reachable protected interface and carry a larger policy surface. The current design keeps B2 metadata private and limits operations to named server-side commands.
-- **General server-side table access** is simpler to start. It increases connector privileges and trusts every query to repeat scope and concurrency rules. The proposed connector accepts a smaller command surface and leaves table access to purpose-specific command owners.
-- **Provider claims as the authorization store** are convenient for the UI. Changes in leadership or suspension cannot wait for claims to expire. Each protected operation resolves live application state within the database transaction.
+- Use a trusted server connector with typed PostgreSQL commands (A) for the synthetic local pilot. A stolen login with network access can supply identities and assurance for known eligible subjects, including multiple approvers. Forced RLS limits the executor’s rows and operations. It does not authenticate the asserted human. Keep the runtime login outside protected table, namespace-helper, role-escalation and offline paths.
+- For production, choose independently verified user and action assertions (B) or a dedicated user-scoped gateway and exact operation signatures (C) if the connector must be unable to impersonate an end-user. Review trust custody, replay, gateway access and deployment compatibility. Authorizing production use of A instead requires explicit acceptance of impersonation and direct-SQL read attribution limits and tested credential containment.
+- Prove controlled invitations and mailbox-confirming OTP on the CLI pin. Accept one lease per verified provider session only after a server-observed fresh exchange. A terminal lease cannot be recreated by presenting provider credentials. Renew idle only on allowed user activity, coordinate refresh without sharing credentials with SQL, and bind sensitive step-up to a verified approved-factor challenge, the session and exact action. Values of 15 minutes access, 30 minutes idle, eight hours absolute and five minutes step-up are local candidates.
+- Sequence provider feasibility, closed storage, and reviewed commands with synthetic integration before protected routes. Keep the test-only harness outside deployment builds and configuration. Concurrency, audit attribution and institutional operations remain follow-on review.
+
+See the [connector decision](../B3_AUTHORIZATION_DESIGN.md#connector-alternatives-and-limits), [command inventory](../B3_AUTHORIZATION_DESIGN.md#proposed-b3b-command-inventory), [session contract](../B3_AUTHORIZATION_DESIGN.md#session-and-mfa-contract) and [Parts 2–3 acceptance cases](../B3_SECURITY_VERIFICATION.md#parts-23-acceptance-cases).
 
 ## Consequences
 
