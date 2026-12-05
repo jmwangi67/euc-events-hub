@@ -1,6 +1,6 @@
 # ADR 008: B3 identity and authorization boundary
 
-Status: Proposed for owner and security review
+Status: Parts 1–5 proposed for final independent security and owner review
 
 Date: 2026-12-03
 
@@ -28,12 +28,21 @@ See the [onboarding sequence](../B3_AUTHORIZATION_DESIGN.md#controlled-onboardin
 - Use a trusted server connector with typed PostgreSQL commands (A) for the synthetic local pilot. A stolen login with network access can supply identities and assurance for known eligible subjects, including multiple approvers. Forced RLS limits the executor’s rows and operations. It does not authenticate the asserted human. Keep the runtime login outside protected table, namespace-helper, role-escalation and offline paths.
 - For production, choose independently verified user and action assertions (B) or a dedicated user-scoped gateway and exact operation signatures (C) if the connector must be unable to impersonate an end-user. Review trust custody, replay, gateway access and deployment compatibility. Authorizing production use of A instead requires explicit acceptance of impersonation and direct-SQL read attribution limits and tested credential containment.
 - Prove controlled invitations and mailbox-confirming OTP on the CLI pin. Accept one lease per verified provider session only after a server-observed fresh exchange. A terminal lease cannot be recreated by presenting provider credentials. Renew idle only on allowed user activity, coordinate refresh without sharing credentials with SQL, and bind sensitive step-up to a verified approved-factor challenge, the session and exact action. Values of 15 minutes access, 30 minutes idle, eight hours absolute and five minutes step-up are local candidates.
-- Sequence provider feasibility, closed storage, and reviewed commands with synthetic integration before protected routes. Keep the test-only harness outside deployment builds and configuration. Concurrency, audit attribution and institutional operations remain follow-on review.
+- Sequence provider feasibility, closed storage, and reviewed commands with synthetic integration before protected routes. Keep the test-only harness outside deployment builds and configuration. The following Parts 4–5 contracts govern concurrency, audit and institutional operations.
 
 See the [connector decision](../B3_AUTHORIZATION_DESIGN.md#connector-alternatives-and-limits), [command inventory](../B3_AUTHORIZATION_DESIGN.md#proposed-b3b-command-inventory), [session contract](../B3_AUTHORIZATION_DESIGN.md#session-and-mfa-contract) and [Parts 2–3 acceptance cases](../B3_SECURITY_VERIFICATION.md#parts-23-acceptance-cases).
+
+## Parts 4–5 recommendations pending approval
+
+- Serialize authorization and revocation on the relevant stable keys. Acquire canonical keys in order, reread under lock and evaluate current authority at the guarded DB decision. Provider calls use reservations and final version fences outside DB transactions. Bind receipts to immutable intent, scope and actor. Commit state, receipt and success audit together and reconcile unknown outcomes before retry.
+- Count independently rostered humans, bind permissions to current workspace/account/relationship epochs, and require exact recovery clearance after a freeze. Attribute application actors, institutional operators and workloads separately. Protect retention and holds through a separately authorized procedure and reconcile authorized deletions on backup restore.
+- Use A for synthetic local testing only. Prefer a supported user-scoped gateway (C) with independently verified action evidence for production, or independent user/action assertions (B) if gateway hosting or trust is unsuitable. A production exception needs explicit institutional risk acceptance and rehearsed containment. An honest adapter releases sensitive reads after audit commit. A direct SQL caller can read then roll back the audit.
+- Complete institutional custody and handover before relying on production infrastructure. Keep future ingestion source-scoped, staging-only and independently reviewed. Support outbound subscriptions to approved public projections without inbound access to subscribers' calendars.
+
+See the [lock protocol](../B3_AUTHORIZATION_DESIGN.md#concurrency-and-authorization-timing), [retry contract](../B3_AUTHORIZATION_DESIGN.md#command-receipts-and-partial-failure), [audit and retention rules](../B3_AUTHORIZATION_DESIGN.md#audit-trail-and-data-lifecycle), [production connector gate](../B3_AUTHORIZATION_DESIGN.md#production-connector-decision) and [deterministic tests](../B3_SECURITY_VERIFICATION.md#deterministic-concurrency-protocol).
 
 ## Consequences
 
 The server must be trustworthy when attesting a request to the database. Credential separation, forced RLS, live grants, bounded execution and auditing reduce the impact of connector compromise but do not authenticate each actor independently at PostgreSQL. B3b must exercise the real identity, transaction and reset boundaries before B3c attaches protected routes. Owner and institutional decisions remain open.
 
-See the [design and permissions matrix](../B3_AUTHORIZATION_DESIGN.md) and [security verification plan](../B3_SECURITY_VERIFICATION.md). This ADR authorizes review of the architecture. Implementation, production identity enablement and privilege changes require separate approval.
+See the [design and permissions matrix](../B3_AUTHORIZATION_DESIGN.md) and [security verification plan](../B3_SECURITY_VERIFICATION.md). The reconciled proposal is ready for final independent review. Approve implementation stages separately in dependency order. Production remains gated on the connector choice, provider freshness, custody and institutional privacy decisions.
