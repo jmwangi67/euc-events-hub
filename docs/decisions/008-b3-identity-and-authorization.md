@@ -1,6 +1,6 @@
 # ADR 008: B3 identity and authorization boundary
 
-Status: Parts 1–5 proposed for final independent security and owner review
+Status: Independently reviewed proposal, pending owner decision
 
 Date: 2026-12-03
 
@@ -19,7 +19,7 @@ The [B1 public provider](../B1_DATA_BOUNDARY.md) serves the calendar and organiz
 
 - Controlled onboarding starts with verifiable authorization to invite a particular recipient. Mailbox proof and provider authentication precede binding the stable issuer and subject, consuming the invitation and opening a pending affiliation case atomically. Scoped independent verification precedes a membership request. Approval and explicit time-limited capabilities are separate decisions. Mailbox domain or matching addresses carry no authority.
 - Prefer three named institutional stewards for ordinary continuity and individually assigned, time-limited student authority. Each routine authority change needs two distinct current non-target approvals. Freeze the affected decision when that count is unavailable. One or zero usable stewards freezes ordinary authority changes. A verified emergency step can suspend another account and reduce quorum.
-- Allow independently authorized offline recovery for an evidenced deficit with no safe timely ordinary repair, or a containment freeze requiring offline repair. Use two independent institutional authorizers, named execution and a one-time audited repair. Bootstrap the initial roster offline once. Confirm the staffing, identity evidence, expirations and escalation rules with the owner and institutional custodians.
+- Allow independently authorized offline recovery for an evidenced deficit with no safe timely ordinary repair, or a containment freeze requiring independent review before clearance. Use two independent institutional authorizers, named execution and a one-time audited repair. Bootstrap the initial roster offline once. An intact roster may need a recorded no-change containment review before two eligible stewards can clear a freeze. Confirm the staffing, identity evidence, expirations and escalation rules with the owner and institutional custodians.
 
 See the [onboarding sequence](../B3_AUTHORIZATION_DESIGN.md#controlled-onboarding), [stewardship and recovery rules](../B3_AUTHORIZATION_DESIGN.md#revocation-approvals-and-continuity) and [Part 1 acceptance cases](../B3_SECURITY_VERIFICATION.md#part-1-acceptance-cases).
 
@@ -45,4 +45,4 @@ See the [lock protocol](../B3_AUTHORIZATION_DESIGN.md#concurrency-and-authorizat
 
 The server must be trustworthy when attesting a request to the database. Credential separation, forced RLS, live grants, bounded execution and auditing reduce the impact of connector compromise but do not authenticate each actor independently at PostgreSQL. B3b must exercise the real identity, transaction and reset boundaries before B3c attaches protected routes. Owner and institutional decisions remain open.
 
-See the [design and permissions matrix](../B3_AUTHORIZATION_DESIGN.md) and [security verification plan](../B3_SECURITY_VERIFICATION.md). The reconciled proposal is ready for final independent review. Approve implementation stages separately in dependency order. Production remains gated on the connector choice, provider freshness, custody and institutional privacy decisions.
+See the [design and permissions matrix](../B3_AUTHORIZATION_DESIGN.md) and [security verification plan](../B3_SECURITY_VERIFICATION.md). The final review narrowed the pilot to 25 callable names. Idle renewal belongs inside a qualifying command. Offline bootstrap establishes the first bindings, and only a separate dual stewardship vote can release reviewed containment. The owner can now decide whether to adopt the documentation and separately authorize B3b.1. Approve implementation stages separately in dependency order. Production remains gated on the connector choice, provider freshness, custody and institutional privacy decisions.
