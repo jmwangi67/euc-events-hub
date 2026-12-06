@@ -47,6 +47,16 @@ export function verifyNetwork(mappings, listeners) {
   }
 }
 
+export function startupDiagnostic(stderr) {
+  if (stderr.includes("failed to read signing keys"))
+    return "signing key file could not be read";
+  if (stderr.includes("no signing key found"))
+    return "GoTrue could not select a signing key";
+  if (stderr.includes("container is not ready"))
+    return "a lab service did not reach readiness";
+  return "";
+}
+
 export async function withStack(cli, verifyAuth) {
   if (process.platform !== "win32")
     throw new Error(
@@ -89,23 +99,10 @@ export async function withStack(cli, verifyAuth) {
       windowsHide: true,
     });
     if (result.status !== 0) {
-      // Only include narrowly selected startup diagnostics. Status and inspect
-      // can return credentials and never contribute raw output to an error.
+      // CLI output can contain credentials. Emit fixed messages only.
       const detail =
-        label === "Supabase start" && result.stderr
-          ? result.stderr
-              .split(/\r?\n/)
-              .filter(
-                (line) =>
-                  line.length < 300 &&
-                  /error|fail|invalid|unhealthy|cannot|unable|unsupported|timeout/i.test(
-                    line.trim(),
-                  ),
-              )
-              .slice(-10)
-              .map((line) => line.replace(/[\w.-]{24,}/g, "[redacted]"))
-              .join(" ")
-              .trim()
+        label === "Supabase start"
+          ? startupDiagnostic(result.stderr ?? "")
           : "";
       throw new Error(
         label +
@@ -219,11 +216,7 @@ export async function withStack(cli, verifyAuth) {
     use: "sig",
     key_ops: ["sign"],
   };
-  writeFileSync(
-    join(configDir, "signing-keys.json"),
-    JSON.stringify([signingKey]),
-    { flag: "wx" },
-  );
+  const signingKeyPath = join(configDir, "signing-keys.json");
 
   let networkId;
   function inspectOwned() {
@@ -277,6 +270,7 @@ export async function withStack(cli, verifyAuth) {
   }
 
   try {
+    writeFileSync(signingKeyPath, JSON.stringify([signingKey]), { flag: "wx" });
     networkId = docker(
       "network",
       "create",
@@ -412,7 +406,12 @@ export async function withStack(cli, verifyAuth) {
     );
     if (!/^17\./.test(pg)) throw new Error("Expected PostgreSQL 17");
     console.log("PostgreSQL " + pg);
-    const status = JSON.parse(supabase("status", "--output", "json"));
+    let status;
+    try {
+      status = JSON.parse(supabase("status", "--output", "json"));
+    } catch {
+      throw new Error("Could not read JSON status from the local Supabase CLI");
+    }
     if (
       status.JWT_SECRET !== env.SUPABASE_AUTH_JWT_SECRET ||
       status.SECRET_KEY !== env.SUPABASE_AUTH_SECRET_KEY ||
@@ -424,49 +423,54 @@ export async function withStack(cli, verifyAuth) {
     }
     await verifyAuth(status, signingKey.kid);
   } finally {
-    if (/^[a-f0-9]{64}$/.test(networkId ?? "")) {
-      try {
-        const containers = inspectOwned();
-        for (const container of containers) {
-          if (container.State.Running)
-            docker("stop", "--time", "5", container.Id);
-        }
-        verifyMounts(containers);
-        const volumes = projectVolumes();
-        if (volumes.some((volume) => !volumeNames.has(volume)))
-          throw new Error("Unrecognized project volume");
-        for (const container of containers) docker("rm", container.Id);
-        for (const volume of volumes) {
-          const info = JSON.parse(docker("volume", "inspect", volume))[0];
-          if (
-            info.Driver !== "local" ||
-            info.Labels?.["com.supabase.cli.project"] !== project
-          ) {
-            throw new Error("Unrecognized project volume ownership");
+    try {
+      if (/^[a-f0-9]{64}$/.test(networkId ?? "")) {
+        try {
+          const containers = inspectOwned();
+          for (const container of containers) {
+            if (container.State.Running)
+              docker("stop", "--time", "5", container.Id);
           }
-          docker("volume", "rm", volume);
+          verifyMounts(containers);
+          const volumes = projectVolumes();
+          if (volumes.some((volume) => !volumeNames.has(volume)))
+            throw new Error("Unrecognized project volume");
+          for (const container of containers) docker("rm", container.Id);
+          for (const volume of volumes) {
+            const info = JSON.parse(docker("volume", "inspect", volume))[0];
+            if (
+              info.Driver !== "local" ||
+              info.Labels?.["com.supabase.cli.project"] !== project
+            ) {
+              throw new Error("Unrecognized project volume ownership");
+            }
+            docker("volume", "rm", volume);
+          }
+          docker("network", "rm", networkId);
+          if (
+            projectContainers().length ||
+            projectVolumes().length ||
+            listeners().length
+          ) {
+            throw new Error("Lab resources still present after cleanup");
+          }
+          console.log(
+            "Cleanup verified: no lab containers, volumes, network or listeners",
+          );
+        } catch (error) {
+          throw new Error("Cleanup stopped for review: " + error.message, {
+            cause: error,
+          });
         }
-        docker("network", "rm", networkId);
-        if (
-          projectContainers().length ||
-          projectVolumes().length ||
-          listeners().length
-        ) {
-          throw new Error("Lab resources still present after cleanup");
-        }
-        console.log(
-          "Cleanup verified: no lab containers, volumes, network or listeners",
-        );
-      } catch (error) {
-        throw new Error("Cleanup stopped for review: " + error.message, {
-          cause: error,
-        });
       }
+      // This is the specific newly created directory, never a supplied path.
+      if (dirname(lab) !== home || !lab.startsWith(join(home, "b3b1-"))) {
+        throw new Error("Unexpected generated workspace path");
+      }
+      rmSync(lab, { recursive: true, force: true });
+    } finally {
+      // Remove the key even when Docker ownership checks leave resources for review.
+      rmSync(signingKeyPath, { force: true });
     }
-    // This is the specific newly created directory, never a supplied path.
-    if (dirname(lab) !== home || !lab.startsWith(join(home, "b3b1-"))) {
-      throw new Error("Unexpected generated workspace path");
-    }
-    rmSync(lab, { recursive: true, force: true });
   }
 }

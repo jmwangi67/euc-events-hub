@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { verifyNetwork } from "./stack.mjs";
+import { startupDiagnostic, verifyNetwork } from "./stack.mjs";
 
 const valid = [
   { HostIp: "127.0.0.1", HostPort: "56321" },
@@ -37,4 +37,17 @@ test("rejects missing, extra or unsafe host listeners", () => {
       ]),
     /unsafe/i,
   );
+});
+
+test("startup diagnostics never repeat CLI output", () => {
+  const canary = "synthetic-credential-canary";
+  assert.equal(
+    startupDiagnostic("failed to read signing keys: " + canary),
+    "signing key file could not be read",
+  );
+  assert.equal(
+    startupDiagnostic("fatal: no signing key found " + canary),
+    "GoTrue could not select a signing key",
+  );
+  assert.equal(startupDiagnostic("invalid value " + canary), "");
 });
