@@ -19,7 +19,7 @@ const window = { start: "2026-08-01", end: "2027-10-01" };
 it("publishes one occurrence per reviewed exam and no private source metadata", async () => {
   const { curriculum, publicExams, events, externalEvents } =
     await readCalendar({
-      window,
+      window: { ...window, end: "2027-01-01" },
     });
   const claims = publicExams!.exams.flatMap((item) => item.claims);
   expect(new Set(publicExams!.exams.map((item) => item.id)).size).toBe(84);

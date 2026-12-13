@@ -33,6 +33,9 @@ export function stagedExamCalendarItems(
       exam.title ??
       `Academic Exam ${[...new Set(exam.claims.map((claim) => claim.courseId))].join(" / ")}${designation ? ` · ${designation}` : ""}`;
     for (const [index, claim] of exam.claims.entries()) {
+      const spring =
+        claim.termId === "spring-2027" &&
+        claim.publicationStatus === "approved-for-public";
       const timed = claim.timing.kind === "timed" ? claim.timing : null;
       const reported = reportedDates(claim.timing).sort();
       const contiguous = reported.every(
@@ -91,7 +94,9 @@ export function stagedExamCalendarItems(
               start: timed.start,
               end: timed.end,
             })
-          : segment.start;
+          : spring
+            ? "Date only"
+            : segment.start;
         const category = `${dateDescription} · ${status}${exam.scheduleOrderNumber ? " · Numbered in schedule order" : ""} · ${claim.publicationStatus.replaceAll("-", " ")}`;
         const id = `staged:${exam.id}:${index}:${segment.start}`;
         items.set(key, {
@@ -120,13 +125,15 @@ export function stagedExamCalendarItems(
                 ? undefined
                 : `Reported dates: ${dateLabel}${possibleDates(claim.timing).length ? ` · ${possibleDates(claim.timing).length} additional possible date(s)` : ""}`,
             timeLabel,
-            listTimes: timed
-              ? listEventTimes({
-                  allDay: false,
-                  start: timed.start,
-                  end: timed.end,
-                })
-              : [segment.possible ? "Possible date" : "Time unknown"],
+            listTimes: spring
+              ? []
+              : timed
+                ? listEventTimes({
+                    allDay: false,
+                    start: timed.start,
+                    end: timed.end,
+                  })
+                : [segment.possible ? "Possible date" : "Time unknown"],
             reviewLabel: publicCard
               ? `${title}. ${timed ? timeLabel : `${formatAllDayDate(segment.start)} · Time unknown`}. ${warning ? `${warning}. ` : ""}Open exam details.`
               : `${title}. ${timeLabel}. ${category}. ${claim.designation ?? "Exam designation not supplied"}. ${dataset.termId}. One canonical exam; date options are not separate examinations. Open ${claim.publicationStatus === "approved-for-public" ? "exam details" : "exam review details"}.`,

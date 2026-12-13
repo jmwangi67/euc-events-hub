@@ -11,7 +11,7 @@ test("public routes ignore the fixture flag and return curated calendar data", a
     });
     expect(response.ok()).toBe(true);
     const data = await response.json();
-    expect(data.publicExams.exams).toHaveLength(84);
+    expect(data.publicExams.exams).toHaveLength(147);
     expect(data.events.length).toBeGreaterThan(25);
     expect(data.externalEvents.length).toBeGreaterThan(35);
     expect(JSON.stringify(data)).not.toMatch(
@@ -368,3 +368,74 @@ test("the EUC and career filters surface both owner-supplied events across major
     await expect(dialog).not.toContainText("Estimated end");
   }
 });
+
+for (const width of [1440, 390]) {
+  test.describe("Spring dates at " + width, () => {
+    test.use({
+      viewport: { width, height: 950 },
+      timezoneId: width === 390 ? "Asia/Tokyo" : "America/Los_Angeles",
+    });
+    test("shows distinct sittings, course and section details without clock rows", async ({
+      page,
+    }) => {
+      await page.goto("/?date=2027-03-02&view=listMonth");
+      const dialog = page.getByRole("dialog");
+      const section = page.getByRole("button", {
+        name: /^CHEM 202[.]002 Exam 2/,
+      });
+      await expect(section).toHaveAccessibleName(/Mar 2, 2027.*Time unknown/);
+      await expect(
+        section.locator(".list-event-times,.event-location"),
+      ).toHaveCount(0);
+      await section.click();
+      await expect(dialog).toContainText("Section 002");
+      await expect(dialog).toContainText("Fundamentals of Organic Chemistry I");
+      await expect(dialog).toContainText("instructor or syllabus");
+      await expect(dialog).not.toContainText(/All day|[0-9]:[0-9]|estimated/i);
+      await page.keyboard.press("Escape");
+      const math = page.getByRole("button", { name: /^MATH 110 Exam 2/ });
+      await expect(math).toHaveCount(2);
+      await math.first().click();
+      await expect(dialog).toContainText("Different section sittings");
+      for (const date of ["Feb 23", "Feb 24", "Mar 4", "Mar 5"])
+        await expect(dialog).toContainText(date + ", 2027");
+      await page.keyboard.press("Escape");
+      await page.goto("/?date=2027-03-17&view=dayGridMonth&q=PHYS%20214");
+      const physics = page.getByRole("button", { name: /^PHYS 214 Exam 1/ });
+      await expect(physics).toHaveAccessibleName(/Mar 17, 2027/);
+      if (width === 1440)
+        await page.getByRole("button", { name: "Week", exact: true }).click();
+      else await expect(page.locator(".fc-listMonth-view")).toBeVisible();
+      await expect(physics).toBeVisible();
+      await page.getByRole("button", { name: "Day", exact: true }).click();
+      await expect(physics.locator(".all-day-card")).toBeVisible();
+      await expect(physics.locator(".card-first-line")).toHaveCount(0);
+    });
+    test("planner keeps section dates visible and year relevance independent", async ({
+      page,
+    }) => {
+      await page.goto("/planner?date=2027-02-15");
+      const math = page.getByRole("button", { name: /^MATH 220 Exam 1/ });
+      await expect(math.first()).toBeVisible();
+      if (width === 1440) {
+        await page.getByRole("button", { name: "1 Week", exact: true }).click();
+        await expect(math).toHaveCount(2);
+      }
+      await page.getByRole("button", { name: "Day", exact: true }).click();
+      await expect(math).toHaveCount(1);
+      await page.getByRole("button", { name: "List", exact: true }).click();
+      await expect(math).toHaveCount(2);
+      await openPlannerChoices(page);
+      await page
+        .getByLabel("Architectural Engineering (AE)", { exact: true })
+        .check();
+      await page
+        .getByRole("button", { name: "Underclassmen", exact: true })
+        .click();
+      await math.first().click();
+      await expect(page.getByRole("dialog")).toContainText(
+        "Selected major and typical year",
+      );
+    });
+  });
+}

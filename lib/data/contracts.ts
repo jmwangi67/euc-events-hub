@@ -65,9 +65,34 @@ const publicExamSchema = stagedExamDatasetSchema.shape.exams.element.extend({
   title: z.string().min(1),
   scheduleOrderNumber: z.number().int().positive().optional(),
 });
-const publicExamDatasetSchema = stagedExamDatasetSchema.safeExtend({
-  exams: publicExamSchema.array().max(10000),
-});
+// Validate the combined public response without relaxing single-term staging.
+const publicExamDatasetSchema = z
+  .strictObject({
+    ...stagedExamDatasetSchema.shape,
+    termId: z.literal("multiple"),
+    exams: publicExamSchema.array().max(10000),
+  })
+  .refine(({ sources, exams }) => {
+    const ids = new Set(sources.map((source) => source.id));
+    return (
+      ids.size === sources.length &&
+      sources.every((s) => s.permissions.public) &&
+      new Set(exams.map((e) => e.id)).size === exams.length &&
+      exams.every((exam) =>
+        exam.claims.every(
+          (c) =>
+            c.publicationStatus === "approved-for-public" &&
+            ids.has(c.sourceId) &&
+            c.sourceId.startsWith(c.termId + "-") &&
+            c.termId === exam.claims[0].termId &&
+            (c.termId === "fall-2026" ||
+              (c.termId === "spring-2027" &&
+                (c.timing.kind === "date-only" ||
+                  c.timing.kind === "date-options"))),
+        ),
+      )
+    );
+  }, "Invalid public exam sources, identities or timing");
 export type PublicExam = z.infer<typeof publicExamSchema>;
 
 export const calendarDataSchema = z

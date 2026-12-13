@@ -28,6 +28,8 @@ export function CalendarItemContent({
     : (p.listTimes as string[]).map((label) =>
         label === "Next day" && !info.isStart ? "From prev day" : label,
       );
+  const showTime =
+    times.some(Boolean) && !(external?.dateWide && !external.timeKnown);
   const identity = external ? externalScopeLabel(external.scope) : null;
   const clocks = (
     <>
@@ -67,17 +69,18 @@ export function CalendarItemContent({
       className={`calendar-event-content ${grid && p.compactGrid ? "compact-card" : ""} ${mobile ? "mobile-list-content" : ""}`}
     >
       {mobile ? title : null}
-      {!(grid && external?.dateWide && !external.timeKnown) && (
-        <span
-          className={
-            info.view.type.startsWith("list")
-              ? "list-event-times"
-              : "event-time"
-          }
-        >
-          {clocks}
-        </span>
-      )}
+      {times.some(Boolean) &&
+        !(grid && external?.dateWide && !external.timeKnown) && (
+          <span
+            className={
+              info.view.type.startsWith("list")
+                ? "list-event-times"
+                : "event-time"
+            }
+          >
+            {clocks}
+          </span>
+        )}
       {!mobile ? title : null}
       {identity && <span className="compact-identity">{identity}</span>}
       {(p.category || p.synthetic) && (
@@ -92,7 +95,6 @@ export function CalendarItemContent({
     </span>
   );
   if (compact) {
-    const showTime = !(external?.dateWide && !external.timeKnown);
     return (
       <span
         className={`calendar-event-content ${hourly ? "hourly-card" : headerCard ? "all-day-card" : "month-card"}`}
