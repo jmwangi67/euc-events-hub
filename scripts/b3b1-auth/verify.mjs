@@ -1,3 +1,9 @@
+import {
+  LabError,
+  diagnostic,
+  tokenPart,
+  assertContinuity,
+} from "./evidence.mjs";
 import { createHmac, randomBytes } from "node:crypto";
 import { request } from "node:http";
 import { isAbsolute } from "node:path";
@@ -10,7 +16,7 @@ const mail = "http://127.0.0.1:56324";
 const suffix = randomBytes(5).toString("hex") + "@euc-auth.test";
 const uuid = /^[\da-f]{8}-(?:[\da-f]{4}-){3}[\da-f]{12}$/i;
 const check = (condition, message) => {
-  if (!condition) throw new Error(message);
+  if (!condition) throw new LabError(message);
 };
 
 function json(origin, path, method, headers, body) {
@@ -22,7 +28,7 @@ function json(origin, path, method, headers, body) {
       response.on("data", (chunk) => {
         data += chunk;
         if (data.length > 1024 * 1024)
-          req.destroy(new Error("Oversized local API response"));
+          req.destroy(new LabError("Oversized local API response"));
       });
       response.on("error", reject);
       response.on("end", () => {
@@ -33,13 +39,15 @@ function json(origin, path, method, headers, body) {
           });
         } catch {
           reject(
-            new Error("Expected JSON from local API " + path.split("?")[0]),
+            new LabError(
+              "Invalid local API JSON. Check the Auth and Mailpit services.",
+            ),
           );
         }
       });
     });
     req.on("error", reject);
-    req.on("timeout", () => req.destroy(new Error("Local API timed out")));
+    req.on("timeout", () => req.destroy(new LabError("Local API timed out")));
     req.end(body === undefined ? undefined : JSON.stringify(body));
   });
 }
@@ -74,7 +82,7 @@ async function readCode(recipient, subject, excluded = "") {
     }
     await delay(400);
   }
-  throw new Error("Expected synthetic mail never arrived");
+  throw new LabError("Expected synthetic mail never arrived");
 }
 
 function totpCode(secret) {
@@ -120,22 +128,16 @@ async function verify(status, expectedSigningKey) {
       },
       body,
     );
-    const code = [result.body?.error_code, result.body?.code].find(
-      (v) => typeof v === "string" && /^[a-z_]{1,65}$/.test(v),
-    );
     check(
       expected.includes(result.status),
       method +
-        " " +
-        path.split("?")[0].replace(uuid, "{id}") +
-        " returned " +
-        result.status +
-        (code ? " (" + code + ")" : ""),
+        " local Auth request returned unexpected HTTP status " +
+        result.status,
     );
     return result.body;
   }
 
-  async function identity(exchange, session, aal) {
+  async function identity(exchange, expected, aal) {
     const token = exchange?.access_token;
     check(
       typeof token === "string" && token.split(".").length === 3,
@@ -144,16 +146,12 @@ async function verify(status, expectedSigningKey) {
     const user = await auth("/user", { method: "GET", token });
     // Read claims only from the exact token accepted by the local provider.
     const [encodedHeader, encodedClaims] = token.split(".");
-    const header = JSON.parse(
-      Buffer.from(encodedHeader, "base64url").toString("utf8"),
-    );
+    const header = tokenPart(encodedHeader);
     check(
       header.alg === "ES256" && header.kid === expectedSigningKey,
       "Provider did not use the generated lab signing key",
     );
-    const claims = JSON.parse(
-      Buffer.from(encodedClaims, "base64url").toString("utf8"),
-    );
+    const claims = tokenPart(encodedClaims);
     check(
       claims.iss === issuer &&
         claims.aud === "authenticated" &&
@@ -164,11 +162,12 @@ async function verify(status, expectedSigningKey) {
         !user.is_anonymous &&
         user.email_confirmed_at &&
         claims.aal === aal &&
-        claims.exp - claims.iat === 900 &&
-        (!session || session === claims.session_id),
+        claims.exp - claims.iat === 900,
       "Provider identity, session, assurance or lifetime disagrees with the lab profile",
     );
-    return { user, session: claims.session_id };
+    const current = { subject: user.id, session: claims.session_id };
+    if (expected) assertContinuity(expected, current);
+    return { user, ...current };
   }
 
   async function inviteAndConfirm(email, wrongRecipient) {
@@ -204,7 +203,7 @@ async function verify(status, expectedSigningKey) {
     return { accepted, first, invite };
   }
 
-  async function enrollAndVerify(exchange, session, checkReplay) {
+  async function enrollAndVerify(exchange, expected, checkReplay) {
     const factor = await auth("/factors", {
       token: exchange.access_token,
       body: { factor_type: "totp", friendly_name: "Synthetic steward" },
@@ -230,7 +229,7 @@ async function verify(status, expectedSigningKey) {
       token: exchange.access_token,
       body: challengeInput,
     });
-    const elevated = await identity(steppedUp, session, "aal2");
+    const elevated = await identity(steppedUp, expected, "aal2");
     check(
       elevated.user.factors?.some(
         (item) =>
@@ -287,16 +286,17 @@ async function verify(status, expectedSigningKey) {
     body: { email, token: otp.code, type: "email" },
     expected: [400, 403, 422],
   });
+  const binding = { subject: first.subject, session: second.session };
   const rotated = await auth("/token?grant_type=refresh_token", {
     body: { refresh_token: fresh.refresh_token },
   });
-  await identity(rotated, second.session, "aal1");
+  await identity(rotated, binding, "aal1");
   check(
     rotated.refresh_token && rotated.refresh_token !== fresh.refresh_token,
     "Provider did not rotate the refresh credential",
   );
   console.log(
-    "PASS returning OTP opened a new session; replay denied; refresh rotated credentials on the same session",
+    "PASS returning OTP opened a new session; replay denied; refresh rotated credentials with unchanged subject and session",
   );
 
   await auth("/logout?scope=local", {
@@ -308,18 +308,14 @@ async function verify(status, expectedSigningKey) {
     token: accepted.access_token,
     expected: [401, 403],
   });
-  await identity(rotated, second.session, "aal1");
+  await identity(rotated, binding, "aal1");
   console.log(
     "PASS provider logout invalidated one session and preserved the other",
   );
 
-  const { factor, steppedUp } = await enrollAndVerify(
-    rotated,
-    second.session,
-    true,
-  );
+  const { factor, steppedUp } = await enrollAndVerify(rotated, binding, true);
   console.log(
-    "PASS provider TOTP verified the expected factor and session; used challenge denied",
+    "PASS provider TOTP verified the expected factor, subject and session at AAL2; used challenge denied",
   );
 
   const roster = [
@@ -329,7 +325,7 @@ async function verify(status, expectedSigningKey) {
     const { accepted, first } = await inviteAndConfirm(
       "steward-" + index + "-" + suffix,
     );
-    const { factor } = await enrollAndVerify(accepted, first.session, false);
+    const { factor } = await enrollAndVerify(accepted, first, false);
     roster.push({
       subject: first.user.id,
       session: first.session,
@@ -363,7 +359,7 @@ async function verify(status, expectedSigningKey) {
     token: admin,
     body: { ban_duration: "none" },
   });
-  await identity(steppedUp, second.session, "aal2");
+  await identity(steppedUp, binding, "aal2");
   await auth("/factors/" + factor.id, {
     method: "DELETE",
     token: steppedUp.access_token,
@@ -371,13 +367,13 @@ async function verify(status, expectedSigningKey) {
   const downgraded = await auth("/token?grant_type=refresh_token", {
     body: { refresh_token: steppedUp.refresh_token },
   });
-  const remaining = await identity(downgraded, second.session, "aal1");
+  const remaining = await identity(downgraded, binding, "aal1");
   check(
     !remaining.user.factors?.some((item) => item.id === factor.id),
     "Removed factor remained visible",
   );
   console.log(
-    "PASS factor removal removed the approved factor and refresh reported AAL1",
+    "PASS removed factor absent; refresh reported AAL1 with unchanged subject and session",
   );
   await auth(target, { method: "DELETE", token: admin });
   await auth("/user", {
@@ -402,6 +398,6 @@ try {
   await withStack(cli, verify);
 } catch (error) {
   // Assertions use coarse, controlled messages. Never dump responses or token-bearing objects.
-  console.error("B3b.1 failed:", error.message);
+  console.error("B3b.1 failed:", diagnostic(error));
   process.exitCode = 1;
 }

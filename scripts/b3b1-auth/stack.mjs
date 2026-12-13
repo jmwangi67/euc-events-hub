@@ -1,3 +1,4 @@
+import { LabError, diagnostic, readJson } from "./evidence.mjs";
 import { generateKeyPairSync, randomBytes, randomUUID } from "node:crypto";
 import { spawnSync } from "node:child_process";
 import {
@@ -29,7 +30,9 @@ const inRange = (port) => port >= 56320 && port <= 56329;
 export function verifyNetwork(mappings, listeners) {
   const check = (address, port) => {
     if (!loopback(address) || !inRange(port)) {
-      throw new Error("Unsafe network endpoint " + address + ":" + port);
+      throw new LabError(
+        "Unsafe network endpoint. Check Docker loopback bindings.",
+      );
     }
     return address + ":" + port;
   };
@@ -43,7 +46,7 @@ export function verifyNetwork(mappings, listeners) {
     expected.size !== actual.size ||
     [...expected].some((entry) => !actual.has(entry))
   ) {
-    throw new Error("Docker mappings and host listeners disagree");
+    throw new LabError("Docker mappings and host listeners disagree");
   }
 }
 
@@ -59,7 +62,7 @@ export function startupDiagnostic(stderr) {
 
 export async function withStack(cli, verifyAuth) {
   if (process.platform !== "win32")
-    throw new Error(
+    throw new LabError(
       "This feasibility runner verifies Windows Docker Desktop listeners.",
     );
   const home = join(root, "work");
@@ -104,18 +107,17 @@ export async function withStack(cli, verifyAuth) {
         label === "Supabase start"
           ? startupDiagnostic(result.stderr ?? "")
           : "";
-      throw new Error(
+      throw new LabError(
         label +
           " failed (exit " +
-          (result.status ?? result.error?.code ?? "unknown") +
+          (result.status ?? "unknown") +
           ")" +
           (detail ? ": " + detail : ""),
       );
     }
     return result.stdout.trim();
   }
-  const docker = (...args) =>
-    run("docker", args, "Docker " + args.slice(0, 2).join(" "));
+  const docker = (...args) => run("docker", args, "Docker " + args[0]);
   const supabase = (operation, ...args) =>
     run(
       cli,
@@ -137,16 +139,17 @@ export async function withStack(cli, verifyAuth) {
     )?.[1];
     const command =
       "$ErrorActionPreference='Stop'; $rows=@(Get-NetTCPConnection -State Listen | Where-Object { $_.LocalPort -ge 56320 -and $_.LocalPort -le 56329 } | Select-Object LocalAddress,LocalPort); ConvertTo-Json -InputObject $rows -Compress";
-    return JSON.parse(
+    return readJson(
       run(
         join(systemRoot, "System32/WindowsPowerShell/v1.0/powershell.exe"),
         ["-NoProfile", "-NonInteractive", "-Command", command],
         "Windows TCP listener inspection",
       ),
+      "Invalid Windows listener inspection JSON",
     );
   }
 
-  const engine = JSON.parse(docker("info", "--format", "{{json .}}"));
+  const engine = readJson(docker("info", "--format", "{{json .}}"));
   const disk = statfsSync(lab);
   const vmFreeKiB = Number(
     lines(
@@ -173,19 +176,19 @@ export async function withStack(cli, verifyAuth) {
     Math.min(disk.bavail * disk.bsize, vmFreeKiB * 1024) < 20 * 1024 ** 3 ||
     engine.MemTotal < 4 * 1024 ** 3
   ) {
-    throw new Error(
+    throw new LabError(
       "Preflight needs Linux Docker, 20 GiB free host and VM storage, and 4 GiB Docker memory capacity.",
     );
   }
   if (supabase("--version") !== "2.122.0")
-    throw new Error("Expected Supabase CLI 2.122.0");
+    throw new LabError("Expected Supabase CLI 2.122.0");
   if (
     listeners().length ||
     projectContainers().length ||
     projectVolumes().length ||
     list("network").includes(network)
   ) {
-    throw new Error(
+    throw new LabError(
       "Lab ports or Docker identities already in use. No existing resources adopted.",
     );
   }
@@ -220,7 +223,7 @@ export async function withStack(cli, verifyAuth) {
 
   let networkId;
   function inspectOwned() {
-    const bridge = JSON.parse(docker("network", "inspect", networkId))[0];
+    const bridge = readJson(docker("network", "inspect", networkId))[0];
     if (
       bridge.Name !== network ||
       bridge.Driver !== "bridge" ||
@@ -228,11 +231,11 @@ export async function withStack(cli, verifyAuth) {
       bridge.Options?.["com.docker.network.bridge.host_binding_ipv4"] !==
         "127.0.0.1"
     ) {
-      throw new Error("Unexpected lab network identity");
+      throw new LabError("Unexpected lab network identity");
     }
     const names = projectContainers();
     if (!names.length) return [];
-    const containers = JSON.parse(docker("inspect", ...names));
+    const containers = readJson(docker("inspect", ...names));
     for (const container of containers) {
       const validName = [...services.keys()].some(
         (key) => container.Name === "/" + name(key),
@@ -245,7 +248,7 @@ export async function withStack(cli, verifyAuth) {
           networkId ||
         Object.keys(container.NetworkSettings.Networks).length !== 1
       ) {
-        throw new Error("Unrecognized project container identity");
+        throw new LabError("Unrecognized project container identity");
       }
     }
     return containers;
@@ -263,7 +266,7 @@ export async function withStack(cli, verifyAuth) {
           !(mount.Type === "volume" && volumeNames.has(mount.Name)) &&
           !underLab
         ) {
-          throw new Error("Project container has an unexpected mount");
+          throw new LabError("Project container has an unexpected mount");
         }
       }
     }
@@ -283,7 +286,7 @@ export async function withStack(cli, verifyAuth) {
       network,
     );
     if (!/^[a-f0-9]{64}$/.test(networkId))
-      throw new Error("Invalid lab network ID");
+      throw new LabError("Invalid lab network ID");
 
     // The CLI uses a blank host IP. Check those same publication defaults with
     // cached, credential-free content before letting the CLI start services.
@@ -305,11 +308,11 @@ export async function withStack(cli, verifyAuth) {
     );
     try {
       docker("start", probe);
-      const probePorts = JSON.parse(
+      const probePorts = readJson(
         docker("inspect", "--format", "{{json .NetworkSettings.Ports}}", probe),
       );
       if (!probePorts["8080/tcp"]?.length)
-        throw new Error("Loopback probe did not publish its port");
+        throw new LabError("Loopback probe did not publish its port");
       const windows = listeners();
       verifyNetwork(probePorts["8080/tcp"], windows);
       console.log("Probe", JSON.stringify({ mappings: probePorts, windows }));
@@ -336,7 +339,7 @@ export async function withStack(cli, verifyAuth) {
         container.State.Health?.Status !== "healthy" ||
         !container.Config.Image.endsWith("/" + imageSuffix)
       ) {
-        throw new Error("Expected healthy pinned service: " + service);
+        throw new LabError("Expected healthy pinned service: " + service);
       }
       const mapped = Object.entries(container.NetworkSettings.Ports).filter(
         ([, value]) => value?.length,
@@ -347,10 +350,10 @@ export async function withStack(cli, verifyAuth) {
           values.some((value) => Number(value.HostPort) !== required[key]),
         )
       ) {
-        throw new Error("Unexpected published port for service " + service);
+        throw new LabError("Unexpected published port for service " + service);
       }
       published.push(...mapped.flatMap(([, values]) => values));
-      const digests = JSON.parse(
+      const digests = readJson(
         docker(
           "image",
           "inspect",
@@ -360,7 +363,7 @@ export async function withStack(cli, verifyAuth) {
         ),
       );
       if (!digests?.length)
-        throw new Error("Resolved image digest unavailable for " + service);
+        throw new LabError("Resolved image digest unavailable for " + service);
       console.log(
         "Service",
         JSON.stringify({
@@ -388,7 +391,7 @@ export async function withStack(cli, verifyAuth) {
     };
     for (const [key, value] of Object.entries(expectedAuthConfig)) {
       if (!auth.Config.Env.includes(key + "=" + value))
-        throw new Error("Unexpected effective Auth setting: " + key);
+        throw new LabError("Unexpected effective Auth setting: " + key);
     }
     console.log(
       "Auth profile verified: signup closed, confirmation required, Mailpit SMTP and TOTP enabled",
@@ -404,20 +407,23 @@ export async function withStack(cli, verifyAuth) {
       "-Atqc",
       "SHOW server_version",
     );
-    if (!/^17\./.test(pg)) throw new Error("Expected PostgreSQL 17");
-    console.log("PostgreSQL " + pg);
+    const version = /^17[.]\d+\b/.exec(pg);
+    if (!version) throw new LabError("Expected PostgreSQL 17");
+    console.log("PostgreSQL " + version[0]);
     let status;
     try {
-      status = JSON.parse(supabase("status", "--output", "json"));
+      status = readJson(supabase("status", "--output", "json"));
     } catch {
-      throw new Error("Could not read JSON status from the local Supabase CLI");
+      throw new LabError(
+        "Could not read JSON status from the local Supabase CLI",
+      );
     }
     if (
       status.JWT_SECRET !== env.SUPABASE_AUTH_JWT_SECRET ||
       status.SECRET_KEY !== env.SUPABASE_AUTH_SECRET_KEY ||
       status.PUBLISHABLE_KEY !== env.SUPABASE_AUTH_PUBLISHABLE_KEY
     ) {
-      throw new Error(
+      throw new LabError(
         "Resolved Auth credentials do not match generated lab credentials",
       );
     }
@@ -434,15 +440,15 @@ export async function withStack(cli, verifyAuth) {
           verifyMounts(containers);
           const volumes = projectVolumes();
           if (volumes.some((volume) => !volumeNames.has(volume)))
-            throw new Error("Unrecognized project volume");
+            throw new LabError("Unrecognized project volume");
           for (const container of containers) docker("rm", container.Id);
           for (const volume of volumes) {
-            const info = JSON.parse(docker("volume", "inspect", volume))[0];
+            const info = readJson(docker("volume", "inspect", volume))[0];
             if (
               info.Driver !== "local" ||
               info.Labels?.["com.supabase.cli.project"] !== project
             ) {
-              throw new Error("Unrecognized project volume ownership");
+              throw new LabError("Unrecognized project volume ownership");
             }
             docker("volume", "rm", volume);
           }
@@ -452,25 +458,31 @@ export async function withStack(cli, verifyAuth) {
             projectVolumes().length ||
             listeners().length
           ) {
-            throw new Error("Lab resources still present after cleanup");
+            throw new LabError("Lab resources still present after cleanup");
           }
           console.log(
             "Cleanup verified: no lab containers, volumes, network or listeners",
           );
         } catch (error) {
-          throw new Error("Cleanup stopped for review: " + error.message, {
-            cause: error,
-          });
+          throw new LabError(
+            "Cleanup stopped for review: " + diagnostic(error),
+          );
         }
       }
       // This is the specific newly created directory, never a supplied path.
       if (dirname(lab) !== home || !lab.startsWith(join(home, "b3b1-"))) {
-        throw new Error("Unexpected generated workspace path");
+        throw new LabError("Unexpected generated workspace path");
       }
       rmSync(lab, { recursive: true, force: true });
     } finally {
       // Remove the key even when Docker ownership checks leave resources for review.
-      rmSync(signingKeyPath, { force: true });
+      try {
+        rmSync(signingKeyPath, { force: true });
+      } catch {
+        throw new LabError(
+          "Signing key removal failed. Secure the generated lab directory and inspect remaining resources.",
+        );
+      }
     }
   }
 }
