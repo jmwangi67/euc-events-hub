@@ -9,6 +9,14 @@ The ordinary student calendar and organization planner use the curated data unde
 3. Preserve the canonical ID across corrections. Model separate dated sessions under one series when relevant. Merge cross-listings into an existing occurrence. For a verified cancellation or change, update the occurrence and retain the organizer reference.
 4. Run `npm test`, `npm run build`, and `npm run test:browser`. Use `npm run test:browser:fixtures` for the isolated UI regression scenarios and `npm run test:exam-preview` for the local staging review.
 
+## Spring 2027 evening exams
+
+The supplied planning calendar authorizes publication of course identifiers, supplied sections and dates only. The sanitized [version 1 schedule](../data/public-calendar/spring-2027-exams.json) contains 71 sittings for 25 identifiers across 34 Eastern dates from February 2 through April 20. The weekday checks matched. Chemistry accounts for 15 sittings, physics 11 and mathematics 45. The import excludes administrative entries and the general May 3–7 finals period. MATH 140/41 means MATH 140 and MATH 41. CHEM 202.002 is limited to section 002. Other sections are unspecified.
+
+Sort each identifier’s dates within the term. Group dates through 14 calendar days after the first sitting, then restart at the next ungrouped date. Number these groups in order before filtering. The 63 inferred exams include four MATH 110 and two MATH 220 groups with multiple section sittings. Each date is discrete. The calendar uses date cells only for placement, without assigning occupancy, hours, duration or venue. Confirm details with the instructor or syllabus.
+
+The schedule is source-reported and independently unverified. It contributes no numerical preparation or timed conflicts. The unchanged University Park registry links 13 identifiers to 83 required-course relationships across 16 programs, 78 with verified academic years. Suggested semesters are context. CHEM 202 supplies catalog information only. Unmapped courses remain visible.
+
 ## Fall 2026 examination export
 
 The original archive was validated into staging schema version 1. It contains 84 canonical occurrences across 32 courses, 98 reported date options and one possible date. Seventy claims have source-default 6:15–7:30 PM Eastern hours, 14 have unknown hours, and four testing windows are requested and unapproved. All section and audience mappings are unknown. The input recorded zero conflicts between claims and zero numerically eligible occurrences.

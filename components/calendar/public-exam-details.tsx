@@ -33,6 +33,7 @@ export function PublicExamDetails({
   triggerId: string;
   onClose: () => void;
 }) {
+  const spring = exam.claims[0].termId === "spring-2027";
   return (
     <DetailsDialog
       triggerId={triggerId}
@@ -42,7 +43,9 @@ export function PublicExamDetails({
       onClose={onClose}
     >
       <p>
-        Fall 2026 schedule pilot. Date options belong to one exam occurrence.
+        {spring
+          ? "Spring 2027. Confirm your section’s date, time and location with your instructor or syllabus."
+          : "Fall 2026 schedule pilot. Date options belong to one exam occurrence."}
       </p>
       {curriculum.map((course) => (
         <ExamCurriculum
@@ -82,10 +85,12 @@ export function PublicExamDetails({
               )}
               <div>
                 <dt>
-                  {claim.timing.kind === "date-options" ||
-                  claim.timing.kind === "date-window"
-                    ? "Alternative testing dates"
-                    : "Reported date"}
+                  {spring && claim.timing.kind === "date-options"
+                    ? "Different section sittings of one exam"
+                    : claim.timing.kind === "date-options" ||
+                        claim.timing.kind === "date-window"
+                      ? "Alternative testing dates"
+                      : "Reported date"}
                 </dt>
                 <dd>
                   {reportedDates(claim.timing).map(formatAllDayDate).join(", ")}
@@ -99,29 +104,38 @@ export function PublicExamDetails({
                   </dd>
                 </div>
               )}
-              <div>
-                <dt>Time</dt>
-                <dd>
-                  {claim.timing.kind === "timed" ? (
-                    <>
-                      {formatEventTime({
-                        allDay: false,
-                        start: claim.timing.start,
-                        end: claim.timing.end,
-                      })}
-                      {claim.timing.basis === "explicit" &&
-                        " · Explicitly reported hours"}
-                      {claim.timing.basis === "source-default" &&
-                        " · Source-wide default, course-specific time unverified"}
-                    </>
-                  ) : (
-                    "Time unknown. No individual appointment date or hour supplied."
-                  )}
-                </dd>
-              </div>
+              {!spring && (
+                <div>
+                  <dt>Time</dt>
+                  <dd>
+                    {claim.timing.kind === "timed" ? (
+                      <>
+                        {formatEventTime({
+                          allDay: false,
+                          start: claim.timing.start,
+                          end: claim.timing.end,
+                        })}
+                        {claim.timing.basis === "explicit" &&
+                          " · Explicitly reported hours"}
+                        {claim.timing.basis === "source-default" &&
+                          " · Source-wide default, course-specific time unverified"}
+                      </>
+                    ) : (
+                      "Time unknown. No individual appointment date or hour supplied."
+                    )}
+                  </dd>
+                </div>
+              )}
               <div>
                 <dt>Sections and audience</dt>
-                <dd>Sections, enrollment and actual academic year unknown.</dd>
+                <dd>
+                  {spring
+                    ? (claim.sections
+                        ? "Section " + claim.sections.join(", ")
+                        : "Section unspecified") +
+                      ". Enrollment and actual academic year unknown."
+                    : "Sections, enrollment and actual academic year unknown."}
+                </dd>
               </div>
               <div>
                 <dt>Source</dt>
