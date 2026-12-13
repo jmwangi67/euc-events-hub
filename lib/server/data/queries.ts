@@ -23,16 +23,23 @@ import {
   publicOrganizations,
   publicClusters,
 } from "../../../data/public-calendar/reference";
+import springSchedule from "../../../data/public-calendar/spring-2027-exams.json";
+import { springPublicExams } from "../../exams/spring-2027";
 import publicExamJson from "../../../data/public-calendar/fall-2026-exams.json";
 import { normalizeExamDataset, queryStagedExams } from "../../exams/staging";
 import { addPublicExamTitles } from "../../exams/public-titles";
 import { toReviewedCanonicalExams } from "../../exams/canonical";
 
 const { dataset } = normalizeExamDataset(publicExamJson);
+const spring = springPublicExams(springSchedule);
 const publicExamDataset = {
   ...dataset,
-  exams: addPublicExamTitles(dataset.exams),
+  datasetId: "public-2026-2027",
+  termId: "multiple",
+  sources: [...dataset.sources, ...spring.sources],
+  exams: [...addPublicExamTitles(dataset.exams), ...spring.exams],
 };
+
 const references = {
   majors: publicMajors,
   organizations: publicOrganizations,
